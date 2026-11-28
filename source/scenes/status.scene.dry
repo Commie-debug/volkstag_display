@@ -88,7 +88,7 @@ on-arrival: {!
   </div>
   <div style="grid-column: 2; grid-row: 1 / span 2; text-align: center;">
     <img src="img/new_emblem.png" alt="Autumnia Map" style="width: 100%; height: auto; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #000000; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
-    <div style="font-size: 0.78em; font-style: italic; margin-top: 6px; line-height: 1.25;">"Wir Gehen Wählen!"</div>
+    <div style="font-size: 0.78em; font-style: italic; margin-top: 6px; line-height: 1.25;">"Wir Werden Wählen!"</div>
     <button type="button" class="status_button" onclick="window.dendryUI.dendryEngine.goToScene('cabinet');" style="display: inline-block; width: auto; min-width: 0; margin: 8px auto 0 auto; padding: 3px 12px; text-align: center; cursor: pointer; font-size: 0.85em; box-sizing: border-box;">
       <b>Cabinet</b>
     </button>

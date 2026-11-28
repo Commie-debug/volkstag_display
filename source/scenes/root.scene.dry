@@ -1,0 +1,56 @@
+title: Root Scene
+new-page: true
+set-bg: img/autumnia_map.png
+go-to: post_event if started = 1; start_menu_2 if started = 0
+
+
+@start_menu_2
+new-page: true
+go-to: start_menu
+on-arrival:{!
+    window._parliament_data_old = [
+        { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'Syncretic, Pro-Moderation', hex: '#225361', seats: 178, position: 'Opposition', delegates: 7, votes: 0 },
+        { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party (Marxist)', ideology: 'Dengism', hex: '#EE1C25', seats: 84, position: 'Opposition', delegates: 3, votes: 0 },
+        { id: 'anef', acronym: 'ANEF', name: 'Autumnian National Einheitsfront', ideology: 'Big-tent Schleicherism', hex: '#71797E', seats: 178, position: 'Coalition', delegates: 13, votes: 0 },
+        { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-Nation Conservatism', hex: '#00AAFF', seats: 42, position: 'Opposition', delegates: 4, votes: 0 },
+        { id: 'nvp', acronym: 'NVP', name: 'National Volkspartei', ideology: 'Conservative Religious Fanatics', hex: '#54346E', seats: 31, position: 'Toleration', delegates: 1, votes: 0 },
+        { id: 'jnef', acronym: 'JNEF', name: 'Joukius National Einheitsfront', ideology: 'Peronism', hex: '#5c197d', seats: 94, position: 'Coalition', delegates: 1, votes: 0 },
+        { id: 'epa', acronym: 'EPA', name: 'Ecosocialist Party of Autumnia', ideology: 'Ecosocialism', hex: '#1cb874', seats: 42, position: 'Opposition', delegates: 2, votes: 0 },
+        { id: 'lsp', acronym: 'LSP', name: "Lassallean People's Party", ideology: 'Lassallean State Socialism', hex: '#FF0066', seats: 10, position: 'Toleration', delegates: 1, votes: 0 },
+        { id: 'pap', acronym: 'PAP', name: "People's Action Party", ideology: 'Modderism', hex: '#4287f5', seats: 63, position: 'Opposition', delegates: 3, votes: 0 },
+        { id: 'ppp', acronym: 'PPP', name: 'Presidential Powers Party', ideology: 'Presidentialism', hex: '#FF7F02', seats: 31, position: 'Coalition', delegates: 2, votes: 0 },
+        { id: 'larp', acronym: 'LARP', name: 'Labor and Action Revolutionary Party', ideology: 'Big-tent Marxism, Anarchism', hex: '#000095', seats: 21, position: 'Coalition', delegates: 1, votes: 0 },
+        { id: 'ptasdaah', acronym: 'PTASDAAH', name: 'Party for the Total Annihilation of Social Democracy', ideology: 'Sammarinese Nationalism', hex: '#62B5E5', seats: 31, position: 'Opposition', delegates: 1, votes: 0 },
+        { id: 'rcp', acronym: 'RCP', name: 'Radical Centrist Party', ideology: 'Nothing, pro-beer', hex: '#afa85b', seats: 31, position: 'Opposition', delegates: 5, votes: 0 },
+        { id: 'rup', acronym: 'RUP', name: 'Radical Unity Party', ideology: 'Radicalism', hex: '#ab2b51', seats: 21, position: 'Coalition', delegates: 2, votes: 0 },
+        { id: 'uir', acronym: 'UIR', name: 'Union for Islamic Revolution', ideology: 'Islamic Socialism', hex: '#05402B', seats: 63, position: 'Coalition', delegates: 1, votes: 0 },
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'None', hex: '#808080', seats: 80, position: 'Toleration', delegates: 6, votes: 0 }
+    ];
+
+    window._paramilitary_data = [
+        { id: 'fb', name: 'Frontbeweging', shortname: 'FB', size: '100,000', militancy: 'Medium', loyalty: 'Flanders and its people', leader: 'Habaja' },
+        { id: 'lejja', name: 'League for the Enforcement of Justice and Judicial Authority', shortname: 'LEJJA', size: '3,000', militancy: 'Very High', loyalty: 'Autumnian Judiciary and State', leader: 'Collective Command' },
+        { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '42,000', militancy: 'Medium', loyalty: 'PTASDAAH', leader: 'Unknown' },
+        { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '75,000', militancy: 'Really High', loyalty: 'LARP', leader: 'Commissar Populus Gayatus' },
+        { id: 'anw', name: 'Armed Neighbourhood Watch', shortname: 'ANW', size: '300,000', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
+        { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '50,000', militancy: 'High', loyalty: 'De facto ANEF', leader: 'Berislav Rostovic' },
+        { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'PAP', leader: 'Communist45' },
+        { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '250,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
+        { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,000', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
+        { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'RCP', leader: 'Beer chud' },
+        { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '450,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
+        { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
+        { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'Medium', loyalty: 'BSP', leader: 'Hedius Barel' },
+        { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '15,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
+        { id: 'ivp', name: 'Islamic Voice for Peace', shortname: 'IVP', size: '500,000', militancy: 'Nonexistent', loyalty: 'UIR', leader: 'None' },
+        { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
+        { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '252,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
+        { id: 'aep', name: 'Armed Enviornmental Protectors ', shortname: 'AEP', size: '10,000', militancy: 'Low', loyalty: 'EPA', leader: 'Unusualshiny' },
+        { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '212,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
+    ];
+
+    Q.elections_ongoing = 1;
+    Q.elections_banner_text = "SNAP ELECTIONS - VOTE NOW";
+!}
+
+

@@ -1,0 +1,95 @@
+title: Maps
+new-page: true
+
+= Maps
+
+{!<img src="img/world_map.png" style="width: 100%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @autumnia: Autumnia
+- @europe: Europe
+- @africa: Africa
+- @asia: Asia
+- @aust: Australasia
+- @amer: America
+- @Back: Back.
+
+@Back
+go-to:start_menu
+
+@autumnia
+new-page: true
+
+{!<img src="img/maps/autumnia_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="img/maps/autumnia_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @europe: Europe
+- @africa: Africa
+- @asia: Asia
+- @aust: Australasia
+- @amer: America
+- @Back: Back.
+
+@europe
+new-page: true
+
+{!<img src="img/maps/europe_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="img/maps/europe_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @autumnia: Autumnia
+- @africa: Africa
+- @asia: Asia
+- @aust: Australasia
+- @amer: America
+- @Back: Back.
+
+@africa
+new-page: true
+
+{!<img src="img/maps/africa_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="img/maps/africa_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @autumnia: Autumnia
+- @europe: Europe
+- @asia: Asia
+- @aust: Australasia
+- @amer: America
+- @Back: Back.
+
+@asia
+new-page: true
+
+{!<img src="img/maps/asia_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="img/maps/asia_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @autumnia: Autumnia
+- @europe: Europe
+- @africa: Africa
+- @aust: Australasia
+- @amer: America
+- @Back: Back.
+
+@aust
+new-page: true
+
+{!<img src="img/maps/aust_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="img/maps/aust_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @autumnia: Autumnia
+- @europe: Europe
+- @africa: Africa
+- @asia: Asia
+- @amer: America
+- @Back: Back.
+
+@amer
+new-page: true
+
+{!<img src="img/maps/america_1.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="img/maps/america_2.png" style="width: 70%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+
+- @autumnia: Autumnia
+- @europe: Europe
+- @africa: Africa
+- @asia: Asia
+- @aust: Australasia
+- @Back: Back.

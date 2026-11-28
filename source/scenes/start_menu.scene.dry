@@ -1,0 +1,346 @@
+title: Votes
+new-page: true
+on-arrival: {!
+    if (window._parliament_data && window._parliament_data.length) {
+        window._parliament_data.sort(function(a, b) {
+            if (a.id === 'ind' && b.id === 'ind') return 0;
+            if (a.id === 'ind') return -1;
+            if (b.id === 'ind') return 1;
+            return (a.seats || 0) - (b.seats || 0);
+        }).reverse();
+    }
+    var _newData = [];
+    window._parliament_data.forEach(function(p) {
+        if (p.seats > 0) _newData.push({ id: p.id, legend: p.name, name: p.name, seats: p.seats });
+    });
+    window._parliData = _newData;
+
+    if (window._paramilitary_data && window._paramilitary_data.length) {
+        function parseParamilitarySize(val) {
+            if (typeof val === 'number') return val;
+            if (!val) return 0;
+            var match = String(val).replace(/,/g, '').match(/(\d+(?:\.\d+)?)(?:\s*(k|thousand)\b)?/i);
+            if (!match) return 0;
+            var num = parseFloat(match[1]);
+            if (match[2]) num *= 1000;
+            return num;
+        }
+
+        window._paramilitary_data.sort(function(a, b) {
+            var diff = parseParamilitarySize(b.size) - parseParamilitarySize(a.size);
+            if (diff !== 0) return diff;
+            return (a.name || '').localeCompare(b.name || '');
+        });
+    }
+
+    if (typeof tooltipList !== 'undefined' && window._paramilitary_data) {
+        window._paramilitary_data.forEach(function(p) {
+            if (p.shortname && !tooltipList.some(function(t) { return t.searchString === p.shortname; })) {
+                tooltipList.push({
+                    searchString: p.shortname,
+                    explanationText: p.name + "<br><br>Leader: " + p.leader + "<br>Loyalty: " + p.loyalty
+                });
+            }
+        });
+    }
+
+    if (typeof colourList !== 'undefined' && window._paramilitary_data) {
+        window._paramilitary_data.forEach(function(p) {
+            if (p.shortname && !colourList.some(function(c) { return c.word === p.shortname; })) {
+                colourList.push({
+                    word: p.shortname,
+                    style: "color: #000000; font-weight: bold;"
+                });
+            }
+        });
+    }
+
+    window._includeAllSeats = false;
+
+    window._voteState = {};
+    window._parliament_data.forEach(function(p) {
+        if (p.id === 'ind') {
+            window._voteState[p.id] = { pro: 0, abstain: 0, anti: 0 };
+        } else {
+            var del = p.delegates > 1 ? p.delegates : 1;
+            window._voteState[p.id] = { pro: 0, abstain: del, anti: 0 };
+        }
+    });
+    if (typeof tooltipList !== 'undefined') {
+        window._parliament_data.forEach(function(p) {
+            if (p.acronym && !tooltipList.some(function(t) { return t.searchString === p.acronym; })) {
+                tooltipList.push({
+                    searchString: p.acronym,
+                    explanationText: p.name + "<br><br>" + p.ideology
+                });
+            }
+        });
+    }
+
+    if (typeof colourList !== 'undefined') {
+        window._parliament_data.forEach(function(p) {
+            if (p.acronym && !colourList.some(function(c) { return c.word === p.acronym; })) {
+                colourList.push({
+                    word: p.acronym,
+                    style: "color: " + p.hex + "; font-weight: bold;"
+                });
+            }
+        });
+    }
+!}
+on-display: {!
+    var styleId = 'dynamic-parliament-colors';
+    if (!document.getElementById(styleId)) {
+        var styleContent = ".seat.yes { fill: #006400 !important; }\n.seat.no { fill: #8B0000 !important; }\n.seat.abstain { fill: #888888 !important; }\n";
+        window._parliament_data.forEach(function(p) {
+            styleContent += '.seat.' + p.id + ' { fill: ' + p.hex + ' !important; }\n';
+        });
+        var styleElement = document.createElement('style');
+        styleElement.id = styleId;
+        styleElement.innerHTML = styleContent;
+        document.head.appendChild(styleElement);
+    }
+
+    setTimeout(function() {
+        var elMain = document.getElementById('main_parliament');
+        if (elMain && window._parliData && typeof d3 !== 'undefined') {
+            var w = elMain.parentElement.offsetWidth || 600;
+            elMain.setAttribute('width', w);
+            elMain.setAttribute('height', Math.round(w * 0.50));
+            var parlMain = d3.parliament().width(w).height(Math.round(w * 0.50)).innerRadiusCoef(0.4);
+            parlMain.enter.fromCenter(true).smallToBig(true);
+            parlMain.exit.toCenter(true).bigToSmall(true);
+            d3.select('#main_parliament').datum(window._parliData).call(parlMain);
+        }
+
+        var tableContainer = document.getElementById('dynamic_table_container');
+        if (tableContainer) {
+            var html = '<table>';
+            html += '<tr>' +
+                    '<th style="text-align: left; padding-right: 15px;">Party</th>' +
+                    '<th style="text-align: left; padding-right: 15px;">Ideology</th>' +
+                    '<th style="text-align: center; padding-right: 15px;">Votes</th>' +
+                    '<th style="text-align: center; padding-right: 15px;">Seats</th>' +
+                    '<th style="text-align: center; padding-right: 15px;">Pos.</th>' +
+                    '<th style="text-align: center;">Del.</th>' +
+                    '</tr>';
+            window._parliament_data.forEach(function(p) {
+                html += '<tr>';
+                html += '<td style="padding-right: 15px; white-space: nowrap;"><span style="display: inline-block; width: 10px; height: 10px; background-color: ' + p.hex + '; border: 1px solid var(--border-color); margin-right: 6px; vertical-align: middle;"></span>' + p.acronym + '</td>';
+                html += '<td style="padding-right: 15px;">' + p.ideology + '</td>';
+                html += '<td style="text-align: center; padding-right: 15px;">' + p.votes + '</td>';
+                html += '<td style="text-align: center; padding-right: 15px;">' + p.seats + '</td>';
+                html += '<td style="text-align: center; padding-right: 15px;">' + p.position + '</td>';
+                html += '<td style="text-align: center;">' + p.delegates + '</td>';
+                html += '</tr>';
+            });
+            html += '</table>';
+            tableContainer.innerHTML = window.displayText ? window.displayText(html) : html;
+        }
+
+        window.updateVotingUI = function() {
+            var proList = document.getElementById('vote_pro_list');
+            var antiList = document.getElementById('vote_anti_list');
+            var abstainList = document.getElementById('vote_abstain_list');
+            var includeAll = !!window._includeAllSeats;
+            
+            var proCount = 0, antiCount = 0, abstainCount = 0;
+            var proHtml = "", antiHtml = "", abstainHtml = "";
+
+            window._parliament_data.forEach(function(p) {
+                if (p.id === 'ind') {
+                    var state = window._voteState[p.id];
+                    var totalInd = state.pro + state.abstain + state.anti;
+                    var proSeats = 0, absSeats = 0, antiSeats = 0;
+
+                    if (totalInd === 0) {
+                        absSeats = p.seats;
+                    } else {
+                        var exactPro = (p.seats * state.pro) / totalInd;
+                        var exactAbs = (p.seats * state.abstain) / totalInd;
+                        var exactAnti = (p.seats * state.anti) / totalInd;
+                        proSeats = Math.floor(exactPro);
+                        absSeats = Math.floor(exactAbs);
+                        antiSeats = Math.floor(exactAnti);
+
+                        var rem = p.seats - (proSeats + absSeats + antiSeats);
+                        var rems = [
+                            { k: 'pro', r: exactPro - proSeats },
+                            { k: 'abs', r: exactAbs - absSeats },
+                            { k: 'anti', r: exactAnti - antiSeats }
+                        ].sort(function(a, b) { return b.r - a.r; });
+
+                        for (var r = 0; r < rem; r++) {
+                            if (rems[r].k === 'pro') proSeats++;
+                            else if (rems[r].k === 'abs') absSeats++;
+                            else antiSeats++;
+                        }
+                    }
+
+                    function makeIndControl(bloc, seats, count) {
+                        var btnStyle = 'cursor:pointer; padding:1px 6px; border:1px solid #888; border-radius:3px; background:#eee; font-size:0.9em;';
+                        return '<div style="margin-bottom: 6px; font-size: 0.85em; padding-bottom: 6px; border-bottom: 1px dotted rgba(0,0,0,0.2);">' +
+                            '<span style="display:inline-block; width: 10px; height: 10px; background:' + p.hex + '"></span> <b>' + p.acronym + '</b> (' + seats + ')<br>' +
+                            '<button style="' + btnStyle + '" onclick="window.adjustInd(\'' + bloc + '\', -1)">-</button> ' +
+                            '<input type="number" min="0" value="' + count + '" style="width: 38px; text-align: center; font-size: 0.9em;" onchange="window.setInd(\'' + bloc + '\', this.value)"> ' +
+                            '<button style="' + btnStyle + '" onclick="window.adjustInd(\'' + bloc + '\', 1)">+</button>' +
+                            '</div>';
+                    }
+
+                    proCount += proSeats;
+                    abstainCount += absSeats;
+                    antiCount += antiSeats;
+
+                    proHtml += makeIndControl('pro', proSeats, state.pro);
+                    abstainHtml += makeIndControl('abstain', absSeats, state.abstain);
+                    antiHtml += makeIndControl('anti', antiSeats, state.anti);
+                    return;
+                }
+
+                var del = p.delegates > 1 ? p.delegates : 1;
+                var state = window._voteState[p.id];
+                var activeDel = state.pro + state.anti;
+
+                
+                var proSeats = 0, absSeats = 0, antiSeats = 0;
+                if (activeDel === 0) {
+                    absSeats = p.seats;
+                } else {
+                    proSeats = Math.round((p.seats * state.pro) / activeDel);
+                    antiSeats = p.seats - proSeats;
+                }
+
+                function makeControl(bloc, seats, count) {
+                    var label = p.acronym + (del > 1 ? ' (' + count + ' Del)' : '');
+                    var html = '<div style="margin-bottom: 6px; font-size: 0.85em; padding-bottom: 6px; border-bottom: 1px dotted rgba(0,0,0,0.2);">' +
+                               '<span style="display:inline-block; width: 10px; height: 10px; background:' + p.hex + '"></span> <b>' + label + '</b> (' + seats + ')<br>';
+                    
+                    if (del === 1) {
+                        html += '<select style="margin-top:2px;" onchange="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', this.value, 1)">' +
+                                '<option value="pro" ' + (bloc === 'pro' ? 'selected' : '') + '>In Favour</option>' +
+                                '<option value="anti" ' + (bloc === 'anti' ? 'selected' : '') + '>Against</option>' +
+                                '<option value="abstain" ' + (bloc === 'abstain' ? 'selected' : '') + '>Abstain</option>' +
+                                '</select>';
+                    } else {
+                        var btnStyle = 'cursor:pointer; margin:2px 2px 0 0; padding:1px 4px; border:1px solid #888; border-radius:3px; background:#eee; font-size:0.9em;';
+                        if (bloc !== 'pro') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'pro\', 1)">1 to Pro</button>';
+                        if (bloc !== 'abstain') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'abstain\', 1)">1 to Abs</button>';
+                        if (bloc !== 'anti') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'anti\', 1)">1 to Anti</button>';
+                        
+                        if (count > 1) {
+                            html += '<br>';
+                            if (bloc !== 'pro') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'pro\', ' + count + ')">All to Pro</button>';
+                            if (bloc !== 'abstain') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'abstain\', ' + count + ')">All to Abs</button>';
+                            if (bloc !== 'anti') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'anti\', ' + count + ')">All to Anti</button>';
+                        }
+                    }
+                    html += '</div>';
+                    return html;
+                }
+
+                if (state.pro > 0) {
+                    proCount += proSeats;
+                    proHtml += makeControl('pro', proSeats, state.pro);
+                }
+                if (state.abstain > 0) {
+                    abstainCount += absSeats;
+                    abstainHtml += makeControl('abstain', absSeats, state.abstain);
+                }
+                if (state.anti > 0) {
+                    antiCount += antiSeats;
+                    antiHtml += makeControl('anti', antiSeats, state.anti);
+                }
+            });
+
+            var totalVotes = includeAll ? (proCount + abstainCount + antiCount) : (proCount + antiCount);
+            var proPct = totalVotes > 0 ? ((proCount / totalVotes) * 100).toFixed(1) : '0.0';
+            var antiPct = totalVotes > 0 ? ((antiCount / totalVotes) * 100).toFixed(1) : '0.0';
+            var absPct = totalVotes > 0 ? ((abstainCount / totalVotes) * 100).toFixed(1) : '0.0';
+
+            if (proList) proList.innerHTML = "<b>In Favour (" + proCount + " - " + proPct + "%)</b><hr>" + (window.displayText ? window.displayText(proHtml) : proHtml);
+            if (antiList) antiList.innerHTML = "<b>Against (" + antiCount + " - " + antiPct + "%)</b><hr>" + (window.displayText ? window.displayText(antiHtml) : antiHtml);
+            if (abstainList) {
+                var absHeader = includeAll
+                    ? "<b>Abstaining (" + abstainCount + " - " + absPct + "%)</b><hr>"
+                    : "<b>Abstaining (" + abstainCount + ")</b><hr>";
+                abstainList.innerHTML = absHeader + (window.displayText ? window.displayText(abstainHtml) : abstainHtml);
+            }
+
+            var miniParliData = [];
+            if (proCount > 0) miniParliData.push({ id: 'yes', legend: 'In Favour', name: 'In Favour', seats: proCount });
+            if (includeAll && abstainCount > 0) miniParliData.push({ id: 'abstain', legend: 'Abstaining', name: 'Abstaining', seats: abstainCount });
+            if (antiCount > 0) miniParliData.push({ id: 'no', legend: 'Against', name: 'Against', seats: antiCount });
+
+            var elMini = document.getElementById('mini_parliament');
+            if (elMini) {
+                elMini.innerHTML = "";
+                if (miniParliData.length > 0 && typeof d3 !== 'undefined') {
+                    var wMini = elMini.parentElement.offsetWidth || 300;
+                    elMini.setAttribute('width', wMini);
+                    elMini.setAttribute('height', Math.round(wMini * 0.50));
+                    
+                    var parlMini = d3.parliament().width(wMini).height(Math.round(wMini * 0.50)).innerRadiusCoef(0.4);
+                    parlMini.enter.fromCenter(false).smallToBig(false);
+                    parlMini.exit.toCenter(false).bigToSmall(false);
+                    d3.select('#mini_parliament').datum(miniParliData).call(parlMini);
+                }
+            }
+        };
+
+        window.toggleIncludeAllSeats = function(checked) {
+            window._includeAllSeats = !!checked;
+            window.updateVotingUI();
+        };
+
+
+        window.moveDelegate = function(partyId, fromBloc, toBloc, amount) {
+            amount = parseInt(amount, 10);
+            if (window._voteState[partyId][fromBloc] >= amount) {
+                window._voteState[partyId][fromBloc] -= amount;
+                window._voteState[partyId][toBloc] += amount;
+                window.updateVotingUI();
+            }
+        };
+        window.adjustInd = function(bloc, delta) {
+            window._voteState.ind[bloc] = Math.max(0, window._voteState.ind[bloc] + delta);
+            window.updateVotingUI();
+        };
+
+        window.setInd = function(bloc, val) {
+            var num = parseInt(val, 10);
+            window._voteState.ind[bloc] = isNaN(num) || num < 0 ? 0 : num;
+            window.updateVotingUI();
+        };
+
+        window.updateVotingUI();
+    }, 150);
+!}
+
+= Volkstag
+
+<svg id="main_parliament" class="parliament-tooltip-target" style="width: 100%; display: block; margin: 0 auto;"></svg>
+
+<div style="display: flex; flex-wrap: wrap; gap: 2%; margin-top: 2em; align-items: flex-start;">
+
+    <div style="flex: 1 1 55%; min-width: 300px;">
+        <div id="dynamic_table_container"></div>
+    </div>
+
+    <div style="flex: 1 1 40%; min-width: 300px; background: rgba(0,0,0,0.05); padding: 1em; border: 1px solid #888; border-radius: 8px;">
+        <h3 style="text-align: center; margin-top: 0; margin-bottom: 0.4em;">Motion Projections</h3>
+        <div style="text-align: center; margin-bottom: 0.6em; font-size: 0.9em;">
+            <label style="cursor: pointer;">
+                <input type="checkbox" id="include_all_seats" onchange="window.toggleIncludeAllSeats(this.checked)"> Include all seats
+            </label>
+        </div>
+        
+        <svg id="mini_parliament" style="width: 100%; display: block; margin: 0 auto;"></svg>
+
+        <div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 1em;">
+            <div id="vote_pro_list" style="flex: 1; border: 1px solid #006400; padding: 5px; background: rgba(0,100,0,0.1);"></div>
+            <div id="vote_abstain_list" style="flex: 1; border: 1px solid #888; padding: 5px; background: rgba(136,136,136,0.1);"></div>
+            <div id="vote_anti_list" style="flex: 1; border: 1px solid #8B0000; padding: 5px; background: rgba(139,0,0,0.1);"></div>
+        </div>
+    </div>
+
+</div>

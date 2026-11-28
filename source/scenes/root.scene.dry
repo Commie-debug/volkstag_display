@@ -50,7 +50,7 @@ on-arrival:{!
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '50,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
-        { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '212,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
+        { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
     Q.elections_ongoing = 1;

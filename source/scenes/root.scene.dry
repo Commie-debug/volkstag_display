@@ -38,7 +38,7 @@ on-arrival:{!
         { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '250,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,500', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
         { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'RCP', leader: 'Beer chud' },
-        { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '450,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
+        { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '460,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
         { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'Medium', loyalty: 'BSP', leader: 'Hedius Barel' },
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },

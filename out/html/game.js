@@ -211,7 +211,7 @@ window.renderNationalList = function() {
 };
 
   
-  // This function allows you to modify the text before it's displayed.
+  
   window.displayText = function (text) {
         return applyWholesome(text);
     };
@@ -233,14 +233,13 @@ window.renderNationalList = function() {
     }
     
     window.getDynamicTooltipContent = getDynamicTooltipContent;
-  
+    //Communist45 and originalname Code 
     function applyWholesome(str) {
         const allWords = new Set([
             ...tooltipList.map(t => t.searchString),
             ...colourList.map(c => c.word)
         ]);
     
-        // Escape special regex characters in the words
         const escapedWords = [...allWords].map(word => 
             word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
         );
@@ -379,7 +378,33 @@ window.updateSidebarRight = function() {
       return bar;
   };
 
+  window.updateElectionBanner = function() {
+      var banner = document.getElementById('election-banner');
+      if (!banner) {
+          banner = document.createElement('div');
+          banner.id = 'election-banner';
+          document.body.prepend(banner);
+      }
+
+      var Q = window.dendryUI && window.dendryUI.dendryEngine && window.dendryUI.dendryEngine.state
+          ? window.dendryUI.dendryEngine.state.qualities
+          : null;
+
+      var flag = (Q && Q.elections_ongoing !== undefined)
+          ? Q.elections_ongoing
+          : window.elections_ongoing;
+
+      if (Number(flag) === 1) {
+          var text = (Q && Q.elections_banner_text !== undefined) ? Q.elections_banner_text : window.elections_banner_text;
+          banner.textContent = text;
+          document.body.classList.add('elections-active');
+      } else {
+          document.body.classList.remove('elections-active');
+      }
+  };
+
   window.onDisplayContent = function() {
+    window.updateElectionBanner();
     window.updateSidebar();
     window.updateSidebarRight();
     setTimeout(function() {
@@ -406,6 +431,7 @@ window.updateSidebarRight = function() {
   window.onload = function() {
     window.dendryUI.toggle_audio(false);
     AudioManager.init();
+    window.updateElectionBanner();
     window.dendryUI.loadSettings({show_portraits: false});
     window.statusTab = "status";
     window.statusTabRight = "status_right";

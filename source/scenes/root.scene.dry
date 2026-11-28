@@ -54,7 +54,7 @@ on-arrival:{!
     ];
 
     Q.elections_ongoing = 1;
-    Q.enable_voting = 1;
+    Q.enable_voting = 0;
     Q.elections_banner_text = "SNAP ELECTIONS - VOTE NOW ON THE SERVER";
 !}
 

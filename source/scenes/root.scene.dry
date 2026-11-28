@@ -30,7 +30,7 @@ on-arrival:{!
     window._paramilitary_data = [
         { id: 'fb', name: 'Frontbeweging', shortname: 'FB', size: '100,000', militancy: 'Medium', loyalty: 'Flanders and its people', leader: 'Habaja' },
         { id: 'lejja', name: 'League for the Enforcement of Justice and Judicial Authority', shortname: 'LEJJA', size: '3,000', militancy: 'Very High', loyalty: 'Autumnian Judiciary and State', leader: 'Collective Command' },
-        { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '42,000', militancy: 'Medium', loyalty: 'PTASDAAH', leader: 'Unknown' },
+        { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '25,000', militancy: 'Medium', loyalty: 'PTASDAAH', leader: 'Unknown' },
         { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '75,000', militancy: 'Really High', loyalty: 'LARP', leader: 'Commissar Populus Gayatus' },
         { id: 'anw', name: 'Armed Neighbourhood Watch', shortname: 'ANW', size: '300,000', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
         { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '50,000', militancy: 'High', loyalty: 'De facto ANEF', leader: 'Berislav Rostovic' },

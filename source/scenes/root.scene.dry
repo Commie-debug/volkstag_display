@@ -9,22 +9,30 @@ new-page: true
 go-to: start_menu
 on-arrival:{!
     window._parliament_data = [
-        { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'Syncretic, Pro-Moderation', hex: '#225361', seats: 178, position: 'Opposition', delegates: 7, votes: 0 },
-        { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party (Marxist)', ideology: 'Dengism', hex: '#EE1C25', seats: 84, position: 'Opposition', delegates: 3, votes: 0 },
-        { id: 'anef', acronym: 'ANEF', name: 'Autumnian National Einheitsfront', ideology: 'Big-tent Schleicherism', hex: '#71797E', seats: 178, position: 'Coalition', delegates: 13, votes: 0 },
-        { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-Nation Conservatism', hex: '#00AAFF', seats: 42, position: 'Opposition', delegates: 4, votes: 0 },
-        { id: 'nvp', acronym: 'NVP', name: 'National Volkspartei', ideology: 'Conservative Religious Fanatics', hex: '#54346E', seats: 31, position: 'Toleration', delegates: 1, votes: 0 },
-        { id: 'jnef', acronym: 'JNEF', name: 'Joukius National Einheitsfront', ideology: 'Peronism', hex: '#5c197d', seats: 94, position: 'Coalition', delegates: 1, votes: 0 },
-        { id: 'epa', acronym: 'EPA', name: 'Ecosocialist Party of Autumnia', ideology: 'Ecosocialism', hex: '#1cb874', seats: 42, position: 'Opposition', delegates: 2, votes: 0 },
-        { id: 'lsp', acronym: 'LSP', name: "Lassallean People's Party", ideology: 'Lassallean State Socialism', hex: '#FF0066', seats: 10, position: 'Toleration', delegates: 1, votes: 0 },
-        { id: 'pap', acronym: 'PAP', name: "People's Action Party", ideology: 'Modderism', hex: '#4287f5', seats: 63, position: 'Opposition', delegates: 3, votes: 0 },
-        { id: 'ppp', acronym: 'PPP', name: 'Presidential Powers Party', ideology: 'Presidentialism', hex: '#FF7F02', seats: 31, position: 'Coalition', delegates: 2, votes: 0 },
-        { id: 'larp', acronym: 'LARP', name: 'Labor and Action Revolutionary Party', ideology: 'Big-tent Marxism, Anarchism', hex: '#000095', seats: 21, position: 'Coalition', delegates: 1, votes: 0 },
-        { id: 'ptasdaah', acronym: 'PTASDAAH', name: 'Party for the Total Annihilation of Social Democracy', ideology: 'Sammarinese Nationalism', hex: '#62B5E5', seats: 31, position: 'Opposition', delegates: 1, votes: 0 },
-        { id: 'rcp', acronym: 'RCP', name: 'Radical Centrist Party', ideology: 'Nothing, pro-beer', hex: '#afa85b', seats: 31, position: 'Opposition', delegates: 5, votes: 0 },
-        { id: 'rup', acronym: 'RUP', name: 'Radical Unity Party', ideology: 'Radicalism', hex: '#ab2b51', seats: 21, position: 'Coalition', delegates: 2, votes: 0 },
-        { id: 'uir', acronym: 'UIR', name: 'Union for Islamic Revolution', ideology: 'Islamic Socialism', hex: '#05402B', seats: 63, position: 'Coalition', delegates: 1, votes: 0 },
-        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'None', hex: '#808080', seats: 80, position: 'Toleration', delegates: 6, votes: 0 }
+        { id: 'epa', acronym: 'EPA', name: 'Ecosocialist Party of Autumnia', ideology: 'Ecosocialism', hex: '#12A867', seats: 32, position: 'Toleration', delegates: 0, votes: 4 },
+        { id: 'ppp', acronym: 'PPP', name: 'Presidential Powers Party', ideology: 'Democratic Presidentialism', hex: '#FF8000', seats: 16, position: 'Toleration', delegates: 0, votes: 2 },
+        { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'ClassSocDem, Artists, Moderators', hex: '#225361', seats: 104, position: 'Toleration', delegates: 0, votes: 13 },
+        { id: 'pap', acronym: 'PAP', name: 'People\'s Action Party', ideology: 'Anti-AI, Modding', hex: '#2C57A8', seats: 48, position: 'Toleration', delegates: 0, votes: 6 },
+        { id: 'ptasdaah', acronym: 'PTASDAAH', name: 'Party for the Total Annihilation of Social Democracy', ideology: 'Sammarinese nationalism, anti-SocDem', hex: '#6FE3F2', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'uir', acronym: 'UIR', name: 'Union for Islamic Revolution', ideology: 'Islamic Socialism', hex: '#0A3B23', seats: 40, position: 'Toleration', delegates: 0, votes: 5 },
+        { id: 'larp', acronym: 'LARP', name: 'Labor and Action Revolutionary Party', ideology: 'Marxism, Socialism, Anarchism', hex: '#BF2824', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party / Marxist', ideology: 'Revolutionary Maoism', hex: '#D82E0F', seats: 32, position: 'Toleration', delegates: 0, votes: 4 },
+        { id: 'jnef', acronym: 'JNEF', name: 'Joukius Nationale Einheitsfront', ideology: 'Joukism', hex: '#443D44', seats: 72, position: 'Toleration', delegates: 0, votes: 9 },
+        { id: 'anef', acronym: 'ANEF', name: 'Autumnian National Einheintsfront', ideology: 'Big-tent Schleicherism, Joukism', hex: '#667075', seats: 288, position: 'Toleration', delegates: 0, votes: 36 },
+        { id: 'rcp', acronym: 'RCP', name: 'Radical Centrist Party', ideology: 'Beer', hex: '#E6B81A', seats: 40, position: 'Toleration', delegates: 0, votes: 8 },
+        { id: 'nvp', acronym: 'NVP', name: 'National Volkspartei', ideology: 'Religious Fanaticism', hex: '#4D3466', seats: 48, position: 'Toleration', delegates: 0, votes: 6 },
+        { id: 'mp', acronym: 'MP', name: 'Mystery Party', ideology: 'Mysteryisms (Esoteric, classical)', hex: '#C5CFD6', seats: 16, position: 'Toleration', delegates: 0, votes: 2 },
+        { id: 'kautfur', acronym: 'KautFur', name: 'Kautskyist-Abstentionist Autumnian Party for the Dictatorship of the Furry-class', ideology: 'Furry-interests', hex: '#D49B6A', seats: 16, position: 'Toleration', delegates: 0, votes: 2 },
+        { id: 'jp', acronym: 'JP', name: 'Juro\'s Party', ideology: 'Marxism-Juroism', hex: '#346338', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'ppz', acronym: 'PPZ', name: 'Party of Popular Zeal', ideology: 'Populism', hex: '#5E0A80', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'sp', acronym: 'SP', name: 'Science Party', ideology: 'Scientific Socialism', hex: '#008080', seats: 40, position: 'Toleration', delegates: 0, votes: 5 },
+        { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-nation Conservatism', hex: '#009EFF', seats: 24, position: 'Toleration', delegates: 0, votes: 3 },
+        { id: 'ldu', acronym: 'LDU', name: 'Liberal Democratic Union', ideology: 'Progressive Liberalism', hex: '#F5B800', seats: 16, position: 'Toleration', delegates: 0, votes: 2 },
+        { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'lcp', acronym: 'LCP', name: 'Liberal Communist Party', ideology: 'Big-tent Communism to Liberalism', hex: '#F24900', seats: 16, position: 'Toleration', delegates: 0, votes: 2 },
+        { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 24, position: 'Toleration', delegates: 0, votes: 3 },
+        { id: 'rose', acronym: 'ROSE', name: 'People\'s Interest', ideology: 'DemSoc, Decentralization', hex: '#D99B16', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'N/A', hex: '#808080', seats: 80, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
     window._paramilitary_data = [
@@ -54,7 +62,7 @@ on-arrival:{!
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
-    Q.elections_ongoing = 1;
+    Q.elections_ongoing = 0;
     Q.enable_voting = 0;
     Q.elections_banner_text = "VOTING OVER - AWAITING FINAL VOTE TALLY";
 !}

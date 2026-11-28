@@ -3,10 +3,15 @@ new-page: true
 is-special: true
 on-arrival: {!
     setTimeout(function() {
+        if (Q.elections_ongoing == 1) {
+            var parlWrap = document.getElementById('sidebar_parliament_wrapper');
+            if (parlWrap) parlWrap.textContent = 'Voting is currently ongoing.';
+            return;
+        }
+
         var data = window._parliament_data || (typeof Q !== 'undefined' ? Q.parliament_data : null);
         if (!data || !data.length) return;
 
-        // Inject dedicated alignment colors so they always load regardless of other scenes
         var alignStyleId = 'sidebar-alignment-colors';
         if (!document.getElementById(alignStyleId)) {
             var alignStyle = document.createElement('style');
@@ -31,8 +36,6 @@ on-arrival: {!
             }
         });
 
-        // 1. Render Sidebar Parliament colored by alignment (Green / Orange / Red)
-        // 1. Render Sidebar Parliament colored by alignment (Green / Orange / Red)
         var el = document.getElementById('sidebar_parliament');
         if (el && typeof d3 !== 'undefined' && d3.parliament) {
             var govSeats = gov.reduce(function(sum, p) { return sum + p.seats; }, 0);
@@ -57,7 +60,6 @@ on-arrival: {!
             }
         }
 
-        // 2. Render simple text list underneath
         var textEl = document.getElementById('status_party_positions');
         if (textEl) {
             function formatList(arr) {
@@ -110,9 +112,10 @@ on-arrival: {!
 
 = Balance in the Volkstag
 
-{!<svg id="sidebar_parliament" class="parliament-tooltip-target" style="width: 100%; display: block; margin: 0 auto;"></svg>!}
-
-{!<div id="status_party_positions" style="margin-top: 0.6em;"></div>!}
+{!<div id="sidebar_parliament_wrapper">
+  <svg id="sidebar_parliament" class="parliament-tooltip-target" style="width: 100%; display: block; margin: 0 auto;"></svg>
+  <div id="status_party_positions" style="margin-top: 0.6em;"></div>
+</div>!}
 
 = Elections
 

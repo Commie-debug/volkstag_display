@@ -89,6 +89,19 @@ on-arrival: {!
     }
 !}
 on-display: {!
+    if (Q.elections_ongoing == 1) {
+        var container = document.getElementById('volkstag_container');
+        if (container) {
+            container.textContent = 'Voting is currently ongoing.';
+        } else {
+            setTimeout(function() {
+                var c = document.getElementById('volkstag_container');
+                if (c) c.textContent = 'Voting is currently ongoing.';
+            }, 50);
+        }
+        return;
+    }
+
     var styleId = 'dynamic-parliament-colors';
     if (!document.getElementById(styleId)) {
         var styleContent = ".seat.yes { fill: #006400 !important; }\n.seat.no { fill: #8B0000 !important; }\n.seat.abstain { fill: #888888 !important; }\n";
@@ -318,14 +331,12 @@ on-display: {!
 
 = Volkstag
 
+{!<div id="volkstag_container">
 <svg id="main_parliament" class="parliament-tooltip-target" style="width: 100%; display: block; margin: 0 auto;"></svg>
-
 <div style="display: flex; flex-wrap: wrap; gap: 2%; margin-top: 2em; align-items: flex-start;">
-
     <div style="flex: 1 1 55%; min-width: 300px;">
         <div id="dynamic_table_container"></div>
     </div>
-
     <div style="flex: 1 1 40%; min-width: 300px; background: rgba(0,0,0,0.05); padding: 1em; border: 1px solid #888; border-radius: 8px;">
         <h3 style="text-align: center; margin-top: 0; margin-bottom: 0.4em;">Motion Projections</h3>
         <div style="text-align: center; margin-bottom: 0.6em; font-size: 0.9em;">
@@ -333,14 +344,12 @@ on-display: {!
                 <input type="checkbox" id="include_all_seats" onchange="window.toggleIncludeAllSeats(this.checked)"> Include all seats
             </label>
         </div>
-        
         <svg id="mini_parliament" style="width: 100%; display: block; margin: 0 auto;"></svg>
-
         <div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 1em;">
             <div id="vote_pro_list" style="flex: 1; border: 1px solid #006400; padding: 5px; background: rgba(0,100,0,0.1);"></div>
             <div id="vote_abstain_list" style="flex: 1; border: 1px solid #888; padding: 5px; background: rgba(136,136,136,0.1);"></div>
             <div id="vote_anti_list" style="flex: 1; border: 1px solid #8B0000; padding: 5px; background: rgba(139,0,0,0.1);"></div>
         </div>
     </div>
-
 </div>
+</div>!}

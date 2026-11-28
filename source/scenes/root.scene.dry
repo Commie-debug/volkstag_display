@@ -18,7 +18,7 @@ on-arrival:{!
         { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party (Marxist)', ideology: 'Revolutionary Maoism', hex: '#D82E0F', seats: 30, position: 'Toleration', delegates: 0, votes: 4 },
         { id: 'jnef', acronym: 'JNEF', name: 'Joukius Nationale Einheitsfront', ideology: 'Joukism', hex: '#443D44', seats: 68, position: 'Toleration', delegates: 0, votes: 9 },
         { id: 'anef', acronym: 'ANEF', name: 'Autumnian National Einheintsfront', ideology: 'Big-tent Schleicherism, Joukism', hex: '#667075', seats: 274, position: 'Toleration', delegates: 0, votes: 36 },
-        { id: 'rcp', acronym: 'RCP', name: 'Radical Centrist Party', ideology: 'Beer', hex: '#E6B81A', seats: 107, position: 'Toleration', delegates: 0, votes: 14 },
+        { id: 'rcp', acronym: 'RCP', name: 'Radical Centrist Party', ideology: 'Beer', hex: '#E6B81A', seats: 106, position: 'Toleration', delegates: 0, votes: 14 },
         { id: 'nvp', acronym: 'NVP', name: 'National Volkspartei', ideology: 'Religious Fanaticism', hex: '#4D3466', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
         { id: 'mp', acronym: 'MP', name: 'Mystery Party', ideology: 'Mysteryisms (Esoteric, classical)', hex: '#C5CFD6', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'kautfur', acronym: 'KautFur', name: 'Kautskyist-Abstentionist Autumnian Party for the Dictatorship of the Furry-class', ideology: 'Furry-interests', hex: '#D49B6A', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
@@ -30,7 +30,7 @@ on-arrival:{!
         { id: 'lcp', acronym: 'LCP', name: 'Liberal Communist Party', ideology: 'Big-tent Communism to Liberalism', hex: '#F24900', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'rose', acronym: 'ROSE', name: 'People\'s Interest', ideology: 'DemSoc, Decentralization', hex: '#D99B16', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'N/A', hex: '#808080', seats: 78, position: 'Toleration', delegates: 0, votes: 0 }
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'N/A', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
     window._paramilitary_data = [

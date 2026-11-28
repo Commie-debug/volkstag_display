@@ -92,11 +92,11 @@ on-display: {!
     if (Q.elections_ongoing == 1) {
         var container = document.getElementById('volkstag_container');
         if (container) {
-            container.textContent = 'Voting is currently ongoing.';
+            container.textContent = 'Election is currently ongoing.';
         } else {
             setTimeout(function() {
                 var c = document.getElementById('volkstag_container');
-                if (c) c.textContent = 'Voting is currently ongoing.';
+                if (c) c.textContent = 'Election is currently ongoing.';
             }, 50);
         }
         return;

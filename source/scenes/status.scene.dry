@@ -5,7 +5,7 @@ on-arrival: {!
     setTimeout(function() {
         if (Q.elections_ongoing == 1) {
             var parlWrap = document.getElementById('sidebar_parliament_wrapper');
-            if (parlWrap) parlWrap.textContent = 'Voting is currently ongoing.';
+            if (parlWrap) parlWrap.textContent = 'Election is currently ongoing.';
             return;
         }
 

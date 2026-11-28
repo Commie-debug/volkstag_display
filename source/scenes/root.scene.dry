@@ -8,7 +8,7 @@ go-to: post_event if started = 1; start_menu_2 if started = 0
 new-page: true
 go-to: start_menu
 on-arrival:{!
-    window._parliament_data_old = [
+    window._parliament_data = [
         { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'Syncretic, Pro-Moderation', hex: '#225361', seats: 178, position: 'Opposition', delegates: 7, votes: 0 },
         { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party (Marxist)', ideology: 'Dengism', hex: '#EE1C25', seats: 84, position: 'Opposition', delegates: 3, votes: 0 },
         { id: 'anef', acronym: 'ANEF', name: 'Autumnian National Einheitsfront', ideology: 'Big-tent Schleicherism', hex: '#71797E', seats: 178, position: 'Coalition', delegates: 13, votes: 0 },

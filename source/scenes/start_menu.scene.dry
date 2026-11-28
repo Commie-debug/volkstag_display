@@ -102,6 +102,8 @@ on-display: {!
         return;
     }
 
+    var votingEnabled = (Q.enable_voting == 1);
+
     var styleId = 'dynamic-parliament-colors';
     if (!document.getElementById(styleId)) {
         var styleContent = ".seat.yes { fill: #006400 !important; }\n.seat.no { fill: #8B0000 !important; }\n.seat.abstain { fill: #888888 !important; }\n";
@@ -128,7 +130,7 @@ on-display: {!
 
         var tableContainer = document.getElementById('dynamic_table_container');
         if (tableContainer) {
-            var html = '<table>';
+            var html = votingEnabled ? '<table>' : '<table style="margin: 0 auto;">';
             html += '<tr>' +
                     '<th style="text-align: left; padding-right: 15px;">Party</th>' +
                     '<th style="text-align: left; padding-right: 15px;">Ideology</th>' +
@@ -151,12 +153,19 @@ on-display: {!
             tableContainer.innerHTML = window.displayText ? window.displayText(html) : html;
         }
 
+        var votingPanel = document.getElementById('voting_calculator_panel');
+        if (!votingEnabled) {
+            if (votingPanel) votingPanel.style.display = 'none';
+            return;
+        }
+        if (votingPanel) votingPanel.style.display = 'block';
+
         window.updateVotingUI = function() {
             var proList = document.getElementById('vote_pro_list');
             var antiList = document.getElementById('vote_anti_list');
             var abstainList = document.getElementById('vote_abstain_list');
             var includeAll = !!window._includeAllSeats;
-            
+
             var proCount = 0, antiCount = 0, abstainCount = 0;
             var proHtml = "", antiHtml = "", abstainHtml = "";
 
@@ -214,7 +223,6 @@ on-display: {!
                 var state = window._voteState[p.id];
                 var activeDel = state.pro + state.anti;
 
-                
                 var proSeats = 0, absSeats = 0, antiSeats = 0;
                 if (activeDel === 0) {
                     absSeats = p.seats;
@@ -227,7 +235,7 @@ on-display: {!
                     var label = p.acronym + (del > 1 ? ' (' + count + ' Del)' : '');
                     var html = '<div style="margin-bottom: 6px; font-size: 0.85em; padding-bottom: 6px; border-bottom: 1px dotted rgba(0,0,0,0.2);">' +
                                '<span style="display:inline-block; width: 10px; height: 10px; background:' + p.hex + '"></span> <b>' + label + '</b> (' + seats + ')<br>';
-                    
+
                     if (del === 1) {
                         html += '<select style="margin-top:2px;" onchange="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', this.value, 1)">' +
                                 '<option value="pro" ' + (bloc === 'pro' ? 'selected' : '') + '>In Favour</option>' +
@@ -239,7 +247,7 @@ on-display: {!
                         if (bloc !== 'pro') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'pro\', 1)">1 to Pro</button>';
                         if (bloc !== 'abstain') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'abstain\', 1)">1 to Abs</button>';
                         if (bloc !== 'anti') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'anti\', 1)">1 to Anti</button>';
-                        
+
                         if (count > 1) {
                             html += '<br>';
                             if (bloc !== 'pro') html += '<button style="' + btnStyle + '" onclick="window.moveDelegate(\'' + p.id + '\', \'' + bloc + '\', \'pro\', ' + count + ')">All to Pro</button>';
@@ -291,7 +299,7 @@ on-display: {!
                     var wMini = elMini.parentElement.offsetWidth || 300;
                     elMini.setAttribute('width', wMini);
                     elMini.setAttribute('height', Math.round(wMini * 0.50));
-                    
+
                     var parlMini = d3.parliament().width(wMini).height(Math.round(wMini * 0.50)).innerRadiusCoef(0.4);
                     parlMini.enter.fromCenter(false).smallToBig(false);
                     parlMini.exit.toCenter(false).bigToSmall(false);
@@ -304,7 +312,6 @@ on-display: {!
             window._includeAllSeats = !!checked;
             window.updateVotingUI();
         };
-
 
         window.moveDelegate = function(partyId, fromBloc, toBloc, amount) {
             amount = parseInt(amount, 10);
@@ -337,7 +344,7 @@ on-display: {!
     <div style="flex: 1 1 55%; min-width: 300px;">
         <div id="dynamic_table_container"></div>
     </div>
-    <div style="flex: 1 1 40%; min-width: 300px; background: rgba(0,0,0,0.05); padding: 1em; border: 1px solid #888; border-radius: 8px;">
+    <div id="voting_calculator_panel" style="display: none; flex: 1 1 40%; min-width: 300px; background: rgba(0,0,0,0.05); padding: 1em; border: 1px solid #888; border-radius: 8px;">
         <h3 style="text-align: center; margin-top: 0; margin-bottom: 0.4em;">Motion Projections</h3>
         <div style="text-align: center; margin-bottom: 0.6em; font-size: 0.9em;">
             <label style="cursor: pointer;">

@@ -233,4 +233,4 @@ on-arrival: {!
 
 = Autumnswehr(Armed Forces)
 
-{!<img src="img/Autumnswehr.webp" style="width: 95%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}
+{!<img src="Autumnswehr.webp" style="width: 95%; height: auto; border: 4px solid #876; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3); display: block; margin: 0 auto;">!}

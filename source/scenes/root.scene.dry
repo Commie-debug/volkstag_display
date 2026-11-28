@@ -48,6 +48,8 @@ on-arrival:{!
         { id: 'aep', name: 'Armed Enviornmental Protectors ', shortname: 'AEP', size: '12,000', militancy: 'Low', loyalty: 'EPA', leader: 'Unusualshiny' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '12,000', militancy: 'Medium-High', loyalty: 'LCP', leader: 'Collective Leadership ' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
+        { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
+        { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '50,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '212,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 

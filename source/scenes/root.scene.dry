@@ -45,7 +45,7 @@ on-arrival:{!
         { id: 'ivp', name: 'Islamic Voice for Peace', shortname: 'IVP', size: '500,000', militancy: 'Nonexistent', loyalty: 'UIR', leader: 'None' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '252,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
-        { id: 'aep', name: 'Armed Enviornmental Protectors ', shortname: 'AEP', size: '10,000', militancy: 'Low', loyalty: 'EPA', leader: 'Unusualshiny' },
+        { id: 'aep', name: 'Armed Enviornmental Protectors ', shortname: 'AEP', size: '12,000', militancy: 'Low', loyalty: 'EPA', leader: 'Unusualshiny' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '12,000', militancy: 'Medium-High', loyalty: 'LCP', leader: 'Collective Leadership ' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '212,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }

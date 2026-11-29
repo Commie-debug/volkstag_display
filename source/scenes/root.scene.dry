@@ -29,7 +29,7 @@ on-arrival:{!
         { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'lcp', acronym: 'LCP', name: 'Liberal Communist Party', ideology: 'Big-tent Communism to Liberalism', hex: '#F24900', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
-        { id: 'rose', acronym: 'ROSE', name: 'People\'s Interest', ideology: 'DemSoc, Decentralization', hex: '#D99B16', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'N/A', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
@@ -57,6 +57,7 @@ on-arrival:{!
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '50,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
+        { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'JNEF & ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 

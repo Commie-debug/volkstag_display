@@ -82,7 +82,6 @@ on-arrival:{!
         'LB': 'neutral',
 
         // Neutralists
-        'FWB': 'neutral',
         'FB': 'neutral',
         'MDL': 'neutral',
         'DDF': 'neutral',

@@ -105,6 +105,10 @@ header {
   color: #ffffff;
 }
 #header-links a:nth-of-type(3) {
+  background-color: #000000;
+  color: #ffffff;
+}
+#header-links a:nth-of-type(4) {
   background-color: #D8B72B;
   color: #ffffff;
 }

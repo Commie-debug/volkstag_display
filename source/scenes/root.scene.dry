@@ -57,7 +57,7 @@ on-arrival:{!
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
         { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '20,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
-        { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '50,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
+        { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '70,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'JNEF & ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
@@ -343,7 +343,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AA', strength: 90000 },
-            { name: 'BWT', strength: 50000 },
+            { name: 'BWT', strength: 70000 },
             { name: 'FD', strength: 45000 },
             { name: 'KC', strength: 20000 },
             { name: 'HbstK', strength: 8000 },

@@ -190,7 +190,7 @@ on-arrival:{!
     },
     nordpreuben: {
         name: 'Nordpreußen',
-        control: 0.5,
+        control: 0.0,
         rfa: [
             { name: 'LAA', strength: 15000 },
             { name: 'RGC', strength: 100000 },

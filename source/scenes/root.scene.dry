@@ -214,7 +214,7 @@ on-arrival:{!
     },
     southdaneland: {
         name: 'South Daneland',
-        control: 0.5,
+        control: 1,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 3000 },
@@ -427,7 +427,7 @@ on-arrival:{!
     },
     viento: {
         name: 'Viento',
-        control: 0.5,
+        control: 1,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 10000 },

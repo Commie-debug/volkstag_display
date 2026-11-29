@@ -56,6 +56,7 @@ on-arrival:{!
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
+        { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '20,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '50,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'JNEF & ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
@@ -415,6 +416,7 @@ on-arrival:{!
             { name: 'ADD', strength: 158969 },
             { name: 'KC', strength: 15000 },
             { name: 'MDL', strength: 12500 },
+            { name: 'GB', strength: 12500 },
             { name: 'AB', strength: 8000 },
             { name: 'IRFB', strength: 7000 },
             { name: 'AA', strength: 4000 },

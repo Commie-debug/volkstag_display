@@ -235,7 +235,7 @@ on-arrival:{!
     },
     flemland: {
         name: 'Flemland',
-        control: 0.5,
+        control: 1,
         rfa: [
             { name: 'LAA', strength: 5000 },
             { name: 'RGC', strength: 11333 },

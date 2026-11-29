@@ -48,7 +48,6 @@ on-arrival:{!
         { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'Medium', loyalty: 'BSP', leader: 'Hedius Barel' },
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
-        { id: 'ivp', name: 'Islamic Voice for Peace', shortname: 'IVP', size: '500,000', militancy: 'Nonexistent', loyalty: 'UIR', leader: 'None' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
         { id: 'aep', name: 'Armed Enviornmental Protectors ', shortname: 'AEP', size: '12,000', militancy: 'Low', loyalty: 'EPA', leader: 'Unusualshiny' },
@@ -58,9 +57,43 @@ on-arrival:{!
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
         { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '20,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '70,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
+        { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '500,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'JNEF & ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
+
+    Q.revolt_sides = {
+        // RFA
+        'LAA': 'rfa',
+        'RGC': 'rfa',
+        'KC': 'neutral',
+        'ANW': 'rfa',
+
+        // Loyalists
+        'ASMPPO': 'loyalist',
+        'LEJJA': 'loyalist',
+        'FWB': 'loyalist',
+        'IRGC': 'loyalist',
+
+        // Neutralists
+        'FB': 'neutral',
+        'MDL': 'neutral',
+        'BOV': 'neutral',
+        'AB': 'neutral',
+        'HPM': 'neutral',
+        'AA': 'neutral',
+        'JSDL': 'neutral',
+        'FD': 'neutral',
+        'LB': 'neutral',
+        'AEP': 'neutral',
+        'LCLL': 'neutral',
+        'GEU': 'neutral',
+        'HbstK': 'neutral',
+        'GB': 'neutral',
+        'BWT': 'neutral',
+        'IRFB': 'neutral',
+        'ADD': 'neutral'
+    };
 
     if (window._parliament_data && window._parliament_data.length) {
         window._parliament_data.sort(function(a, b) {
@@ -251,6 +284,7 @@ on-arrival:{!
         neutral: [
             { name: 'FB', strength: 100000 },
             { name: 'AA', strength: 30000 },
+            { name: 'DDF', strength: 500000 },
             { name: 'FD', strength: 25000 },
             { name: 'AB', strength: 12000 },
             { name: 'AEP', strength: 3000 },

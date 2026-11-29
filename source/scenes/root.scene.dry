@@ -215,7 +215,6 @@ on-arrival:{!
             { name: 'FD', strength: 30000 },
             { name: 'AB', strength: 25000 },
             { name: 'AA', strength: 20000 },
-            { name: 'HbstK', strength: 15000 },
             { name: 'IRFB', strength: 12000 },
             { name: 'HPM', strength: 10000 },
             { name: 'LB', strength: 7000 },
@@ -241,7 +240,6 @@ on-arrival:{!
         neutral: [
             { name: 'FD', strength: 60000 },
             { name: 'AA', strength: 35000 },
-            { name: 'HbstK', strength: 25000 },
             { name: 'AB', strength: 20000 },
             { name: 'IRFB', strength: 16000 },
             { name: 'LB', strength: 6000 },
@@ -265,7 +263,6 @@ on-arrival:{!
             { name: 'AB', strength: 20000 },
             { name: 'FD', strength: 12000 },
             { name: 'AA', strength: 6000 },
-            { name: 'HbstK', strength: 3000 },
             { name: 'HPM', strength: 1500 }
         ]
     },
@@ -337,7 +334,6 @@ on-arrival:{!
             { name: 'AA', strength: 25000 },
             { name: 'IRFB', strength: 18000 },
             { name: 'FD', strength: 10000 },
-            { name: 'HbstK', strength: 10000 },
             { name: 'HPM', strength: 5000 },
             { name: 'AEP', strength: 4000 },
             { name: 'LB', strength: 2500 },
@@ -384,7 +380,6 @@ on-arrival:{!
             { name: 'BWT', strength: 70000 },
             { name: 'FD', strength: 45000 },
             { name: 'KC', strength: 20000 },
-            { name: 'HbstK', strength: 8000 },
             { name: 'BOV', strength: 5000 },
             { name: 'AEP', strength: 1500 }
         ]
@@ -408,7 +403,6 @@ on-arrival:{!
             { name: 'JSDL', strength: 7000 },
             { name: 'IRFB', strength: 6000 },
             { name: 'FD', strength: 5000 },
-            { name: 'HbstK', strength: 5000 },
             { name: 'HPM', strength: 3500 },
             { name: 'GEU', strength: 3000 },
             { name: 'AEP', strength: 1500 }
@@ -433,7 +427,7 @@ on-arrival:{!
             { name: 'FD', strength: 20000 },
             { name: 'AA', strength: 15000 },
             { name: 'KC', strength: 8000 },
-            { name: 'HbstK', strength: 4000 },
+            { name: 'HbstK', strength: 70000 },
             { name: 'IRFB', strength: 4000 },
             { name: 'HPM', strength: 3000 }
         ]

@@ -260,7 +260,7 @@ on-arrival:{!
     },
     francia: {
         name: 'Francia',
-        control: 0.5,
+        control: 1,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 25000 },

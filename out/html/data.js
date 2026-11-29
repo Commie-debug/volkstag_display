@@ -44,11 +44,11 @@ const tooltipList = [
     },
     {
     searchString: "coal-tol",
-    explanationText: "Abstain/Did not vote"
+    explanationText: "Toleration"
     },
     {
     searchString: "coal-opp",
-    explanationText: "Abstain/Did not vote"
+    explanationText: "Opposition"
     },
 ];
 

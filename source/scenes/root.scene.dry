@@ -416,7 +416,7 @@ on-arrival:{!
             { name: 'ADD', strength: 158969 },
             { name: 'KC', strength: 15000 },
             { name: 'MDL', strength: 12500 },
-            { name: 'GB', strength: 12500 },
+            { name: 'GB', strength: 20000 },
             { name: 'AB', strength: 8000 },
             { name: 'IRFB', strength: 7000 },
             { name: 'AA', strength: 4000 },

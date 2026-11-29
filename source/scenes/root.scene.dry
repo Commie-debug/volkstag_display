@@ -262,6 +262,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AB', strength: 20000 },
+            { name: 'AEP', strength: 12000 },
             { name: 'FD', strength: 12000 },
             { name: 'AA', strength: 6000 },
         ]
@@ -287,7 +288,6 @@ on-arrival:{!
             { name: 'DDF', strength: 500000 },
             { name: 'FD', strength: 25000 },
             { name: 'AB', strength: 12000 },
-            { name: 'AEP', strength: 3000 },
             { name: 'IRFB', strength: 2000 },
             { name: 'LCLL', strength: 2000 }
         ]
@@ -335,7 +335,6 @@ on-arrival:{!
             { name: 'AA', strength: 25000 },
             { name: 'IRFB', strength: 18000 },
             { name: 'FD', strength: 10000 },
-            { name: 'AEP', strength: 4000 },
             { name: 'LCLL', strength: 2000 }
         ]
     },
@@ -357,7 +356,6 @@ on-arrival:{!
             { name: 'FD', strength: 35000 },
             { name: 'AB', strength: 5000 },
             { name: 'AA', strength: 2000 },
-            { name: 'AEP', strength: 2000 },
         ]
     },
     bayer: {
@@ -379,7 +377,6 @@ on-arrival:{!
         neutral: [
             { name: 'AA', strength: 90000 },
             { name: 'FD', strength: 45000 },
-            { name: 'AEP', strength: 1500 }
         ]
     },
     polk: {
@@ -402,7 +399,6 @@ on-arrival:{!
             { name: 'IRFB', strength: 6000 },
             { name: 'FD', strength: 5000 },
             { name: 'GEU', strength: 3000 },
-            { name: 'AEP', strength: 1500 }
         ]
     },
     hungry: {

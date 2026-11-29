@@ -38,6 +38,17 @@ const tooltipList = [
     searchString: "abstain",
     explanationText: "Abstain/Did not vote"
     },
+    {
+    searchString: "coal-gov",
+    explanationText: "Coalition"
+    },
+    {
+    searchString: "coal-tol",
+    explanationText: "Abstain/Did not vote"
+    },
+    {
+    searchString: "coal-opp",
+    explanationText: "Abstain/Did not vote"
+    },
 ];
-
 

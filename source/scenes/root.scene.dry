@@ -78,6 +78,7 @@ on-arrival:{!
         // Neutralists
         'FB': 'neutral',
         'MDL': 'neutral',
+        'DDF': 'neutral',
         'BOV': 'neutral',
         'AB': 'neutral',
         'HPM': 'neutral',

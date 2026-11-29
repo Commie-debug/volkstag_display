@@ -308,7 +308,7 @@ on-arrival:{!
     },
     swissen: {
         name: 'Swissen',
-        control: 0.5,
+        control: 1,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 2000 },
@@ -402,7 +402,7 @@ on-arrival:{!
     },
     italia: {
         name: 'Italia',
-        control: 0.5,
+        control: 0.0,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 40000 },

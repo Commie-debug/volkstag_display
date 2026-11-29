@@ -162,7 +162,7 @@ on-arrival:{!
     Q.revolt_provinces = {
     daskapital: {
         name: 'Das Kapital',
-        control: 0.5,
+        control: 0.0,
         rfa: [
             { name: 'LAA', strength: 2000 },
             { name: 'RGC', strength: 11336 },

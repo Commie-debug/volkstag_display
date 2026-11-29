@@ -55,6 +55,7 @@ on-arrival:{!
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
+        { id: 'zvc', name: 'Zealous Volunteer Corps', shortname: 'ZVC', size: '75,000', militancy: 'High', loyalty: 'PPZ', leader: 'Amur Cactus' },
         { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '20,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '70,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '500,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
@@ -66,32 +67,34 @@ on-arrival:{!
         // RFA
         'LAA': 'rfa',
         'RGC': 'rfa',
-        'KC': 'neutral',
+        'KC': 'rfa',
         'ANW': 'rfa',
+        'ZVC': 'rfa',
 
         // Loyalists
         'ASMPPO': 'loyalist',
         'LEJJA': 'loyalist',
         'FWB': 'loyalist',
+        'BWT': 'loyalist',
+        'BOV': 'neutral',
         'IRGC': 'loyalist',
+        'HPM': 'neutral',
+        'LB': 'neutral',
 
         // Neutralists
+        'FWB': 'neutral',
         'FB': 'neutral',
         'MDL': 'neutral',
         'DDF': 'neutral',
-        'BOV': 'neutral',
         'AB': 'neutral',
-        'HPM': 'neutral',
         'AA': 'neutral',
         'JSDL': 'neutral',
         'FD': 'neutral',
-        'LB': 'neutral',
         'AEP': 'neutral',
         'LCLL': 'neutral',
         'GEU': 'neutral',
         'HbstK': 'neutral',
         'GB': 'neutral',
-        'BWT': 'neutral',
         'IRFB': 'neutral',
         'ADD': 'neutral'
     };
@@ -322,6 +325,7 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 60000 },
             { name: 'ANW', strength: 45000 },
+            { name: 'ZVC', strength: 75000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [

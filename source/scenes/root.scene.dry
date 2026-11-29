@@ -283,7 +283,7 @@ on-arrival:{!
     },
     badland: {
         name: 'Badland',
-        control: 0.5,
+        control: 0.0,
         rfa: [
             { name: 'RGC', strength: 60000 },
             { name: 'ANW', strength: 45000 },

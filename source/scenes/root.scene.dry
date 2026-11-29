@@ -330,7 +330,7 @@ on-arrival:{!
     },
     bayer: {
         name: 'Bayer',
-        control: 0.5,
+        control: 1,
         rfa: [
             { name: 'LAA', strength: 20000 },
             { name: 'RGC', strength: 11333 },

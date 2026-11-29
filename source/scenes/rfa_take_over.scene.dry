@@ -1,0 +1,155 @@
+title: RFA Revolt Status
+new-page: true
+on-display: {!
+    var provinces = Q.revolt_provinces || {};
+
+    function getMilText(name) {
+        var list = window._paramilitary_data || [];
+        var key = String(name || '').trim().toLowerCase();
+        for (var i = 0; i < list.length; i++) {
+            var p = list[i];
+            if ((p.shortname && String(p.shortname).trim().toLowerCase() === key) ||
+                (p.name && String(p.name).trim().toLowerCase() === key) ||
+                (p.id && String(p.id).trim().toLowerCase() === key)) {
+                return p.militancy ? String(p.militancy).trim() : 'Unknown';
+            }
+        }
+        return 'N/A';
+    }
+
+    function getMilWeight(name) {
+        var txt = getMilText(name).toLowerCase();
+        var weights = {
+            'nonexistent': 0,
+            'very low': 0.15,
+            'low': 0.30,
+            'low-medium': 0.40,
+            'medium-low': 0.40,
+            'medium': 0.55,
+            'medium-high': 0.70,
+            'high': 0.80,
+            'very high': 0.90,
+            'really high': 0.95
+        };
+        return weights[txt] !== undefined ? weights[txt] : 0.55;
+    }
+
+    function calcSide(groups) {
+        var str = 0, weight = 0;
+        (groups || []).forEach(function(g) {
+            if (g.strength > 0) {
+                str += g.strength;
+                weight += g.strength * getMilWeight(g.name);
+            }
+        });
+        return { strength: str, weight: weight };
+    }
+
+    function getBalance(p) {
+        if (typeof p.control === 'number') {
+            return Math.max(0, Math.min(1, p.control));
+        }
+        var r = calcSide(p.rfa);
+        var l = calcSide(p.loyalist);
+        return (r.weight + l.weight > 0) ? l.weight / (r.weight + l.weight) : 0.5;
+    }
+
+    function redToBlue(t) {
+        var r = Math.round(215 + (30 - 215) * t);
+        var g = Math.round(35 + (95 - 35) * t);
+        var b = Math.round(30 + (215 - 30) * t);
+        return 'rgb(' + r + ',' + g + ',' + b + ')';
+    }
+
+    function makeTable(title, groups, color, totalStrength) {
+        var html = '<h4 style="margin: 14px 0 4px 0; color: ' + color + ';">' + title + '</h4>';
+        html += '<table><tr>' +
+                '<th style="text-align: left; padding-right: 15px;">Group</th>' +
+                '<th style="text-align: center; padding-right: 15px;">Strength</th>' +
+                '<th style="text-align: center;">Militancy</th>' +
+                '</tr>';
+
+        var active = (groups || []).filter(function(g) { return g.strength > 0; });
+        if (!active.length) {
+            html += '<tr><td colspan="3">None</td></tr>';
+        } else {
+            active.forEach(function(g) {
+                html += '<tr>' +
+                        '<td style="padding-right: 15px;">' + g.name + '</td>' +
+                        '<td style="text-align: center; padding-right: 15px;">' + g.strength.toLocaleString() + '</td>' +
+                        '<td style="text-align: center;">' + getMilText(g.name) + '</td>' +
+                        '</tr>';
+            });
+            if (typeof totalStrength === 'number') {
+                html += '<tr style="font-weight: bold;">' +
+                        '<td style="padding-right: 15px;">Total</td>' +
+                        '<td style="text-align: center; padding-right: 15px;">' + totalStrength.toLocaleString() + '</td>' +
+                        '<td style="text-align: center;">—</td>' +
+                        '</tr>';
+            }
+        }
+        return html + '</table>';
+    }
+
+    window.showRevoltProvince = function(id) {
+        var p = provinces[id];
+        var panel = document.getElementById('revolt_panel');
+        if (!p || !panel) return;
+
+        var rfa = calcSide(p.rfa);
+        var loy = calcSide(p.loyalist);
+        var bal = getBalance(p);
+        var rfaPct = Math.round((1 - bal) * 100);
+        var loyPct = 100 - rfaPct;
+
+        var html = '<h3 style="text-align: center; margin: 12px 0 8px 0;">' + p.name + '</h3>';
+        html += '<div style="display: flex; justify-content: space-between; font-size: 0.85em; margin-bottom: 3px;">' +
+                '<span><b>RFA:</b> ' + rfaPct + '%</span>' +
+                '<span><b>Loyalists:</b> ' + loyPct + '%</span>' +
+                '</div>' +
+                '<div style="height: 12px; display: flex; border: 1px solid #000;">' +
+                '<div style="width: ' + rfaPct + '%; background: #d7231e;"></div>' +
+                '<div style="width: ' + loyPct + '%; background: #1e5fd7;"></div>' +
+                '</div>';
+
+        html += makeTable('RFA', p.rfa, '#d7231e', rfa.strength);
+        html += makeTable('Loyalists', p.loyalist, '#1e5fd7', loy.strength);
+        html += makeTable('Neutralists', p.neutral, '#2e9e4f', null);
+
+        panel.innerHTML = window.displayText ? window.displayText(html) : html;
+    };
+
+    setTimeout(function() {
+        var map = document.getElementById('revolt_map');
+        if (map) {
+            map.querySelectorAll('.province').forEach(function(path) {
+                var p = provinces[path.getAttribute('data-province')];
+                if (p) path.style.fill = redToBlue(getBalance(p));
+            });
+        }
+        window.showRevoltProvince('daskapital');
+    }, 50);
+!}
+
+= RFA Revolt Status
+
+{!<svg id="revolt_map" viewBox="0 0 1000 775" style="display: block; width: 100%; max-width: 1000px; height: auto; margin: auto; border: 3px solid #3B3B3B; border-radius: 6px; background-color: var(--content-bg-color-translucent);">
+  <style>
+    .province { stroke: #000000; stroke-width: 2px; stroke-linejoin: round; }
+    .province:hover { opacity: 0.8; filter: brightness(1.25); cursor: pointer; }
+  </style>
+  <text x="500" y="756" text-anchor="middle" font-size="26" fill="currentColor">Click on provinces to view specific information</text>
+  <path data-province="southdaneland" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('southdaneland');" d="M 292,28 L 318,28 321,55 314,72 335,86 355,96 376,98 376,112 356,127 340,128 330,134 318,137 302,125 288,112 281,95 288,86 276,68 278,42 Z M 336,56 L 366,48 370,62 353,76 338,68 Z M 396,48 L 419,54 430,62 410,74 402,85 397,65 Z M 369,64 L 390,66 399,80 382,83 367,74 Z M 322,60 L 334,60 330,70 Z M 371,84 L 384,86 380,93 Z M 268,56 L 276,58 274,65 Z"><title>South Daneland</title></path>
+  <path data-province="nordpreuben" class="province" fill="#1e5fd7" fill-rule="evenodd" onclick="window.showRevoltProvince('nordpreuben');" d="M 302,125 L 318,137 330,134 340,128 356,127 376,112 408,102 440,92 465,110 495,118 535,104 585,85 630,73 665,95 710,82 735,50 752,22 768,15 792,42 824,68 817,94 812,108 820,122 795,140 760,146 735,154 705,134 675,134 648,145 615,146 590,158 574,170 552,174 555,200 560,222 555,250 568,270 565,285 542,278 518,274 505,260 496,274 474,280 450,290 432,304 414,308 416,324 400,332 389,344 382,366 390,376 378,382 348,375 330,354 312,344 300,326 296,305 272,298 248,282 235,262 250,252 265,244 256,222 272,212 276,195 286,172 302,158 295,140 Z M 746,56 L 760,36 764,62 746,66 Z M 454,77 L 477,86 470,100 455,94 Z M 510,44 L 530,52 525,60 508,52 Z"><title>Nordpreußen</title></path>
+  <path data-province="daskapital" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('daskapital');" d="M 465,177 L 478,177 488,185 504,183 510,194 513,215 510,230 515,238 500,241 486,240 476,245 462,240 464,226 450,220 452,206 462,198 464,188 Z"><title>Das Kapital</title></path>
+  <path data-province="flemland" class="province" fill="#1e5fd7" fill-rule="evenodd" onclick="window.showRevoltProvince('flemland');" d="M 302,125 L 295,140 302,158 286,172 276,195 272,212 256,222 265,244 250,252 235,262 248,282 224,292 206,304 186,312 186,326 202,344 188,355 168,354 150,344 136,336 135,320 118,330 98,324 72,326 48,332 26,322 10,312 12,290 20,274 50,266 82,255 94,242 112,222 126,200 134,172 150,172 165,155 180,150 200,145 216,152 224,138 238,134 256,130 260,142 272,145 276,128 288,124 Z M 148,176 L 176,184 172,208 148,205 144,188 Z"><title>Flemland</title></path>
+  <path data-province="francia" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('francia');" d="M 10,312 L 26,322 48,332 72,326 98,324 118,330 135,320 136,336 150,344 168,354 188,355 202,344 205,364 225,370 250,376 265,382 252,398 244,418 238,438 248,456 222,464 202,476 188,494 178,514 170,524 172,546 162,546 154,528 162,510 140,496 138,472 126,454 120,436 98,434 86,420 78,405 65,398 62,384 45,382 38,366 18,360 18,336 8,322 Z"><title>Francia</title></path>
+  <path data-province="badland" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('badland');" d="M 248,282 L 272,298 296,305 300,326 312,344 330,354 348,375 356,395 368,402 362,430 366,452 355,478 340,488 325,486 312,474 312,460 300,452 282,454 266,456 248,456 238,438 244,418 252,398 265,382 250,376 225,370 205,364 202,344 186,326 186,312 206,304 224,292 Z"><title>Badland</title></path>
+  <path data-province="bayer" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('bayer');" d="M 348,375 L 378,382 390,376 382,366 389,344 400,332 416,324 414,308 432,304 450,290 474,280 496,274 505,260 518,274 542,278 565,285 580,295 588,316 576,330 572,342 552,338 544,354 528,362 518,355 524,386 538,405 542,428 536,452 564,468 565,495 535,502 512,512 488,508 468,505 446,498 426,492 416,476 400,480 380,482 365,494 355,494 340,488 355,478 366,452 362,430 368,402 356,395 Z"><title>Bayer</title></path>
+  <path data-province="polk" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('polk');" d="M 565,285 L 568,270 555,250 560,222 555,200 552,174 574,170 590,158 615,146 648,145 675,134 705,134 735,154 760,146 795,140 820,122 812,108 817,94 846,102 854,125 860,160 865,185 844,198 836,208 854,220 852,246 860,270 870,290 865,304 848,316 832,342 824,366 828,378 805,368 780,360 750,358 722,362 702,372 684,376 668,364 648,346 624,340 600,336 584,342 572,342 576,330 588,316 580,295 Z"><title>Polk</title></path>
+  <path data-province="hungry" class="province" fill="#1e5fd7" fill-rule="evenodd" onclick="window.showRevoltProvince('hungry');" d="M 572,342 L 584,342 600,336 624,340 648,346 668,364 684,376 702,372 722,362 750,358 780,360 805,368 828,378 856,392 880,412 895,434 918,454 932,480 952,505 962,526 956,550 935,560 900,554 864,558 836,570 815,588 795,604 774,594 754,576 740,548 720,526 696,528 670,536 652,546 626,540 596,524 578,500 565,495 564,468 536,452 542,428 538,405 524,386 518,355 528,362 544,354 552,338 Z M 608,495 L 642,479 644,484 610,499 Z"><title>Hungry</title></path>
+  <path data-province="swissen" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('swissen');" d="M 248,456 L 266,456 282,454 300,452 312,460 312,474 325,486 340,488 355,494 342,506 336,518 324,514 310,508 304,524 290,536 276,528 270,510 256,522 240,536 216,534 202,516 184,522 170,524 178,514 188,494 202,476 222,464 Z"><title>Swissen</title></path>
+  <path data-province="italia" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('italia');" d="M 170,524 L 184,522 202,516 216,534 240,536 256,522 270,510 276,528 290,536 304,524 310,508 316,534 320,558 318,578 330,594 328,614 302,608 282,614 264,634 244,650 220,662 192,674 172,675 178,656 170,646 180,626 180,605 172,596 182,582 178,562 170,546 Z M 342,632 L 365,634 382,622 395,616 405,632 426,632 436,636 440,654 428,674 422,694 426,706 404,719 384,705 364,686 350,658 Z"><title>Italia</title></path>
+  <path data-province="viento" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('viento');" d="M 310,508 L 324,514 336,518 342,506 355,494 365,494 380,482 400,480 416,476 426,492 446,498 468,505 488,508 496,522 512,540 514,556 496,558 495,582 480,594 465,578 464,554 452,542 434,558 414,574 420,592 426,614 436,636 426,632 405,632 395,616 382,622 365,634 342,632 328,614 330,594 318,578 320,558 316,534 Z M 544,624 L 558,624 572,650 566,658 542,646 525,642 530,634 550,638 Z M 522,624 L 536,628 532,634 520,632 Z M 574,656 L 595,658 595,666 574,664 Z M 560,670 L 574,670 572,678 558,676 Z M 578,668 L 606,674 604,682 576,676 Z M 608,674 L 628,678 624,692 610,688 Z"><title>Viento</title></path>
+</svg>
+<div id="revolt_panel"></div>!}

@@ -92,11 +92,11 @@ on-display: {!
     if (Q.elections_ongoing == 1) {
         var container = document.getElementById('volkstag_container');
         if (container) {
-            container.textContent = 'Election is currently ongoing.';
+            container.textContent = 'Voting is currently ongoing.';
         } else {
             setTimeout(function() {
                 var c = document.getElementById('volkstag_container');
-                if (c) c.textContent = 'Election is currently ongoing.';
+                if (c) c.textContent = 'Voting is currently ongoing.';
             }, 50);
         }
         return;
@@ -296,7 +296,10 @@ on-display: {!
             if (elMini) {
                 elMini.innerHTML = "";
                 if (miniParliData.length > 0 && typeof d3 !== 'undefined') {
-                    var wMini = elMini.parentElement.offsetWidth || 300;
+                    var csMini = window.getComputedStyle(elMini.parentElement);
+                    var padMini = (parseFloat(csMini.paddingLeft) || 0) + (parseFloat(csMini.paddingRight) || 0);
+                    var wMini = Math.floor(elMini.parentElement.clientWidth - padMini);
+                    if (!wMini || wMini <= 0) wMini = 300;
                     elMini.setAttribute('width', wMini);
                     elMini.setAttribute('height', Math.round(wMini * 0.50));
 
@@ -359,4 +362,179 @@ on-display: {!
         </div>
     </div>
 </div>
+</div>!}
+
+@coalition
+title: Coalition Builder
+new-page: true
+on-arrival: {!
+    if (window._parliament_data && window._parliament_data.length) {
+        window._parliament_data.sort(function(a, b) {
+            if (a.id === 'ind' && b.id === 'ind') return 0;
+            if (a.id === 'ind') return -1;
+            if (b.id === 'ind') return 1;
+            return (a.seats || 0) - (b.seats || 0);
+        }).reverse();
+    }
+
+    window._coalitionState = {};
+    if (window._parliament_data) {
+        window._parliament_data.forEach(function(p) {
+            window._coalitionState[p.id] = 'opp';
+        });
+    }
+
+    if (typeof tooltipList !== 'undefined' && window._parliament_data) {
+        window._parliament_data.forEach(function(p) {
+            if (p.acronym && !tooltipList.some(function(t) { return t.searchString === p.acronym; })) {
+                tooltipList.push({
+                    searchString: p.acronym,
+                    explanationText: p.name + "<br><br>" + p.ideology
+                });
+            }
+        });
+    }
+
+    if (typeof colourList !== 'undefined' && window._parliament_data) {
+        window._parliament_data.forEach(function(p) {
+            if (p.acronym && !colourList.some(function(c) { return c.word === p.acronym; })) {
+                colourList.push({
+                    word: p.acronym,
+                    style: "color: " + p.hex + "; font-weight: bold;"
+                });
+            }
+        });
+    }
+!}
+on-display: {!
+    if (Q.elections_ongoing == 1) {
+        var container = document.getElementById('coalition_builder_container');
+        if (container) {
+            container.textContent = 'Voting is currently ongoing.';
+        } else {
+            setTimeout(function() {
+                var c = document.getElementById('coalition_builder_container');
+                if (c) c.textContent = 'Voting is currently ongoing.';
+            }, 50);
+        }
+        return;
+    }
+
+    var styleId = 'coalition-builder-colors';
+    if (!document.getElementById(styleId)) {
+        var styleElement = document.createElement('style');
+        styleElement.id = styleId;
+        styleElement.innerHTML =
+            '.seat.coal-gov { fill: #006400 !important; }\n' +
+            '.seat.coal-tol { fill: #FF8C00 !important; }\n' +
+            '.seat.coal-opp { fill: #8B0000 !important; }\n';
+        document.head.appendChild(styleElement);
+    }
+
+    setTimeout(function() {
+        window.updateCoalitionUI = function() {
+            if (!window._parliament_data) return;
+
+            var govList = document.getElementById('coalition_gov_list');
+            var tolList = document.getElementById('coalition_tol_list');
+            var oppList = document.getElementById('coalition_opp_list');
+
+            var govCount = 0, tolCount = 0, oppCount = 0;
+            var govHtml = '', tolHtml = '', oppHtml = '';
+
+            window._parliament_data.forEach(function(p) {
+                if (!p.seats || p.seats <= 0) return;
+
+                var bloc = window._coalitionState[p.id] || 'opp';
+                var itemHtml =
+                    '<div style="margin-bottom: 6px; font-size: 0.85em; padding-bottom: 6px; border-bottom: 1px dotted rgba(0,0,0,0.2);">' +
+                    '<span style="display: inline-block; width: 10px; height: 10px; background: ' + p.hex + '; border: 1px solid var(--border-color); vertical-align: middle;"></span> ' +
+                    '<b>' + p.acronym + '</b> (' + p.seats + ')<br>' +
+                    '<select style="margin-top: 2px;" onchange="window.setCoalitionBloc(\'' + p.id + '\', this.value)">' +
+                    '<option value="gov" ' + (bloc === 'gov' ? 'selected' : '') + '>Coalition</option>' +
+                    '<option value="tol" ' + (bloc === 'tol' ? 'selected' : '') + '>Toleration</option>' +
+                    '<option value="opp" ' + (bloc === 'opp' ? 'selected' : '') + '>Opposition</option>' +
+                    '</select>' +
+                    '</div>';
+
+                if (bloc === 'gov') {
+                    govCount += p.seats;
+                    govHtml += itemHtml;
+                } else if (bloc === 'tol') {
+                    tolCount += p.seats;
+                    tolHtml += itemHtml;
+                } else {
+                    oppCount += p.seats;
+                    oppHtml += itemHtml;
+                }
+            });
+
+            var totalSeats = govCount + tolCount + oppCount;
+            var govPct = totalSeats > 0 ? ((govCount / totalSeats) * 100).toFixed(1) : '0.0';
+            var tolPct = totalSeats > 0 ? ((tolCount / totalSeats) * 100).toFixed(1) : '0.0';
+            var oppPct = totalSeats > 0 ? ((oppCount / totalSeats) * 100).toFixed(1) : '0.0';
+
+            if (govList) {
+                govList.innerHTML = '<b>Coalition (' + govCount + ' - ' + govPct + '%)</b><hr>' + (window.displayText ? window.displayText(govHtml) : govHtml);
+            }
+            if (tolList) {
+                tolList.innerHTML = '<b>Toleration (' + tolCount + ' - ' + tolPct + '%)</b><hr>' + (window.displayText ? window.displayText(tolHtml) : tolHtml);
+            }
+            if (oppList) {
+                oppList.innerHTML = '<b>Opposition (' + oppCount + ' - ' + oppPct + '%)</b><hr>' + (window.displayText ? window.displayText(oppHtml) : oppHtml);
+            }
+
+            var parlData = [];
+            if (govCount > 0) parlData.push({ id: 'coal-gov', legend: 'Coalition', name: 'Coalition', seats: govCount });
+            if (tolCount > 0) parlData.push({ id: 'coal-tol', legend: 'Toleration', name: 'Toleration', seats: tolCount });
+            if (oppCount > 0) parlData.push({ id: 'coal-opp', legend: 'Opposition', name: 'Opposition', seats: oppCount });
+
+            var elParl = document.getElementById('coalition_parliament');
+            if (elParl) {
+                elParl.innerHTML = '';
+                if (parlData.length > 0 && typeof d3 !== 'undefined') {
+                    var csParl = window.getComputedStyle(elParl.parentElement);
+                    var padParl = (parseFloat(csParl.paddingLeft) || 0) + (parseFloat(csParl.paddingRight) || 0);
+                    var w = Math.floor(elParl.parentElement.clientWidth - padParl);
+                    if (!w || w <= 0) w = 500;
+                    elParl.setAttribute('width', w);
+                    elParl.setAttribute('height', Math.round(w * 0.50));
+
+                    var parl = d3.parliament().width(w).height(Math.round(w * 0.50)).innerRadiusCoef(0.4);
+                    parl.enter.fromCenter(false).smallToBig(false);
+                    parl.exit.toCenter(false).bigToSmall(false);
+                    d3.select('#coalition_parliament').datum(parlData).call(parl);
+                }
+            }
+        };
+
+        window.setCoalitionBloc = function(partyId, toBloc) {
+            window._coalitionState[partyId] = toBloc;
+            window.updateCoalitionUI();
+        };
+
+        window.resetCoalitionBuilder = function() {
+            if (!window._parliament_data) return;
+            window._parliament_data.forEach(function(p) {
+                window._coalitionState[p.id] = 'opp';
+            });
+            window.updateCoalitionUI();
+        };
+
+        window.updateCoalitionUI();
+    }, 150);
+!}
+
+= Coalition Builder
+
+{!<div id="coalition_builder_container" style="background: rgba(0,0,0,0.05); padding: 1em; border: 1px solid #888; border-radius: 8px;">
+    <div style="text-align: center; margin-bottom: 0.6em; font-size: 0.9em;">
+        <button type="button" onclick="window.resetCoalitionBuilder();" style="cursor: pointer; padding: 2px 8px; border: 1px solid #888; border-radius: 3px; background: #eee; font-size: 0.9em;">Reset</button>
+    </div>
+    <svg id="coalition_parliament" style="width: 100%; display: block; margin: 0 auto;"></svg>
+    <div style="display: flex; justify-content: space-between; gap: 10px; margin-top: 1em;">
+        <div id="coalition_gov_list" style="flex: 1; border: 1px solid #006400; padding: 5px; background: rgba(0,100,0,0.1);"></div>
+        <div id="coalition_tol_list" style="flex: 1; border: 1px solid #FF8C00; padding: 5px; background: rgba(255,140,0,0.1);"></div>
+        <div id="coalition_opp_list" style="flex: 1; border: 1px solid #8B0000; padding: 5px; background: rgba(139,0,0,0.1);"></div>
+    </div>
 </div>!}

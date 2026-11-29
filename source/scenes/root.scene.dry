@@ -50,7 +50,6 @@ on-arrival:{!
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
-        { id: 'aep', name: 'Armed Enviornmental Protectors ', shortname: 'AEP', size: '12,000', militancy: 'Low', loyalty: 'EPA', leader: 'Unusualshiny' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '13,000', militancy: 'Medium-High', loyalty: 'LCP', leader: 'Collective Leadership ' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
@@ -89,7 +88,6 @@ on-arrival:{!
         'AA': 'neutral',
         'JSDL': 'neutral',
         'FD': 'neutral',
-        'AEP': 'neutral',
         'LCLL': 'neutral',
         'GEU': 'neutral',
         'HbstK': 'neutral',
@@ -252,6 +250,7 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 3000 },
+            { name: 'KC', strength: 12000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -262,7 +261,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AB', strength: 20000 },
-            { name: 'AEP', strength: 12000 },
             { name: 'FD', strength: 12000 },
             { name: 'AA', strength: 6000 },
         ]

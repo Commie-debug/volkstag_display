@@ -61,6 +61,99 @@ on-arrival:{!
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
+    if (window._parliament_data && window._parliament_data.length) {
+        window._parliament_data.sort(function(a, b) {
+            if (a.id === 'ind' && b.id === 'ind') return 0;
+            if (a.id === 'ind') return -1;
+            if (b.id === 'ind') return 1;
+            return (a.seats || 0) - (b.seats || 0);
+        }).reverse();
+
+        var _newData = [];
+        window._parliament_data.forEach(function(p) {
+            if (p.seats > 0) _newData.push({ id: p.id, legend: p.name, name: p.name, seats: p.seats });
+        });
+        window._parliData = _newData;
+    }
+
+    if (window._paramilitary_data && window._paramilitary_data.length) {
+        function parseParamilitarySize(val) {
+            if (typeof val === 'number') return val;
+            if (!val) return 0;
+            var match = String(val).replace(/,/g, '').match(/(\d+(?:\.\d+)?)(?:\s*(k|thousand)\b)?/i);
+            if (!match) return 0;
+            var num = parseFloat(match[1]);
+            if (match[2]) num *= 1000;
+            return num;
+        }
+
+        window._paramilitary_data.sort(function(a, b) {
+            var diff = parseParamilitarySize(b.size) - parseParamilitarySize(a.size);
+            if (diff !== 0) return diff;
+            return (a.name || '').localeCompare(b.name || '');
+        });
+    }
+
+    if (typeof tooltipList !== 'undefined') {
+        if (window._parliament_data) {
+            window._parliament_data.forEach(function(p) {
+                if (p.acronym && !tooltipList.some(function(t) { return t.searchString === p.acronym; })) {
+                    tooltipList.push({
+                        searchString: p.acronym,
+                        explanationText: p.name + "<br><br>" + p.ideology
+                    });
+                }
+            });
+        }
+        if (window._paramilitary_data) {
+            window._paramilitary_data.forEach(function(p) {
+                if (p.shortname && !tooltipList.some(function(t) { return t.searchString === p.shortname; })) {
+                    tooltipList.push({
+                        searchString: p.shortname,
+                        explanationText: p.name + "<br><br>Leader: " + p.leader + "<br>Loyalty: " + p.loyalty
+                    });
+                }
+            });
+        }
+    }
+
+    if (typeof colourList !== 'undefined') {
+        if (window._parliament_data) {
+            window._parliament_data.forEach(function(p) {
+                if (p.acronym && !colourList.some(function(c) { return c.word === p.acronym; })) {
+                    colourList.push({
+                        word: p.acronym,
+                        style: "color: " + p.hex + "; font-weight: bold;"
+                    });
+                }
+            });
+        }
+        if (window._paramilitary_data) {
+            window._paramilitary_data.forEach(function(p) {
+                if (p.shortname && !colourList.some(function(c) { return c.word === p.shortname; })) {
+                    colourList.push({
+                        word: p.shortname,
+                        style: "color: #000000; font-weight: bold;"
+                    });
+                }
+            });
+        }
+    }
+
+    if (typeof document !== 'undefined' && window._parliament_data) {
+        var styleId = 'dynamic-parliament-colors';
+        if (!document.getElementById(styleId)) {
+            var styleContent = ".seat.yes { fill: #006400 !important; }\n.seat.no { fill: #8B0000 !important; }\n.seat.abstain { fill: #888888 !important; }\n";
+            window._parliament_data.forEach(function(p) {
+                styleContent += '.seat.' + p.id + ' { fill: ' + p.hex + ' !important; }\n';
+            });
+            var styleElement = document.createElement('style');
+            styleElement.id = styleId;
+            styleElement.innerHTML = styleContent;
+            document.head.appendChild(styleElement);
+        }
+    }
+
     Q.elections_ongoing = 0;
     Q.enable_voting = 1;
     Q.elections_banner_text = "VOTING OVER - AWAITING FINAL VOTE TALLY";

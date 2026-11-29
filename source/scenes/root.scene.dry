@@ -209,18 +209,18 @@ on-arrival:{!
             { name: 'LEJJA', strength: 3000 },
             { name: 'ASMPPO', strength: 60000 },
             { name: 'Armed forces', strength: 11000 },
-            { name: 'IRGC', strength: 12000 }
+            { name: 'IRGC', strength: 12000 },
+            { name: 'HPM', strength: 10000 },
+            { name: 'LB', strength: 7000 },
+            { name: 'BOV', strength: 2000 }
         ],
         neutral: [
             { name: 'FD', strength: 30000 },
             { name: 'AB', strength: 25000 },
             { name: 'AA', strength: 20000 },
             { name: 'IRFB', strength: 12000 },
-            { name: 'HPM', strength: 10000 },
-            { name: 'LB', strength: 7000 },
             { name: 'LCLL', strength: 3500 },
             { name: 'GEU', strength: 3000 },
-            { name: 'BOV', strength: 2000 }
         ]
     },
     nordpreuben: {
@@ -235,15 +235,15 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 310000 },
             { name: 'Armed forces', strength: 11000 },
-            { name: 'IRGC', strength: 8000 }
+            { name: 'IRGC', strength: 8000 },
+            { name: 'LB', strength: 6000 },
+            { name: 'HPM', strength: 4000 }
         ],
         neutral: [
             { name: 'FD', strength: 60000 },
             { name: 'AA', strength: 35000 },
             { name: 'AB', strength: 20000 },
             { name: 'IRFB', strength: 16000 },
-            { name: 'LB', strength: 6000 },
-            { name: 'HPM', strength: 4000 }
         ]
     },
     southdaneland: {
@@ -257,13 +257,13 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
             { name: 'Armed forces', strength: 11000 },
+            { name: 'HPM', strength: 1500 },
             { name: 'IRGC', strength: 2000 }
         ],
         neutral: [
             { name: 'AB', strength: 20000 },
             { name: 'FD', strength: 12000 },
             { name: 'AA', strength: 6000 },
-            { name: 'HPM', strength: 1500 }
         ]
     },
     flemland: {
@@ -298,6 +298,7 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 25000 },
+            { name: 'KC', strength: 4000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
@@ -310,7 +311,6 @@ on-arrival:{!
             { name: 'IRFB', strength: 10000 },
             { name: 'AA', strength: 8000 },
             { name: 'AB', strength: 5000 },
-            { name: 'KC', strength: 4000 },
             { name: 'LCLL', strength: 2500 },
             { name: 'GEU', strength: 2000 }
         ]
@@ -327,6 +327,7 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
             { name: 'Armed forces', strength: 11000 },
+            { name: 'HPM', strength: 5000 },
             { name: 'IRGC', strength: 12000 }
         ],
         neutral: [
@@ -334,9 +335,7 @@ on-arrival:{!
             { name: 'AA', strength: 25000 },
             { name: 'IRFB', strength: 18000 },
             { name: 'FD', strength: 10000 },
-            { name: 'HPM', strength: 5000 },
             { name: 'AEP', strength: 4000 },
-            { name: 'LB', strength: 2500 },
             { name: 'LCLL', strength: 2000 }
         ]
     },
@@ -346,20 +345,19 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 2000 },
+            { name: 'KC', strength: 3000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
+            { name: 'HPM', strength: 2000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         neutral: [
             { name: 'FD', strength: 35000 },
             { name: 'AB', strength: 5000 },
-            { name: 'KC', strength: 3000 },
             { name: 'AA', strength: 2000 },
             { name: 'AEP', strength: 2000 },
-            { name: 'HPM', strength: 2000 },
-            { name: 'LB', strength: 1500 }
         ]
     },
     bayer: {
@@ -369,18 +367,18 @@ on-arrival:{!
             { name: 'LAA', strength: 20000 },
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 5000 },
+            { name: 'KC', strength: 20000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
+            { name: 'BOV', strength: 5000 },
+            { name: 'BWT', strength: 70000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         neutral: [
             { name: 'AA', strength: 90000 },
-            { name: 'BWT', strength: 70000 },
             { name: 'FD', strength: 45000 },
-            { name: 'KC', strength: 20000 },
-            { name: 'BOV', strength: 5000 },
             { name: 'AEP', strength: 1500 }
         ]
     },
@@ -391,6 +389,7 @@ on-arrival:{!
             { name: 'LAA', strength: 23000 },
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 55000 },
+            { name: 'KC', strength: 20000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
@@ -398,12 +397,10 @@ on-arrival:{!
             { name: 'Armed forces', strength: 41250 }
         ],
         neutral: [
-            { name: 'KC', strength: 20000 },
             { name: 'AA', strength: 10000 },
             { name: 'JSDL', strength: 7000 },
             { name: 'IRFB', strength: 6000 },
             { name: 'FD', strength: 5000 },
-            { name: 'HPM', strength: 3500 },
             { name: 'GEU', strength: 3000 },
             { name: 'AEP', strength: 1500 }
         ]
@@ -415,21 +412,20 @@ on-arrival:{!
             { name: 'LAA', strength: 20000 },
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 20000 },
+            { name: 'KC', strength: 8000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
             { name: 'Armed forces', strength: 11000 },
+            { name: 'HPM', strength: 3000 },
             { name: 'IRGC', strength: 4000 }
         ],
         neutral: [
-            { name: 'BOV', strength: 25000 },
             { name: 'FD', strength: 20000 },
             { name: 'AA', strength: 15000 },
-            { name: 'KC', strength: 8000 },
             { name: 'HbstK', strength: 70000 },
             { name: 'IRFB', strength: 4000 },
-            { name: 'HPM', strength: 3000 }
         ]
     },
     italia: {
@@ -438,15 +434,16 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 40000 },
+            { name: 'KC', strength: 15000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
+            { name: 'HPM', strength: 1500 },
             { name: 'Armed forces', strength: 41250 }
         ],
         neutral: [
             { name: 'ADD', strength: 158969 },
-            { name: 'KC', strength: 15000 },
             { name: 'MDL', strength: 12500 },
             { name: 'GB', strength: 20000 },
             { name: 'AB', strength: 8000 },
@@ -454,7 +451,6 @@ on-arrival:{!
             { name: 'AA', strength: 4000 },
             { name: 'FD', strength: 3000 },
             { name: 'GEU', strength: 2500 },
-            { name: 'HPM', strength: 1500 }
         ]
     },
     viento: {
@@ -463,21 +459,21 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 10000 },
+            { name: 'KC', strength: 5000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
             { name: 'Armed forces', strength: 41250 },
+            { name: 'BOV', strength: 18000 },
             { name: 'IRGC', strength: 2000 }
         ],
         neutral: [
             { name: 'ADD', strength: 57466 },
             { name: 'FD', strength: 35000 },
             { name: 'AB', strength: 25000 },
-            { name: 'BOV', strength: 18000 },
             { name: 'MDL', strength: 12500 },
             { name: 'AA', strength: 5000 },
-            { name: 'KC', strength: 5000 },
             { name: 'LCLL', strength: 3000 },
             { name: 'GEU', strength: 2500 }
         ]

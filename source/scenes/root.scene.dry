@@ -353,7 +353,7 @@ on-arrival:{!
     },
     polk: {
         name: 'Polk',
-        control: 0.5,
+        control: 0.0,
         rfa: [
             { name: 'LAA', strength: 23000 },
             { name: 'RGC', strength: 11333 },
@@ -378,7 +378,7 @@ on-arrival:{!
     },
     hungry: {
         name: 'Hungry',
-        control: 0.5,
+        control: 0.0,
         rfa: [
             { name: 'LAA', strength: 20000 },
             { name: 'RGC', strength: 11333 },

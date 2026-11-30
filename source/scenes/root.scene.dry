@@ -224,7 +224,7 @@ on-arrival:{!
     },
     nordpreuben: {
         name: 'Nordpreußen',
-        control: 0.0,
+        control: 1,
         rfa: [
             { name: 'LAA', strength: 15000 },
             { name: 'RGC', strength: 90000 },
@@ -236,6 +236,7 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 160000 },
             { name: 'Armed forces', strength: 11000 },
+            { name: 'DDF', strength: 500000 },
             { name: 'FD', strength: 60000 },
         ],
         neutral: [
@@ -283,7 +284,6 @@ on-arrival:{!
             { name: 'FWB', strength: 250000 },
             { name: 'HPM', strength: 5000 },
             { name: 'LB', strength: 6000 },
-            { name: 'DDF', strength: 500000 },
         ],
         neutral: [
             { name: 'FB', strength: 100000 },

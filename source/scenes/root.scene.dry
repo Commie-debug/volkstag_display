@@ -376,7 +376,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 }
         ],
         neutral: [
-            { name: 'AA', strength: 90000 },
         ]
     },
     polk: {
@@ -438,11 +437,8 @@ on-arrival:{!
             { name: 'Armed forces', strength: 41250 }
         ],
         neutral: [
-            { name: 'ADD', strength: 158969 },
-            { name: 'MDL', strength: 12500 },
             { name: 'GB', strength: 20000 },
             { name: 'AB', strength: 8000 },
-            { name: 'AA', strength: 4000 },
             { name: 'GEU', strength: 2500 },
         ]
     },
@@ -462,11 +458,8 @@ on-arrival:{!
             { name: 'BOV', strength: 18000 },
         ],
         neutral: [
-            { name: 'ADD', strength: 57466 },
             { name: 'IRGC', strength: 2000 },
             { name: 'AB', strength: 25000 },
-            { name: 'MDL', strength: 12500 },
-            { name: 'AA', strength: 5000 },
             { name: 'GEU', strength: 2500 }
         ]
     }

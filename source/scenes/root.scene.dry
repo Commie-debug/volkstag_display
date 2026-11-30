@@ -327,7 +327,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 10000 },
+            { name: 'ASMPPO', strength: 5000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'HPM', strength: 5000 },
             { name: 'FD', strength: 10000 },

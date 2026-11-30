@@ -321,7 +321,7 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 60000 },
             { name: 'ANW', strength: 45000 },
-            { name: 'ZVC', strength: 75000 },
+            { name: 'ZVC', strength: 85000 },
             { name: 'IRFB', strength: 18000 },
             { name: 'LCLL', strength: 2000 },
             { name: 'Armed forces', strength: 11000 }

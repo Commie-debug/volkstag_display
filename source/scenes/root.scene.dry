@@ -49,7 +49,7 @@ on-arrival:{!
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
-        { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
+        { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'High', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '12,000', militancy: 'Medium-High', loyalty: 'ASPD & former LCP', leader: 'Collective Leadership' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
         { id: 'zvc', name: 'Zealous Volunteer Corps', shortname: 'ZVC', size: '75,000', militancy: 'High', loyalty: 'PPZ', leader: 'Amur Cactus' },
@@ -419,7 +419,7 @@ on-arrival:{!
         neutral: [
             { name: 'AA', strength: 15000 },
             { name: 'IRGC', strength: 4000 },
-            { name: 'HbstK', strength: 70000 },
+            { name: 'HbstK', strength: 71000 },
         ]
     },
     italia: {

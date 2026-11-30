@@ -79,11 +79,11 @@ on-arrival:{!
         'HPM': 'loyalist',
         'LB': 'loyalist',
         'FD': 'loyalist',
+        'DDF': 'loyalist',
+        'FWB': 'loyalist',
 
         // Neutralists
-        'FWB': 'neutral',
         'MDL': 'neutral',
-        'DDF': 'neutral',
         'AB': 'neutral',
         'AA': 'neutral',
         'JSDL': 'neutral',
@@ -276,15 +276,15 @@ on-arrival:{!
             { name: 'ASMPPO', strength: 10000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'FD', strength: 25000 },
+            { name: 'FWB', strength: 250000 },
             { name: 'HPM', strength: 4000 },
             { name: 'LB', strength: 6000 },
+            { name: 'DDF', strength: 500000 },
             { name: 'IRGC', strength: 10000 }
         ],
         neutral: [
             { name: 'FB', strength: 100000 },
-            { name: 'FWB', strength: 250000 },
             { name: 'AA', strength: 30000 },
-            { name: 'DDF', strength: 500000 },
             { name: 'AB', strength: 12000 },
         ]
     },

@@ -294,19 +294,19 @@ on-arrival:{!
     },
     francia: {
         name: 'Francia',
-        control: 1,
+        control: 0.0,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 65000 },
             { name: 'KC', strength: 4000 },
             { name: 'IRFB', strength: 10000 },
             { name: 'LCLL', strength: 2500 },
-            { name: 'Armed forces', strength: 41250 }
+            { name: 'Armed forces', strength: 73250 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 10000 },
-            { name: 'FD', strength: 20000 },
-            { name: 'Armed forces', strength: 32250 },
+            { name: 'ASMPPO', strength: 5000 },
+            { name: 'FD', strength: 10000 },
+            { name: 'Armed forces', strength: 250 },
         ],
         neutral: [
             { name: 'AA', strength: 8000 },

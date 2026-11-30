@@ -50,6 +50,7 @@ on-arrival:{!
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
+        { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '12,000', militancy: 'Medium-High', loyalty: 'ASPD & former LCP', leader: 'Collective Leadership' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
         { id: 'zvc', name: 'Zealous Volunteer Corps', shortname: 'ZVC', size: '75,000', militancy: 'High', loyalty: 'PPZ', leader: 'Amur Cactus' },
         { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '20,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
@@ -67,10 +68,12 @@ on-arrival:{!
         'IRFB': 'rfa',
         'ANW': 'rfa',
         'ZVC': 'rfa',
+        'LCLL': 'rfa',
 
         // Loyalists
         'ASMPPO': 'loyalist',
         'LEJJA': 'loyalist',
+        'FWB': 'loyalist',
         'BWT': 'loyalist',
         'BOV': 'neutral',
         'IRGC': 'loyalist',
@@ -85,7 +88,6 @@ on-arrival:{!
         'AA': 'neutral',
         'JSDL': 'neutral',
         'FD': 'neutral',
-        'LCLL': 'neutral',
         'GEU': 'neutral',
         'HbstK': 'neutral',
         'GB': 'neutral',
@@ -198,6 +200,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11336 },
             { name: 'ANW', strength: 45000 },
             { name: 'IRFB', strength: 12000 },
+            { name: 'LCLL', strength: 3500 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -268,6 +271,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'IRFB', strength: 2000 },
             { name: 'ANW', strength: 15000 },
+            { name: 'LCLL', strength: 2000 }
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -292,6 +296,7 @@ on-arrival:{!
             { name: 'ANW', strength: 25000 },
             { name: 'KC', strength: 4000 },
             { name: 'IRFB', strength: 10000 },
+            { name: 'LCLL', strength: 2500 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
@@ -314,6 +319,7 @@ on-arrival:{!
             { name: 'ANW', strength: 45000 },
             { name: 'ZVC', strength: 75000 },
             { name: 'IRFB', strength: 18000 },
+            { name: 'LCLL', strength: 2000 }
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -446,6 +452,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 10000 },
             { name: 'KC', strength: 5000 },
+            { name: 'LCLL', strength: 3000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [

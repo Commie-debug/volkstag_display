@@ -33,7 +33,7 @@ on-arrival:{!
 
     window._paramilitary_data = [
         { id: 'fb', name: 'Frontbeweging', shortname: 'FB', size: '100,000', militancy: 'Medium', loyalty: 'Flanders and its people', leader: 'Habaja' },
-        { id: 'lejja', name: 'League for the Enforcement of Justice and Judicial Authority', shortname: 'LEJJA', size: '3,000', militancy: 'Very High', loyalty: 'Autumnian Judiciary and State', leader: 'Collective Command' },
+        { id: 'lejja', name: 'League for the Enforcement of Justice and Judicial Authority', shortname: 'LEJJA', size: '3,000', militancy: 'High', loyalty: 'Autumnian Judiciary and State', leader: 'Collective Command' },
         { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '25,000', militancy: 'Medium', loyalty: 'RCP', leader: 'Unknown' },
         { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '85,000', militancy: 'Really High', loyalty: 'LARP', leader: 'Commissar Populus Gayatus' },
         { id: 'anw', name: 'Peoples Revolutionary Militias', shortname: 'ANW', size: '300,000', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
@@ -44,7 +44,7 @@ on-arrival:{!
         { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'RCP', leader: 'Beer chud' },
         { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '460,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
         { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
-        { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'Medium', loyalty: 'BSP', leader: 'Hedius Barel' },
+        { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
@@ -233,9 +233,7 @@ on-arrival:{!
             { name: 'ASMPPO', strength: 310000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'IRGC', strength: 8000 },
-            { name: 'LB', strength: 6000 },
             { name: 'FD', strength: 60000 },
-            { name: 'HPM', strength: 4000 }
         ],
         neutral: [
             { name: 'AA', strength: 35000 },
@@ -278,6 +276,8 @@ on-arrival:{!
             { name: 'ASMPPO', strength: 10000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'FD', strength: 25000 },
+            { name: 'HPM', strength: 4000 },
+            { name: 'LB', strength: 6000 },
             { name: 'IRGC', strength: 10000 }
         ],
         neutral: [

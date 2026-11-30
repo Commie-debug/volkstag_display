@@ -297,7 +297,7 @@ on-arrival:{!
         control: 1,
         rfa: [
             { name: 'RGC', strength: 11333 },
-            { name: 'ANW', strength: 25000 },
+            { name: 'ANW', strength: 65000 },
             { name: 'KC', strength: 4000 },
             { name: 'IRFB', strength: 10000 },
             { name: 'LCLL', strength: 2500 },
@@ -428,7 +428,7 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 40000 },
-            { name: 'KC', strength: 15000 },
+            { name: 'KC', strength: 25000 },
             { name: 'IRFB', strength: 7000 },
             { name: 'Armed forces', strength: 41250 }
         ],

@@ -9,7 +9,6 @@ new-page: true
 go-to: rfa_take_over
 on-arrival:{!
     window._parliament_data = [
-        { id: 'epa', acronym: 'EPA', name: 'Ecosocialist Party of Autumnia', ideology: 'Ecosocialism', hex: '#12A867', seats: 30, position: 'Toleration', delegates: 0, votes: 4 },
         { id: 'ppp', acronym: 'PPP', name: 'Presidential Powers Party', ideology: 'Democratic Presidentialism', hex: '#FF8000', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'ClassSocDem, Artists, Moderators', hex: '#225361', seats: 99, position: 'Toleration', delegates: 0, votes: 13 },
         { id: 'pap', acronym: 'PAP', name: 'People\'s Action Party', ideology: 'Anti-AI, Modding', hex: '#2C57A8', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
@@ -27,9 +26,8 @@ on-arrival:{!
         { id: 'sp', acronym: 'SP', name: 'Science Party', ideology: 'Scientific Socialism', hex: '#008080', seats: 38, position: 'Toleration', delegates: 0, votes: 5 },
         { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-nation Conservatism', hex: '#009EFF', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'lcp', acronym: 'LCP', name: 'Liberal Communist Party', ideology: 'Big-tent Communism to Liberalism', hex: '#F24900', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
-        { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 63, position: 'Toleration', delegates: 0, votes: 7 },
         { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'N/A', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
@@ -50,7 +48,6 @@ on-arrival:{!
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
-        { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '13,000', militancy: 'Medium-High', loyalty: 'LCP', leader: 'Collective Leadership ' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'Medium', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '75,000', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
@@ -67,13 +64,13 @@ on-arrival:{!
         'LAA': 'rfa',
         'RGC': 'rfa',
         'KC': 'rfa',
+        'IRFB': 'rfa',
         'ANW': 'rfa',
         'ZVC': 'rfa',
 
         // Loyalists
         'ASMPPO': 'loyalist',
         'LEJJA': 'loyalist',
-        'FWB': 'loyalist',
         'BWT': 'loyalist',
         'BOV': 'neutral',
         'IRGC': 'loyalist',
@@ -92,7 +89,6 @@ on-arrival:{!
         'GEU': 'neutral',
         'HbstK': 'neutral',
         'GB': 'neutral',
-        'IRFB': 'neutral',
         'ADD': 'neutral'
     };
 
@@ -201,6 +197,7 @@ on-arrival:{!
             { name: 'LAA', strength: 2000 },
             { name: 'RGC', strength: 11336 },
             { name: 'ANW', strength: 45000 },
+            { name: 'IRFB', strength: 12000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -216,8 +213,6 @@ on-arrival:{!
             { name: 'FD', strength: 30000 },
             { name: 'AB', strength: 25000 },
             { name: 'AA', strength: 20000 },
-            { name: 'IRFB', strength: 12000 },
-            { name: 'LCLL', strength: 3500 },
             { name: 'GEU', strength: 3000 },
         ]
     },
@@ -228,6 +223,7 @@ on-arrival:{!
             { name: 'LAA', strength: 15000 },
             { name: 'RGC', strength: 100000 },
             { name: 'ANW', strength: 35000 },
+            { name: 'IRFB', strength: 16000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -241,7 +237,6 @@ on-arrival:{!
             { name: 'FD', strength: 60000 },
             { name: 'AA', strength: 35000 },
             { name: 'AB', strength: 20000 },
-            { name: 'IRFB', strength: 16000 },
         ]
     },
     southdaneland: {
@@ -271,6 +266,7 @@ on-arrival:{!
         rfa: [
             { name: 'LAA', strength: 5000 },
             { name: 'RGC', strength: 11333 },
+            { name: 'IRFB', strength: 2000 },
             { name: 'ANW', strength: 15000 },
             { name: 'Armed forces', strength: 11000 }
         ],
@@ -286,8 +282,6 @@ on-arrival:{!
             { name: 'DDF', strength: 500000 },
             { name: 'FD', strength: 25000 },
             { name: 'AB', strength: 12000 },
-            { name: 'IRFB', strength: 2000 },
-            { name: 'LCLL', strength: 2000 }
         ]
     },
     francia: {
@@ -297,6 +291,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 25000 },
             { name: 'KC', strength: 4000 },
+            { name: 'IRFB', strength: 10000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
@@ -306,10 +301,8 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'FD', strength: 20000 },
-            { name: 'IRFB', strength: 10000 },
             { name: 'AA', strength: 8000 },
             { name: 'AB', strength: 5000 },
-            { name: 'LCLL', strength: 2500 },
             { name: 'GEU', strength: 2000 }
         ]
     },
@@ -320,6 +313,7 @@ on-arrival:{!
             { name: 'RGC', strength: 60000 },
             { name: 'ANW', strength: 45000 },
             { name: 'ZVC', strength: 75000 },
+            { name: 'IRFB', strength: 18000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -331,9 +325,7 @@ on-arrival:{!
         neutral: [
             { name: 'AB', strength: 30000 },
             { name: 'AA', strength: 25000 },
-            { name: 'IRFB', strength: 18000 },
             { name: 'FD', strength: 10000 },
-            { name: 'LCLL', strength: 2000 }
         ]
     },
     swissen: {
@@ -385,6 +377,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 55000 },
             { name: 'KC', strength: 20000 },
+            { name: 'IRFB', strength: 6000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
@@ -394,7 +387,6 @@ on-arrival:{!
         neutral: [
             { name: 'AA', strength: 10000 },
             { name: 'JSDL', strength: 7000 },
-            { name: 'IRFB', strength: 6000 },
             { name: 'FD', strength: 5000 },
             { name: 'GEU', strength: 3000 },
         ]
@@ -407,6 +399,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 20000 },
             { name: 'KC', strength: 8000 },
+            { name: 'IRFB', strength: 4000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -419,7 +412,6 @@ on-arrival:{!
             { name: 'FD', strength: 20000 },
             { name: 'AA', strength: 15000 },
             { name: 'HbstK', strength: 70000 },
-            { name: 'IRFB', strength: 4000 },
         ]
     },
     italia: {
@@ -429,6 +421,7 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 40000 },
             { name: 'KC', strength: 15000 },
+            { name: 'IRFB', strength: 7000 },
             { name: 'Armed forces', strength: 41250 }
         ],
         loyalist: [
@@ -441,7 +434,6 @@ on-arrival:{!
             { name: 'MDL', strength: 12500 },
             { name: 'GB', strength: 20000 },
             { name: 'AB', strength: 8000 },
-            { name: 'IRFB', strength: 7000 },
             { name: 'AA', strength: 4000 },
             { name: 'FD', strength: 3000 },
             { name: 'GEU', strength: 2500 },
@@ -468,7 +460,6 @@ on-arrival:{!
             { name: 'AB', strength: 25000 },
             { name: 'MDL', strength: 12500 },
             { name: 'AA', strength: 5000 },
-            { name: 'LCLL', strength: 3000 },
             { name: 'GEU', strength: 2500 }
         ]
     }

@@ -419,7 +419,7 @@ on-arrival:{!
         neutral: [
             { name: 'AA', strength: 15000 },
             { name: 'IRGC', strength: 4000 },
-            { name: 'HbstK', strength: 71000 },
+            { name: 'HbstK', strength: 96000 },
         ]
     },
     italia: {

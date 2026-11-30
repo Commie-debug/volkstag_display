@@ -57,6 +57,7 @@ on-arrival:{!
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '70,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '500,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
+        { id: 'SFOS', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
@@ -69,6 +70,7 @@ on-arrival:{!
         'ANW': 'rfa',
         'ZVC': 'rfa',
         'LCLL': 'rfa',
+        'SFOS': 'rfa',
 
         // Loyalists
         'ASMPPO': 'loyalist',
@@ -201,6 +203,7 @@ on-arrival:{!
             { name: 'ANW', strength: 45000 },
             { name: 'IRFB', strength: 12000 },
             { name: 'LCLL', strength: 3500 },
+            { name: 'SFOS', strength: 20000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
@@ -227,6 +230,7 @@ on-arrival:{!
             { name: 'RGC', strength: 100000 },
             { name: 'ANW', strength: 35000 },
             { name: 'IRFB', strength: 16000 },
+            { name: 'SFOS', strength: 80000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [

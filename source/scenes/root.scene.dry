@@ -281,7 +281,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 },
             { name: 'FD', strength: 25000 },
             { name: 'FWB', strength: 250000 },
-            { name: 'HPM', strength: 4000 },
+            { name: 'HPM', strength: 5000 },
             { name: 'LB', strength: 6000 },
             { name: 'DDF', strength: 500000 },
         ],

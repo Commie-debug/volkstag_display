@@ -99,9 +99,9 @@ on-arrival: {!
     <div style="font-size: 0.75em; line-height: 1.2;">Vacant</div>
   </div>
   <div style="grid-column: 1; grid-row: 2; text-align: center;">
-    <img src="img/portrait/toller.png" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #912027; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #912027; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <div style="font-size: 0.72em; font-weight: bold; margin-top: 3px; line-height: 1.2;">VizeVolkspräsident</div>
-    <div style="font-size: 0.68em; line-height: 1.2;">Ernst Toller(ACPM)</div>
+    <div style="font-size: 0.68em; line-height: 1.2;">Vacant</div>
   </div>
   <div style="grid-column: 3; grid-row: 2; text-align: center;">
     <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #D8B72B; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">

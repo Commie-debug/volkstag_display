@@ -409,7 +409,7 @@ on-arrival:{!
             { name: 'ANW', strength: 20000 },
             { name: 'KC', strength: 8000 },
             { name: 'IRFB', strength: 4000 },
-            { name: 'Armed forces', strength: 11000 }
+            { name: 'Armed forces', strength: 6000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },

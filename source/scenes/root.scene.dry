@@ -271,8 +271,8 @@ on-arrival:{!
             { name: 'RGC', strength: 11333 },
             { name: 'IRFB', strength: 2000 },
             { name: 'ANW', strength: 15000 },
-            { name: 'LCLL', strength: 2000 }
-            { name: 'Armed forces', strength: 11000 }
+            { name: 'LCLL', strength: 2000 },
+            { name: 'Armed forces', strength: 11000 },
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
@@ -319,7 +319,7 @@ on-arrival:{!
             { name: 'ANW', strength: 45000 },
             { name: 'ZVC', strength: 75000 },
             { name: 'IRFB', strength: 18000 },
-            { name: 'LCLL', strength: 2000 }
+            { name: 'LCLL', strength: 2000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [

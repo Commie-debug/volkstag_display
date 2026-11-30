@@ -227,14 +227,14 @@ on-arrival:{!
         control: 0.0,
         rfa: [
             { name: 'LAA', strength: 15000 },
-            { name: 'RGC', strength: 100000 },
-            { name: 'ANW', strength: 35000 },
+            { name: 'RGC', strength: 90000 },
+            { name: 'ANW', strength: 30000 },
             { name: 'IRFB', strength: 16000 },
             { name: 'SFOS', strength: 80000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 310000 },
+            { name: 'ASMPPO', strength: 260000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'FD', strength: 60000 },
         ],
@@ -430,10 +430,10 @@ on-arrival:{!
             { name: 'ANW', strength: 40000 },
             { name: 'KC', strength: 25000 },
             { name: 'IRFB', strength: 7000 },
-            { name: 'Armed forces', strength: 41250 }
+            { name: 'Armed forces', strength: 32250 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 10000 },
+            { name: 'ASMPPO', strength: 8000 },
             { name: 'HPM', strength: 1500 },
             { name: 'Armed forces', strength: 41250 }
         ],

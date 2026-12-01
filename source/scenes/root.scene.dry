@@ -234,7 +234,7 @@ on-arrival:{!
         rfa: [
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 105000 },
+            { name: 'ASMPPO', strength: 125000 },
             { name: 'Armed forces', strength: 20000 },
             { name: 'DDF', strength: 400000 },
             { name: 'FD', strength: 25000 },

@@ -232,6 +232,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 },
             { name: 'DDF', strength: 400000 },
             { name: 'FD', strength: 20000 },
+            { name: 'LB', strength: 3000 },
         ],
         neutral: [
             { name: 'IRGC', strength: 4000 },
@@ -249,6 +250,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
+            { name: 'HPM', strength: 3000 },
         ],
         neutral: [
             { name: 'AA', strength: 35000 },

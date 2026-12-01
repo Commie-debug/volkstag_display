@@ -334,16 +334,16 @@ on-arrival:{!
         rfa: [
             { name: 'RGC', strength: 60000 },
             { name: 'ANW', strength: 45000 },
-            { name: 'ZVC', strength: 85000 },
+            { name: 'ZVC', strength: 87000 },
             { name: 'IRFB', strength: 18000 },
             { name: 'LCLL', strength: 2000 },
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 5000 },
-            { name: 'Armed forces', strength: 11000 },
-            { name: 'HPM', strength: 5000 },
-            { name: 'FD', strength: 10000 },
+            { name: 'Armed forces', strength: 9000 },
+            { name: 'HPM', strength: 3000 },
+            { name: 'FD', strength: 5000 },
         ],
         neutral: [
             { name: 'AB', strength: 30000 },

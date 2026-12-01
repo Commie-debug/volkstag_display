@@ -242,7 +242,7 @@ on-arrival:{!
         name: 'East Nordpreußen',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 15000 },
+            { name: 'LAA', strength: 25000 },
             { name: 'RGC', strength: 90000 },
             { name: 'ANW', strength: 30000 },
             { name: 'IRFB', strength: 16000 },

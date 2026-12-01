@@ -228,10 +228,10 @@ on-arrival:{!
         rfa: [
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 100000 },
-            { name: 'Armed forces', strength: 11000 },
+            { name: 'ASMPPO', strength: 105000 },
+            { name: 'Armed forces', strength: 20000 },
             { name: 'DDF', strength: 400000 },
-            { name: 'FD', strength: 20000 },
+            { name: 'FD', strength: 25000 },
             { name: 'LB', strength: 3000 },
         ],
         neutral: [
@@ -340,10 +340,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 5000 },
-            { name: 'Armed forces', strength: 9000 },
-            { name: 'HPM', strength: 3000 },
-            { name: 'FD', strength: 5000 },
         ],
         neutral: [
             { name: 'AB', strength: 30000 },

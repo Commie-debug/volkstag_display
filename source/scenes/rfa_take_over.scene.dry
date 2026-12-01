@@ -112,8 +112,8 @@ on-display: {!
                 '<div style="width: ' + loyPct + '%; background: #1e5fd7;"></div>' +
                 '</div>';
 
-        html += makeTable('RFA', p.rfa, '#d7231e', rfa.strength);
-        html += makeTable('Loyalists', p.loyalist, '#1e5fd7', loy.strength);
+        html += makeTable('Revolutionary Forces of Autumnia', p.rfa, '#d7231e', rfa.strength);
+        html += makeTable('Autumninan National Emergency Gov. & Allies', p.loyalist, '#1e5fd7', loy.strength);
         html += makeTable('Neutralists', p.neutral, '#2e9e4f', null);
 
         panel.innerHTML = window.displayText ? window.displayText(html) : html;

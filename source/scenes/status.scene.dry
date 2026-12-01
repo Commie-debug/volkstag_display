@@ -244,3 +244,60 @@ Morale: High
 
 
 @forces
+title: Revolt Factions
+new-page: true
+on-display: {!
+    setTimeout(function() {
+        var panels = document.querySelectorAll('#revolt_factions_panel');
+        var panel = panels[panels.length - 1];
+        if (!panel) return;
+
+        var sides = Q.revolt_sides || {};
+        var rfa = [];
+        var loyalist = [];
+        var neutral = [];
+
+        Object.keys(sides).forEach(function(name) {
+            var side = String(sides[name] || '').trim().toLowerCase();
+            if (side === 'rfa') rfa.push(name);
+            else if (side === 'loyalist') loyalist.push(name);
+            else if (side === 'neutral') neutral.push(name);
+        });
+
+        var tableStyle = 'width: 100%; max-width: 500px; margin: 0 auto 20px auto; border-collapse: collapse;';
+        var cellStyle = 'text-align: center; padding: 6px; border: 1px solid #888;';
+
+        var html = '<table style="' + tableStyle + '">';
+        html += '<tr>' +
+                '<th style="width: 50%; ' + cellStyle + ' color: #d7231e;">RFA</th>' +
+                '<th style="width: 50%; ' + cellStyle + ' color: #1e5fd7;">Loyalists</th>' +
+                '</tr>';
+
+        var maxRows = Math.max(rfa.length, loyalist.length, 1);
+        for (var i = 0; i < maxRows; i++) {
+            html += '<tr>' +
+                    '<td style="' + cellStyle + '">' + (rfa[i] || '') + '</td>' +
+                    '<td style="' + cellStyle + '">' + (loyalist[i] || '') + '</td>' +
+                    '</tr>';
+        }
+        html += '</table>';
+
+        html += '<table style="' + tableStyle + '">';
+        html += '<tr><th style="' + cellStyle + ' color: #2e9e4f;">Neutralists</th></tr>';
+
+        if (!neutral.length) {
+            html += '<tr><td style="' + cellStyle + '">None</td></tr>';
+        } else {
+            neutral.forEach(function(name) {
+                html += '<tr><td style="' + cellStyle + '">' + name + '</td></tr>';
+            });
+        }
+        html += '</table>';
+
+        panel.innerHTML = window.displayText ? window.displayText(html) : html;
+    }, 50);
+!}
+
+= Civil War Factions
+
+{!<div id="revolt_factions_panel"></div>!}

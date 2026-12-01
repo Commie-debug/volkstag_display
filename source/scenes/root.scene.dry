@@ -60,6 +60,7 @@ on-arrival:{!
         { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
         { id: 'aegis', name: 'AEGIS', shortname: 'AEGIS', size: '100,000', militancy: 'High', loyalty: 'SP', leader: 'Sirius & Tovistas' },
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
+        { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
@@ -74,6 +75,7 @@ on-arrival:{!
         'LCLL': 'rfa',
         'SFOS': 'rfa',
         'AEP': 'rfa',
+        'UCLSWLLAC': 'rfa',
 
         // Loyalists
         'ASMPPO': 'loyalist',
@@ -401,6 +403,7 @@ on-arrival:{!
             { name: 'RGC', strength: 7333 },
             { name: 'ANW', strength: 3000 },
             { name: 'KC', strength: 6000 },
+            { name: 'UCLSWLLAC', strength: 35000 },
             { name: 'Armed forces', strength: 5500 }
         ],
         loyalist: [

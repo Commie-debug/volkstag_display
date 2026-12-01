@@ -198,7 +198,7 @@ on-arrival:{!
         name: 'Das Kapital',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 2000 },
+            { name: 'LAA', strength: 20000 },
             { name: 'RGC', strength: 11336 },
             { name: 'ANW', strength: 45000 },
             { name: 'IRFB', strength: 12000 },
@@ -208,7 +208,7 @@ on-arrival:{!
         ],
         loyalist: [
             { name: 'LEJJA', strength: 3000 },
-            { name: 'ASMPPO', strength: 60000 },
+            { name: 'ASMPPO', strength: 15000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'FD', strength: 30000 },
             { name: 'HPM', strength: 10000 },

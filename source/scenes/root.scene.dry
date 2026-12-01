@@ -292,7 +292,7 @@ on-arrival:{!
             { name: 'ASMPPO', strength: 110000 },
             { name: 'Armed forces', strength: 11000 },
             { name: 'FD', strength: 25000 },
-            { name: 'FWB', strength: 250000 },
+            { name: 'FWB', strength: 257000 },
             { name: 'HPM', strength: 5000 },
             { name: 'LB', strength: 6000 },
         ],

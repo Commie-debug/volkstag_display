@@ -131,7 +131,7 @@ on-display: {!
     }, 50);
 !}
 
-= RFA Revolt Status
+= 2nd Autumnian Civil War Status
 
 {!<svg id="revolt_map" viewBox="0 0 1000 775" style="display: block; width: 100%; max-width: 1000px; height: auto; margin: auto; border: 3px solid #3B3B3B; border-radius: 6px; background-color: var(--content-bg-color-translucent);">
   <style>

@@ -389,7 +389,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AA', strength: 10000 },
-            { name: 'JSDL', strength: 7000 },
+            { name: 'JSDL', strength: 12000 },
             { name: 'GEU', strength: 3000 },
         ]
     },

@@ -59,6 +59,7 @@ on-arrival:{!
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
         { id: 'aegis', name: 'AEGIS', shortname: 'AEGIS', size: '100,000', militancy: 'High', loyalty: 'SP', leader: 'Sirius & Tovistas' },
+        { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
@@ -72,6 +73,7 @@ on-arrival:{!
         'ZVC': 'rfa',
         'LCLL': 'rfa',
         'SFOS': 'rfa',
+        'AEP': 'rfa',
 
         // Loyalists
         'ASMPPO': 'loyalist',
@@ -86,6 +88,7 @@ on-arrival:{!
 
         // Neutralists
         'MDL': 'neutral',
+        'AEGIS': 'neutral',
         'IRGC': 'neutral',
         'AB': 'neutral',
         'AA': 'neutral',
@@ -434,6 +437,7 @@ on-arrival:{!
             { name: 'ANW', strength: 13000 },
             { name: 'KC', strength: 5000 },
             { name: 'IRFB', strength: 2500 },
+            { name: 'AEP', strength: 7000 },
             { name: 'Armed forces', strength: 3000 }
         ],
         loyalist: [

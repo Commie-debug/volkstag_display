@@ -57,7 +57,8 @@ on-arrival:{!
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '70,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '500,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
-        { id: 'SFOS', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
+        { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
+        { id: 'aegis', name: 'AEGIS', shortname: 'AEGIS', size: '100,000', militancy: 'High', loyalty: 'SP', leader: 'Sirius & Tovistas' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
@@ -204,20 +205,19 @@ on-arrival:{!
             { name: 'IRFB', strength: 12000 },
             { name: 'LCLL', strength: 3500 },
             { name: 'SFOS', strength: 20000 },
-            { name: 'Armed forces', strength: 11000 }
+            { name: 'Armed forces', strength: 22000 }
         ],
         loyalist: [
-            { name: 'LEJJA', strength: 3000 },
-            { name: 'ASMPPO', strength: 15000 },
-            { name: 'Armed forces', strength: 11000 },
-            { name: 'FD', strength: 30000 },
-            { name: 'HPM', strength: 10000 },
+            { name: 'LEJJA', strength: 20 },
+            { name: 'ASMPPO', strength: 1000 },
+            { name: 'FD', strength: 15000 },
+            { name: 'HPM', strength: 5000 },
             { name: 'LB', strength: 7000 },
-            { name: 'BOV', strength: 2000 }
         ],
         neutral: [
             { name: 'AB', strength: 25000 },
             { name: 'IRGC', strength: 12000 },
+            { name: 'AEGIS', strength: 100000 },
             { name: 'AA', strength: 20000 },
             { name: 'GEU', strength: 3000 },
         ]

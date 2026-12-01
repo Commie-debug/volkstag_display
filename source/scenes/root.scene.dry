@@ -260,18 +260,18 @@ on-arrival:{!
     },
     southdaneland: {
         name: 'South Daneland',
-        control: 1,
+        control: 0.0,
         rfa: [
-            { name: 'RGC', strength: 10333 },
+            { name: 'RGC', strength: 12333 },
             { name: 'ANW', strength: 2500 },
             { name: 'KC', strength: 12000 },
             { name: 'Armed forces', strength: 10000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 9000 },
-            { name: 'Armed forces', strength: 11000 },
+            { name: 'Armed forces', strength: 7000 },
             { name: 'HPM', strength: 1500 },
-            { name: 'FD', strength: 12000 },
+            { name: 'FD', strength: 3000 },
         ],
         neutral: [
             { name: 'AB', strength: 20000 },

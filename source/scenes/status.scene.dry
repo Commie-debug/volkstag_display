@@ -245,7 +245,6 @@ Morale: High
 
 @forces
 title: Revolt Factions
-new-page: true
 on-display: {!
     setTimeout(function() {
         var panels = document.querySelectorAll('#revolt_factions_panel');

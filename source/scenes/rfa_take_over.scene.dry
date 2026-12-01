@@ -142,8 +142,8 @@ on-display: {!
                 '<div style="width: ' + loyPct + '%; background: #1e5fd7;"></div>' +
                 '</div>';
 
-        html += makeTable('RFA', sides.rfa, '#d7231e', rfa.strength);
-        html += makeTable('Loyalists', sides.loyalist, '#1e5fd7', loy.strength);
+        html += makeTable('Revolutionary Forces of Autumnia & Allies', sides.rfa, '#d7231e', rfa.strength);
+        html += makeTable('Autumnian National Emergency Gov. & Allies', sides.loyalist, '#1e5fd7', loy.strength);
         html += makeTable('Neutralists', sides.neutral, '#2e9e4f', null);
 
         panel.innerHTML = window.displayText ? window.displayText(html) : html;
@@ -161,7 +161,7 @@ on-display: {!
     }, 50);
 !}
 
-= RFA Revolt Status
+= 2nd Autumnian Civil War Status
 
 {!<svg id="revolt_map" viewBox="0 0 1000 775" style="display: block; width: 100%; max-width: 1000px; height: auto; margin: auto; border: 3px solid #3B3B3B; border-radius: 6px; background-color: var(--content-bg-color-translucent);">
   <style>

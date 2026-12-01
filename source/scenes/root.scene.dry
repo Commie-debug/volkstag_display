@@ -86,6 +86,9 @@ on-arrival:{!
         'DDF': 'loyalist',
         'FWB': 'loyalist',
 
+        //3rd republic
+        'HbstK': 'third_republic',
+
         // Neutralists
         'MDL': 'neutral',
         'AEGIS': 'neutral',
@@ -430,7 +433,10 @@ on-arrival:{!
     },
     hungry_west: {
         name: 'West Hungry',
-        control: 0.0,
+        control: 2,
+        third_republic: [
+            { name: 'HbstK', strength: 82000 },
+        ],
         rfa: [
             { name: 'LAA', strength: 12000 },
             { name: 'RGC', strength: 5333 },
@@ -446,7 +452,6 @@ on-arrival:{!
             { name: 'HPM', strength: 2000 }
         ],
         neutral: [
-            { name: 'HbstK', strength: 72000 },
             { name: 'AA', strength: 10000 },
             { name: 'IRGC', strength: 1500 }
         ]

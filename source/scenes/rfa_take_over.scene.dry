@@ -4,28 +4,44 @@ on-display: {!
     var provinces = Q.revolt_provinces || {};
     var groupSides = Q.revolt_sides || {};
 
+    var SIDE_COLORS = {
+        rfa: '#d7231e',
+        loyalist: '#1e5fd7',
+        third_republic: '#b57edc',
+        neutral: '#2e9e4f'
+    };
+
+    function normalizeSide(val) {
+        var s = String(val || '').trim().toLowerCase().replace(/[\s-]+/g, '_');
+        if (s === 'rfa') return 'rfa';
+        if (s === 'loyalist' || s === 'loyalists') return 'loyalist';
+        if (s === 'third_republic' || s === '3rd_republic') return 'third_republic';
+        if (s === 'neutral' || s === 'neutralist' || s === 'neutralists') return 'neutral';
+        return null;
+    }
+
     function getAssignedSide(name, fallbackSide) {
         var key = String(name || '').trim().toLowerCase();
         var keys = Object.keys(groupSides);
         for (var i = 0; i < keys.length; i++) {
             if (keys[i].trim().toLowerCase() === key) {
-                var s = groupSides[keys[i]];
-                if (s === 'rfa' || s === 'loyalist' || s === 'neutral') return s;
+                var s = normalizeSide(groupSides[keys[i]]);
+                if (s) return s;
             }
         }
         return fallbackSide;
     }
 
     function getSortedSides(p) {
-        var out = { rfa: [], loyalist: [], neutral: [] };
-        ['rfa', 'loyalist', 'neutral'].forEach(function(origSide) {
+        var out = { rfa: [], loyalist: [], third_republic: [], neutral: [] };
+        ['rfa', 'loyalist', 'third_republic', 'neutral'].forEach(function(origSide) {
             (p[origSide] || []).forEach(function(g) {
                 if (!g || !(g.strength > 0)) return;
                 var target = getAssignedSide(g.name, origSide);
                 out[target].push({ name: g.name, strength: g.strength });
             });
         });
-        ['rfa', 'loyalist', 'neutral'].forEach(function(s) {
+        ['rfa', 'loyalist', 'third_republic', 'neutral'].forEach(function(s) {
             out[s].sort(function(a, b) { return b.strength - a.strength; });
         });
         return out;
@@ -45,49 +61,20 @@ on-display: {!
         return 'N/A';
     }
 
-    function getMilWeight(name) {
-        var txt = getMilText(name).toLowerCase();
-        var weights = {
-            'nonexistent': 0,
-            'very low': 0.15,
-            'low': 0.30,
-            'low-medium': 0.40,
-            'medium-low': 0.40,
-            'medium': 0.55,
-            'medium-high': 0.70,
-            'high': 0.80,
-            'very high': 0.90,
-            'really high': 0.95
-        };
-        return weights[txt] !== undefined ? weights[txt] : 0.55;
+    // Fixed control numbers: 0 = RFA, 1 = Loyalists, 2 = 3rd Republic
+    function getControlInfo(val) {
+        var n = Number(val);
+        if (n === 0) return { label: 'RFA', color: SIDE_COLORS.rfa };
+        if (n === 2) return { label: '3rd Republic', color: SIDE_COLORS.third_republic };
+        return { label: 'Loyalists', color: SIDE_COLORS.loyalist };
     }
 
     function calcSide(groups) {
-        var str = 0, weight = 0;
+        var str = 0;
         (groups || []).forEach(function(g) {
-            if (g.strength > 0) {
-                str += g.strength;
-                weight += g.strength * getMilWeight(g.name);
-            }
+            if (g.strength > 0) str += g.strength;
         });
-        return { strength: str, weight: weight };
-    }
-
-    function getBalance(p) {
-        if (typeof p.control === 'number') {
-            return Math.max(0, Math.min(1, p.control));
-        }
-        var sides = getSortedSides(p);
-        var r = calcSide(sides.rfa);
-        var l = calcSide(sides.loyalist);
-        return (r.weight + l.weight > 0) ? l.weight / (r.weight + l.weight) : 0.5;
-    }
-
-    function redToBlue(t) {
-        var r = Math.round(215 + (30 - 215) * t);
-        var g = Math.round(35 + (95 - 35) * t);
-        var b = Math.round(30 + (215 - 30) * t);
-        return 'rgb(' + r + ',' + g + ',' + b + ')';
+        return { strength: str };
     }
 
     function makeTable(title, groups, color, totalStrength) {
@@ -128,23 +115,19 @@ on-display: {!
         var sides = getSortedSides(p);
         var rfa = calcSide(sides.rfa);
         var loy = calcSide(sides.loyalist);
-        var bal = getBalance(p);
-        var rfaPct = Math.round((1 - bal) * 100);
-        var loyPct = 100 - rfaPct;
+        var tr = calcSide(sides.third_republic);
+        var ctrl = getControlInfo(p.control);
 
         var html = '<h3 style="text-align: center; margin: 12px 0 8px 0;">' + p.name + '</h3>';
-        html += '<div style="display: flex; justify-content: space-between; font-size: 0.85em; margin-bottom: 3px;">' +
-                '<span><b>RFA:</b> ' + rfaPct + '%</span>' +
-                '<span><b>Loyalists:</b> ' + loyPct + '%</span>' +
+        html += '<div style="text-align: center; font-size: 0.9em; margin-bottom: 4px;">' +
+                '<b>Controlled by:</b> <span style="color: ' + ctrl.color + '; font-weight: bold;">' + ctrl.label + '</span>' +
                 '</div>' +
-                '<div style="height: 12px; display: flex; border: 1px solid #000;">' +
-                '<div style="width: ' + rfaPct + '%; background: #d7231e;"></div>' +
-                '<div style="width: ' + loyPct + '%; background: #1e5fd7;"></div>' +
-                '</div>';
+                '<div style="height: 12px; border: 1px solid #000; background: ' + ctrl.color + ';"></div>';
 
-        html += makeTable('Revolutionary Forces of Autumnia & Allies', sides.rfa, '#d7231e', rfa.strength);
-        html += makeTable('Autumnian National Emergency Gov. & Allies', sides.loyalist, '#1e5fd7', loy.strength);
-        html += makeTable('Neutralists', sides.neutral, '#2e9e4f', null);
+        html += makeTable('Revolutionary Forces of Autumnia & Allies', sides.rfa, SIDE_COLORS.rfa, rfa.strength);
+        html += makeTable('Autumnian National Emergency Gov. & Allies', sides.loyalist, SIDE_COLORS.loyalist, loy.strength);
+        html += makeTable('3rd Republic of Autumnia', sides.third_republic, SIDE_COLORS.third_republic, tr.strength);
+        html += makeTable('Neutralists', sides.neutral, SIDE_COLORS.neutral, null);
 
         panel.innerHTML = window.displayText ? window.displayText(html) : html;
     };
@@ -154,7 +137,7 @@ on-display: {!
         if (map) {
             map.querySelectorAll('.province').forEach(function(path) {
                 var p = provinces[path.getAttribute('data-province')];
-                if (p) path.style.fill = redToBlue(getBalance(p));
+                if (p) path.style.fill = getControlInfo(p.control).color;
             });
         }
         window.showRevoltProvince('daskapital');

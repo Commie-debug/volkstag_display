@@ -98,7 +98,6 @@ on-arrival:{!
         'JSDL': 'neutral',
         'FB': 'neutral',
         'GEU': 'neutral',
-        'HbstK': 'neutral',
         'GB': 'neutral',
         'ADD': 'neutral'
     };

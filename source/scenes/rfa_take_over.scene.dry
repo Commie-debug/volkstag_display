@@ -66,7 +66,7 @@ on-display: {!
         var n = Number(val);
         if (n === 0) return { label: 'RFA', color: SIDE_COLORS.rfa };
         if (n === 2) return { label: '3rd Republic', color: SIDE_COLORS.third_republic };
-        return { label: 'Loyalists', color: SIDE_COLORS.loyalist };
+        return { label: 'ANEG', color: SIDE_COLORS.loyalist };
     }
 
     function calcSide(groups) {

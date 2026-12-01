@@ -212,6 +212,7 @@ on-arrival:{!
             { name: 'IRFB', strength: 12000 },
             { name: 'LCLL', strength: 3500 },
             { name: 'SFOS', strength: 20000 },
+            { name: 'KC', strength: 20000 },
             { name: 'Armed forces', strength: 22000 }
         ],
         loyalist: [
@@ -381,7 +382,6 @@ on-arrival:{!
             { name: 'LAA', strength: 31000 },
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 55000 },
-            { name: 'KC', strength: 20000 },
             { name: 'IRFB', strength: 6000 },
             { name: 'Armed forces', strength: 38250 }
         ],

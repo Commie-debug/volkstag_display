@@ -375,7 +375,7 @@ on-arrival:{!
         name: 'Polk',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 23000 },
+            { name: 'LAA', strength: 31000 },
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 55000 },
             { name: 'KC', strength: 20000 },

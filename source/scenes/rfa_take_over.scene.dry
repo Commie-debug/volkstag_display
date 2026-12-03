@@ -61,7 +61,7 @@ on-display: {!
         return 'N/A';
     }
 
-    // Fixed control numbers: 0 = RFA, 1 = Loyalists, 2 = 3rd Republic
+    //0 = RFA, 1 = Loyalists, 2 = 3rd Republic
     function getControlInfo(val) {
         var n = Number(val);
         if (n === 0) return { label: 'RFA', color: SIDE_COLORS.rfa };

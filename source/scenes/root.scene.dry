@@ -223,7 +223,6 @@ on-arrival:{!
             { name: 'LB', strength: 7000 },
         ],
         neutral: [
-            { name: 'AB', strength: 25000 },
             { name: 'IRGC', strength: 12000 },
             { name: 'AEGIS', strength: 107000 },
             { name: 'AA', strength: 20000 },
@@ -262,7 +261,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AA', strength: 35000 },
-            { name: 'AB', strength: 20000 },
             { name: 'IRGC', strength: 4000 },
         ]
     },
@@ -282,7 +280,6 @@ on-arrival:{!
             { name: 'FD', strength: 3000 },
         ],
         neutral: [
-            { name: 'AB', strength: 20000 },
             { name: 'IRGC', strength: 2000 },
             { name: 'AA', strength: 6000 },
         ]
@@ -310,7 +307,6 @@ on-arrival:{!
             { name: 'FB', strength: 85000 },
             { name: 'AA', strength: 10000 },
             { name: 'IRGC', strength: 6000 },
-            { name: 'AB', strength: 4000 }
         ]
     },
     flemland_south: {
@@ -336,7 +332,6 @@ on-arrival:{!
             { name: 'FB', strength: 15000 },
             { name: 'AA', strength: 20000 },
             { name: 'IRGC', strength: 4000 },
-            { name: 'AB', strength: 8000 }
         ]
     },
     francia: {
@@ -357,7 +352,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AA', strength: 8000 },
-            { name: 'AB', strength: 5000 },
             { name: 'IRGC', strength: 5000 },
             { name: 'GEU', strength: 2000 }
         ]
@@ -376,7 +370,6 @@ on-arrival:{!
         loyalist: [
         ],
         neutral: [
-            { name: 'AB', strength: 30000 },
             { name: 'IRGC', strength: 12000 },
             { name: 'AA', strength: 25000 },
         ]
@@ -397,7 +390,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 }
         ],
         neutral: [
-            { name: 'AB', strength: 5000 },
             { name: 'AA', strength: 2000 },
         ]
     },
@@ -543,7 +535,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'GB', strength: 13000 },
-            { name: 'AB', strength: 6000 },
             { name: 'GEU', strength: 1800 }
         ]
     },
@@ -565,7 +556,6 @@ on-arrival:{!
         neutral: [
             { name: 'GB', strength: 7000 },
             { name: 'MDL', strength: 1500 },
-            { name: 'AB', strength: 2000 },
             { name: 'GEU', strength: 700 }
         ]
     },
@@ -587,7 +577,7 @@ on-arrival:{!
         neutral: [
             { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 1500 },
-            { name: 'AB', strength: 25000 },
+            { name: 'AB', strength: 150000 },
             { name: 'GEU', strength: 2500 }
         ]
     }

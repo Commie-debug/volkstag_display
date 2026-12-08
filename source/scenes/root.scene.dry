@@ -28,7 +28,7 @@ on-arrival:{!
         { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 53, position: 'Toleration', delegates: 0, votes: 7 },
-        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'N/A', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
+        { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'The Widest Tent', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
     window._paramilitary_data = [

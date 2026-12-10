@@ -88,22 +88,23 @@ on-arrival:{!
         'DDF': 'loyalist',
         'FWB': 'loyalist',
 
-        //3rd republic
+        // 3rd Republic
         'HbstK': 'third_republic',
 
+        // United Front of Italy
+        'ADD': 'united_front_italy',
+        'AA': 'united_front_italy',
+        'GB': 'united_front_italy',
+        'AB': 'united_front_italy',
+        'MDL': 'united_front_italy',
+
         // Neutralists
-        'MDL': 'neutral',
         'AEGIS': 'neutral',
         'IRGC': 'neutral',
-        'AB': 'neutral',
-        'AA': 'neutral',
         'JSDL': 'neutral',
         'FB': 'neutral',
-        'GEU': 'neutral',
-        'GB': 'neutral',
-        'ADD': 'neutral'
+        'GEU': 'neutral'
     };
-
     if (window._parliament_data && window._parliament_data.length) {
         window._parliament_data.sort(function(a, b) {
             if (a.id === 'ind' && b.id === 'ind') return 0;
@@ -201,7 +202,9 @@ on-arrival:{!
     Q.enable_voting = 1;
     Q.elections_banner_text = "VOTING OVER - AWAITING FINAL VOTE TALLY";
 
+
     Q.revolt_provinces = {
+    //0-RFA, 1-ANEG, 2-Third Republic, 3-Italian Front
     daskapital: {
         name: 'Das Kapital',
         control: 0.0,
@@ -225,7 +228,6 @@ on-arrival:{!
         neutral: [
             { name: 'IRGC', strength: 12000 },
             { name: 'AEGIS', strength: 122000 },
-            { name: 'AA', strength: 20000 },
             { name: 'GEU', strength: 3000 },
         ]
     },
@@ -260,7 +262,6 @@ on-arrival:{!
             { name: 'HPM', strength: 3000 },
         ],
         neutral: [
-            { name: 'AA', strength: 35000 },
             { name: 'IRGC', strength: 4000 },
         ]
     },
@@ -281,7 +282,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'IRGC', strength: 2000 },
-            { name: 'AA', strength: 6000 },
         ]
     },
     flemland_north: {
@@ -305,7 +305,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'FB', strength: 85000 },
-            { name: 'AA', strength: 10000 },
             { name: 'IRGC', strength: 6000 },
         ]
     },
@@ -330,7 +329,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'FB', strength: 15000 },
-            { name: 'AA', strength: 20000 },
             { name: 'IRGC', strength: 4000 },
         ]
     },
@@ -351,7 +349,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 250 },
         ],
         neutral: [
-            { name: 'AA', strength: 8000 },
             { name: 'IRGC', strength: 5000 },
             { name: 'GEU', strength: 2000 }
         ]
@@ -371,7 +368,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'IRGC', strength: 12000 },
-            { name: 'AA', strength: 25000 },
         ]
     },
     swissen: {
@@ -390,7 +386,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11000 }
         ],
         neutral: [
-            { name: 'AA', strength: 2000 },
         ]
     },
     polk_west: {
@@ -408,7 +403,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 29250 }
         ],
         neutral: [
-            { name: 'AA', strength: 7000 },
             { name: 'JSDL', strength: 8500 },
             { name: 'GEU', strength: 1500 }
         ]
@@ -428,7 +422,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 5000 }
         ],
         neutral: [
-            { name: 'AA', strength: 3000 },
             { name: 'JSDL', strength: 3500 },
             { name: 'GEU', strength: 1500 }
         ]
@@ -492,7 +485,6 @@ on-arrival:{!
             { name: 'HPM', strength: 2000 }
         ],
         neutral: [
-            { name: 'AA', strength: 10000 },
             { name: 'IRGC', strength: 1500 }
         ]
     },
@@ -514,7 +506,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'HbstK', strength: 24000 },
-            { name: 'AA', strength: 5000 },
             { name: 'IRGC', strength: 2500 }
         ]
     },
@@ -534,6 +525,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 30000 }
         ],
         neutral: [
+            { name: 'AA', strength: 75000 },
             { name: 'GB', strength: 13000 },
             { name: 'GEU', strength: 1800 }
         ]
@@ -554,6 +546,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11250 }
         ],
         neutral: [
+            { name: 'AA', strength: 26000 },
             { name: 'GB', strength: 7000 },
             { name: 'MDL', strength: 1500 },
             { name: 'GEU', strength: 700 }
@@ -575,9 +568,10 @@ on-arrival:{!
             { name: 'BOV', strength: 18000 },
         ],
         neutral: [
+            { name: 'AB', strength: 150000 },
+            { name: 'AA', strength: 50000 },
             { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 1500 },
-            { name: 'AB', strength: 150000 },
             { name: 'GEU', strength: 2500 }
         ]
     }

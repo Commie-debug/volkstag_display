@@ -8,7 +8,8 @@ on-display: {!
         rfa: '#d7231e',
         loyalist: '#1e5fd7',
         third_republic: '#b57edc',
-        neutral: '#2e9e4f'
+        united_front_italy: '#009246',
+        neutral: '#5e7a6a'
     };
 
     function normalizeSide(val) {
@@ -16,6 +17,7 @@ on-display: {!
         if (s === 'rfa') return 'rfa';
         if (s === 'loyalist' || s === 'loyalists') return 'loyalist';
         if (s === 'third_republic' || s === '3rd_republic') return 'third_republic';
+        if (s === 'united_front_italy' || s === 'united_front_of_italy' || s === 'ufi') return 'united_front_italy';
         if (s === 'neutral' || s === 'neutralist' || s === 'neutralists') return 'neutral';
         return null;
     }
@@ -33,15 +35,15 @@ on-display: {!
     }
 
     function getSortedSides(p) {
-        var out = { rfa: [], loyalist: [], third_republic: [], neutral: [] };
-        ['rfa', 'loyalist', 'third_republic', 'neutral'].forEach(function(origSide) {
+        var out = { rfa: [], loyalist: [], third_republic: [], united_front_italy: [], neutral: [] };
+        ['rfa', 'loyalist', 'third_republic', 'united_front_italy', 'neutral'].forEach(function(origSide) {
             (p[origSide] || []).forEach(function(g) {
                 if (!g || !(g.strength > 0)) return;
-                var target = getAssignedSide(g.name, origSide);
+                var target = g.fixed ? origSide : getAssignedSide(g.name, origSide);
                 out[target].push({ name: g.name, strength: g.strength });
             });
         });
-        ['rfa', 'loyalist', 'third_republic', 'neutral'].forEach(function(s) {
+        ['rfa', 'loyalist', 'third_republic', 'united_front_italy', 'neutral'].forEach(function(s) {
             out[s].sort(function(a, b) { return b.strength - a.strength; });
         });
         return out;
@@ -61,11 +63,12 @@ on-display: {!
         return 'N/A';
     }
 
-    //0 = RFA, 1 = Loyalists, 2 = 3rd Republic
+    // 0 = RFA, 1 = Loyalists, 2 = 3rd Republic, 3 = United Front of Italy
     function getControlInfo(val) {
         var n = Number(val);
         if (n === 0) return { label: 'RFA', color: SIDE_COLORS.rfa };
         if (n === 2) return { label: '3rd Republic', color: SIDE_COLORS.third_republic };
+        if (n === 3) return { label: 'United Front of Italy', color: SIDE_COLORS.united_front_italy };
         return { label: 'ANEG', color: SIDE_COLORS.loyalist };
     }
 
@@ -116,6 +119,7 @@ on-display: {!
         var rfa = calcSide(sides.rfa);
         var loy = calcSide(sides.loyalist);
         var tr = calcSide(sides.third_republic);
+        var ufi = calcSide(sides.united_front_italy);
         var ctrl = getControlInfo(p.control);
 
         var html = '<h3 style="text-align: center; margin: 12px 0 8px 0;">' + p.name + '</h3>';
@@ -127,6 +131,7 @@ on-display: {!
         html += makeTable('Revolutionary Forces of Autumnia & Allies', sides.rfa, SIDE_COLORS.rfa, rfa.strength);
         html += makeTable('Autumnian National Emergency Gov. & Allies', sides.loyalist, SIDE_COLORS.loyalist, loy.strength);
         html += makeTable('3rd Republic of Autumnia', sides.third_republic, SIDE_COLORS.third_republic, tr.strength);
+        html += makeTable('United Front of Italy', sides.united_front_italy, SIDE_COLORS.united_front_italy, ufi.strength);
         html += makeTable('Neutralists', sides.neutral, SIDE_COLORS.neutral, null);
 
         panel.innerHTML = window.displayText ? window.displayText(html) : html;

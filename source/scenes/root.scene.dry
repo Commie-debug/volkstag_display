@@ -458,8 +458,8 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 6000 },
             { name: 'BOV', strength: 5000 },
-            { name: 'BWT', strength: 65000 },
-            { name: 'FD', strength: 30000 },
+            { name: 'BWT', strength: 50000 },
+            { name: 'FD', strength: 25000 },
             { name: 'Armed forces', strength: 6000 }
         ],
         neutral: []
@@ -468,7 +468,7 @@ on-arrival:{!
         name: 'West Hungry',
         control: 2,
         third_republic: [
-            { name: 'HbstK', strength: 95000 },
+            { name: 'HbstK', strength: 80000 },
         ],
         rfa: [
             { name: 'LAA', strength: 9000 },

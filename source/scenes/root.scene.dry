@@ -489,13 +489,13 @@ on-arrival:{!
     },
     hungry_east: {
         name: 'East Hungry',
-        control: 0.0,
+        control: 2,
         rfa: [
-            { name: 'LAA', strength: 8000 },
+            { name: 'LAA', strength: 5000 },
             { name: 'RGC', strength: 6000 },
             { name: 'ANW', strength: 7000 },
-            { name: 'KC', strength: 3000 },
-            { name: 'IRFB', strength: 1500 },
+            { name: 'KC', strength: 1500 },
+            { name: 'IRFB', strength: 500 },
             { name: 'Armed forces', strength: 3000 }
         ],
         loyalist: [
@@ -504,7 +504,7 @@ on-arrival:{!
             { name: 'HPM', strength: 1000 }
         ],
         neutral: [
-            { name: 'HbstK', strength: 55250 },
+            { name: 'HbstK', strength: 40250 },
             { name: 'IRGC', strength: 2500 }
         ]
     },

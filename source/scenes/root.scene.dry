@@ -396,11 +396,10 @@ on-arrival:{!
             { name: 'RGC', strength: 8333 },
             { name: 'ANW', strength: 40000 },
             { name: 'IRFB', strength: 4500 },
-            { name: 'Armed forces', strength: 25250 }
+            { name: 'Armed forces', strength: 54500 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 6000 },
-            { name: 'Armed forces', strength: 29250 }
         ],
         neutral: [
             { name: 'JSDL', strength: 8500 },

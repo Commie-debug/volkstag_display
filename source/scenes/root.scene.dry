@@ -438,7 +438,7 @@ on-arrival:{!
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 4000 },
-            { name: 'BWT', strength: 15000 },
+            { name: 'BWT', strength: 20000 },
             { name: 'FD', strength: 15000 },
             { name: 'Armed forces', strength: 5000 }
         ],
@@ -457,7 +457,7 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 6000 },
             { name: 'BOV', strength: 5000 },
-            { name: 'BWT', strength: 50000 },
+            { name: 'BWT', strength: 55000 },
             { name: 'FD', strength: 25000 },
             { name: 'Armed forces', strength: 6000 }
         ],

@@ -495,7 +495,7 @@ on-arrival:{!
             { name: 'RGC', strength: 6000 },
             { name: 'ANW', strength: 7000 },
             { name: 'KC', strength: 1500 },
-            { name: 'IRFB', strength: 500 },
+            { name: 'IRFB', strength: 1500 },
             { name: 'Armed forces', strength: 3000 }
         ],
         loyalist: [
@@ -504,7 +504,7 @@ on-arrival:{!
             { name: 'HPM', strength: 1000 }
         ],
         neutral: [
-            { name: 'HbstK', strength: 40250 },
+            { name: 'HbstK', strength: 49250 },
             { name: 'IRGC', strength: 2500 }
         ]
     },
@@ -579,6 +579,5 @@ on-arrival:{!
     }
 };
 !}
-
 
 

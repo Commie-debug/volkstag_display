@@ -137,6 +137,14 @@ on-display: {!
         panel.innerHTML = window.displayText ? window.displayText(html) : html;
     };
 
+    window.showHeligoland = function() {
+        var panel = document.getElementById('revolt_panel');
+        if (!panel) return;
+        var html = '<h3 style="text-align: center; margin: 12px 0 8px 0;">People’s Duchy of Heligoland</h3>' +
+                   '<div style="height: 12px; border: 1px solid #000; background: #ffd700;"></div>';
+        panel.innerHTML = window.displayText ? window.displayText(html) : html;
+    };
+
     setTimeout(function() {
         var map = document.getElementById('revolt_map');
         if (map) {
@@ -155,6 +163,8 @@ on-display: {!
   <style>
     .province { stroke: #000000; stroke-width: 2px; stroke-linejoin: round; }
     .province:hover { opacity: 0.8; filter: brightness(1.25); cursor: pointer; }
+    .heligoland-dot { fill: #ffd700; stroke: #000000; stroke-width: 1px; cursor: pointer; }
+    .heligoland-dot:hover { opacity: 0.85; filter: brightness(1.2); }
   </style>
   <text x="500" y="756" text-anchor="middle" font-size="26" fill="currentColor">Click on provinces to view specific information</text>
   <path data-province="southdaneland" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('southdaneland');" d="M 292,28 L 318,28 321,55 314,72 335,86 355,96 376,98 376,112 356,127 340,128 330,134 318,137 302,125 288,112 281,95 288,86 276,68 278,42 Z M 336,56 L 366,48 370,62 353,76 338,68 Z M 396,48 L 419,54 430,62 410,74 402,85 397,65 Z M 369,64 L 390,66 399,80 382,83 367,74 Z M 322,60 L 334,60 330,70 Z M 371,84 L 384,86 380,93 Z M 268,56 L 276,58 274,65 Z"><title>South Daneland</title></path>
@@ -175,5 +185,6 @@ on-display: {!
   <path data-province="italia_north" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('italia_north');" d="M 170,524 L 184,522 202,516 216,534 240,536 256,522 270,510 276,528 290,536 304,524 310,508 316,534 320,558 318,578 330,594 328,614 302,608 282,614 264,634 244,650 220,662 192,674 172,675 178,656 170,646 180,626 180,605 172,596 182,582 178,562 170,546 Z"><title>North Italia</title></path>
   <path data-province="italia_south" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('italia_south');" d="M 342,632 L 365,634 382,622 395,616 405,632 426,632 436,636 440,654 428,674 422,694 426,706 404,719 384,705 364,686 350,658 Z"><title>South Italia</title></path>
   <path data-province="viento" class="province" fill="#1e5fd7" onclick="window.showRevoltProvince('viento');" d="M 310,508 L 324,514 336,518 342,506 355,494 365,494 380,482 400,480 416,476 426,492 446,498 468,505 488,508 496,522 512,540 514,556 496,558 495,582 480,594 465,578 464,554 452,542 434,558 414,574 420,592 426,614 436,636 426,632 405,632 395,616 382,622 365,634 342,632 328,614 330,594 318,578 320,558 316,534 Z M 544,624 L 558,624 572,650 566,658 542,646 525,642 530,634 550,638 Z M 522,624 L 536,628 532,634 520,632 Z M 574,656 L 595,658 595,666 574,664 Z M 560,670 L 574,670 572,678 558,676 Z M 578,668 L 606,674 604,682 576,676 Z M 608,674 L 628,678 624,692 610,688 Z"><title>Viento</title></path>
+  <circle class="heligoland-dot" cx="268" cy="114" r="2.8" onclick="window.showHeligoland();"><title>Independent Heligoland</title></circle>
 </svg>
 <div id="revolt_panel"></div>!}

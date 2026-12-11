@@ -550,6 +550,7 @@ on-arrival:{!
             { name: 'AA', strength: 26000 },
             { name: 'GB', strength: 7000 },
             { name: 'MDL', strength: 1500 },
+            { name: 'ADD', strength: 1098 },
             { name: 'GEU', strength: 700 }
         ]
     },
@@ -571,6 +572,7 @@ on-arrival:{!
         neutral: [
             { name: 'AB', strength: 150000 },
             { name: 'AA', strength: 50000 },
+            { name: 'ADD', strength: 936 },
             { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 1500 },
             { name: 'GEU', strength: 2500 }

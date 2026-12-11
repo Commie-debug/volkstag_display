@@ -526,6 +526,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AA', strength: 75000 },
+            { name: 'MDL', strength: 10500 },
             { name: 'GB', strength: 13000 },
             { name: 'GEU', strength: 1800 }
         ]

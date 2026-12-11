@@ -47,7 +47,7 @@ on-arrival:{!
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
-        { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Ernst Toller' },
+        { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '262,000', militancy: 'Medium-High', loyalty: 'ACPM', leader: 'Commissar Populus Gayatus' },
         { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '70,000', militancy: 'High', loyalty: 'JNEF', leader: 'Jouk' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '12,000', militancy: 'Medium-High', loyalty: 'ASPD & former LCP', leader: 'Collective Leadership' },

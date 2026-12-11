@@ -504,7 +504,7 @@ on-arrival:{!
             { name: 'HPM', strength: 1000 }
         ],
         neutral: [
-            { name: 'HbstK', strength: 49250 },
+            { name: 'HbstK', strength: 59250 },
             { name: 'IRGC', strength: 2500 }
         ]
     },

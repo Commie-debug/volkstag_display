@@ -402,7 +402,7 @@ on-arrival:{!
             { name: 'ASMPPO', strength: 6000 },
         ],
         neutral: [
-            { name: 'JSDL', strength: 8500 },
+            { name: 'JSDL', strength: 10500 },
             { name: 'GEU', strength: 1500 }
         ]
     },
@@ -421,7 +421,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 5000 }
         ],
         neutral: [
-            { name: 'JSDL', strength: 3500 },
+            { name: 'JSDL', strength: 5500 },
             { name: 'GEU', strength: 1500 }
         ]
     },

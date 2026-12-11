@@ -467,12 +467,12 @@ on-arrival:{!
         name: 'West Hungry',
         control: 2,
         third_republic: [
-            { name: 'HbstK', strength: 51250 },
+            { name: 'HbstK', strength: 48250 },
         ],
         rfa: [
-            { name: 'LAA', strength: 9000 },
+            { name: 'LAA', strength: 7000 },
             { name: 'RGC', strength: 3333 },
-            { name: 'ANW', strength: 10000 },
+            { name: 'ANW', strength: 6000 },
             { name: 'KC', strength: 5000 },
             { name: 'IRFB', strength: 2500 },
             { name: 'AEP', strength: 7000 },

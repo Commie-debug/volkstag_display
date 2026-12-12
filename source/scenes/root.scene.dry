@@ -329,6 +329,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'FB', strength: 15000 },
+            { name: 'MDL', strength: 2500 },
             { name: 'IRGC', strength: 4000 },
         ]
     },
@@ -350,6 +351,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'IRGC', strength: 5000 },
+            { name: 'MDL', strength: 2500 },
             { name: 'GEU', strength: 2000 }
         ]
     },

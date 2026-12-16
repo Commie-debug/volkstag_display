@@ -28,6 +28,8 @@ on-arrival:{!
         { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 53, position: 'Toleration', delegates: 0, votes: 7 },
+        { id: 'acop', acronym: 'ACoP', name: 'Agrarian and Co-operative Party', ideology: 'Council Communism', hex: '#015307', seats: 0, position: 'Toleration', delegates: 0, votes: 0 },
+        { id: 'bhefs', acronym: 'BHEFS', name: 'Basic Human Empathy For Socialism', ideology: 'Pacifism, Big-tent Leftism', hex: '#fc53a8 ', seats: 0, position: 'Toleration', delegates: 0, votes: 0 },
         { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'The Widest Tent', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
@@ -61,6 +63,7 @@ on-arrival:{!
         { id: 'aegis', name: 'AEGIS', shortname: 'AEGIS', size: '100,000', militancy: 'High', loyalty: 'SP', leader: 'Sirius & Tovistas' },
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
+        { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '1000', militancy: 'Low', loyalty: 'BHEFS', leader: 'Havera Har' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
@@ -100,6 +103,7 @@ on-arrival:{!
 
         // Neutralists
         'AEGIS': 'neutral',
+        'EaPC': 'neutral',
         'IRGC': 'neutral',
         'JSDL': 'neutral',
         'FB': 'neutral',
@@ -352,6 +356,7 @@ on-arrival:{!
         neutral: [
             { name: 'IRGC', strength: 5000 },
             { name: 'MDL', strength: 2500 },
+            { name: 'EaPC', strength: 1000 },
             { name: 'GEU', strength: 2000 }
         ]
     },

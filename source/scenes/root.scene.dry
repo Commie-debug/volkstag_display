@@ -81,6 +81,7 @@ on-arrival:{!
         'UCLSWLLAC': 'rfa',
         'ASMPPO': 'rfa',
         'DDF': 'rfa',
+        'FWB': 'rfa',
         'BOV': 'rfa',
 
         // Loyalists
@@ -88,7 +89,6 @@ on-arrival:{!
         'HPM': 'loyalist',
         'LB': 'loyalist',
         'FD': 'loyalist',
-        'FWB': 'loyalist',
         'ADD': 'loyalist',
         'AA': 'loyalist',
         'GB': 'loyalist',
@@ -97,7 +97,7 @@ on-arrival:{!
         // 3rd Republic
         'HbstK': 'third_republic',
         'LEJJA': 'third_republic',
-        
+
         // United Front of Italy
 
         // Neutralists
@@ -297,7 +297,7 @@ on-arrival:{!
     },
     flemland_north: {
         name: 'North Flemland',
-        control: 1,
+        control: 0.0,
         rfa: [
             { name: 'LAA', strength: 500 },
             { name: 'RGC', strength: 2333 },
@@ -321,7 +321,7 @@ on-arrival:{!
     },
     flemland_south: {
         name: 'South Flemland',
-        control: 1,
+        control: 0.0,
         rfa: [
             { name: 'LAA', strength: 4500 },
             { name: 'RGC', strength: 9000 },

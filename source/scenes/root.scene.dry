@@ -79,16 +79,16 @@ on-arrival:{!
         'SFOS': 'rfa',
         'AEP': 'rfa',
         'UCLSWLLAC': 'rfa',
+        'ASMPPO': 'rfa',
+        'DDF': 'rfa',
+        'BOV': 'rfa',
 
         // Loyalists
-        'ASMPPO': 'loyalist',
         'LEJJA': 'loyalist',
         'BWT': 'loyalist',
-        'BOV': 'loyalist',
         'HPM': 'loyalist',
         'LB': 'loyalist',
         'FD': 'loyalist',
-        'DDF': 'loyalist',
         'FWB': 'loyalist',
         'ADD': 'loyalist',
         'AA': 'loyalist',
@@ -226,7 +226,6 @@ on-arrival:{!
             { name: 'LEJJA', strength: 20 },
             { name: 'ASMPPO', strength: 1000 },
             { name: 'FD', strength: 15000 },
-            { name: 'HPM', strength: 5000 },
             { name: 'LB', strength: 7000 },
         ],
         neutral: [

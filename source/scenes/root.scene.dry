@@ -237,15 +237,21 @@ on-arrival:{!
     },
     nordpreuben_west: {
         name: 'West Nordpreußen',
-        control: 1,
+        control: 0.0,
         rfa: [
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 125000 },
+            { name: 'ASMPPO', strength: 100000 },
             { name: 'Armed forces', strength: 20000 },
-            { name: 'DDF', strength: 400000 },
+            { name: 'DDF', strength: 250000 },
             { name: 'FD', strength: 25000 },
             { name: 'LB', strength: 3000 },
+        ],
+        rfa: [
+            { name: 'LAA', strength: 250000 },
+            { name: 'RGC', strength: 90000 },
+            { name: 'IRFB', strength: 16000 },
+            { name: 'SFOS', strength: 80000 },
         ],
         neutral: [
             { name: 'IRGC', strength: 4000 },

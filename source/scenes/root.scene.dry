@@ -90,18 +90,18 @@ on-arrival:{!
         'FD': 'loyalist',
         'DDF': 'loyalist',
         'FWB': 'loyalist',
+        'ADD': 'loyalist',
+        'AA': 'loyalist',
+        'GB': 'loyalist',
+        'MDL': 'loyalist',
 
         // 3rd Republic
         'HbstK': 'third_republic',
 
         // United Front of Italy
-        'ADD': 'united_front_italy',
-        'AA': 'united_front_italy',
-        'GB': 'united_front_italy',
-        'AB': 'united_front_italy',
-        'MDL': 'united_front_italy',
 
         // Neutralists
+        'AB': 'neutral',
         'AEGIS': 'neutral',
         'EaPC': 'neutral',
         'IRGC': 'neutral',

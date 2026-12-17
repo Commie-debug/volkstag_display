@@ -84,7 +84,6 @@ on-arrival:{!
         'BOV': 'rfa',
 
         // Loyalists
-        'LEJJA': 'loyalist',
         'BWT': 'loyalist',
         'HPM': 'loyalist',
         'LB': 'loyalist',
@@ -97,7 +96,8 @@ on-arrival:{!
 
         // 3rd Republic
         'HbstK': 'third_republic',
-
+        'LEJJA': 'third_republic',
+        
         // United Front of Italy
 
         // Neutralists

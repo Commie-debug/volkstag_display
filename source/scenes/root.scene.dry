@@ -43,7 +43,7 @@ on-arrival:{!
         { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'PAP', leader: 'Communist45' },
         { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '250,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,500', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
-        { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'RCP', leader: 'Beer chud' },
+        { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'Unknown', leader: 'Beer chud' },
         { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '460,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
         { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
@@ -83,14 +83,13 @@ on-arrival:{!
         'DDF': 'rfa',
         'FWB': 'rfa',
         'BOV': 'rfa',
+        'HPM': 'rfa',
 
         // Loyalists
         'BWT': 'loyalist',
-        'HPM': 'loyalist',
         'LB': 'loyalist',
         'FD': 'loyalist',
         'ADD': 'loyalist',
-        'AA': 'loyalist',
         'GB': 'loyalist',
         'MDL': 'loyalist',
 
@@ -101,6 +100,7 @@ on-arrival:{!
         // United Front of Italy
 
         // Neutralists
+        'AA': 'neutral',
         'AB': 'neutral',
         'AEGIS': 'neutral',
         'EaPC': 'neutral',
@@ -457,7 +457,9 @@ on-arrival:{!
             { name: 'FD', strength: 15000 },
             { name: 'Armed forces', strength: 5000 }
         ],
-        neutral: []
+        neutral: [
+            { name: 'AA', strength: 125000 },
+        ]
     },
     bayer_south: {
         name: 'South Bayer',
@@ -476,7 +478,9 @@ on-arrival:{!
             { name: 'FD', strength: 25000 },
             { name: 'Armed forces', strength: 6000 }
         ],
-        neutral: []
+        neutral: [
+            { name: 'AA', strength: 26000 },
+        ]
     },
     hungry_west: {
         name: 'West Hungry',
@@ -540,7 +544,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 30000 }
         ],
         neutral: [
-            { name: 'AA', strength: 75000 },
             { name: 'MDL', strength: 15500 },
             { name: 'GB', strength: 13000 },
             { name: 'GEU', strength: 1800 }
@@ -562,7 +565,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 11250 }
         ],
         neutral: [
-            { name: 'AA', strength: 26000 },
             { name: 'GB', strength: 7000 },
             { name: 'MDL', strength: 1500 },
             { name: 'ADD', strength: 1098 },
@@ -586,7 +588,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AB', strength: 150000 },
-            { name: 'AA', strength: 50000 },
             { name: 'ADD', strength: 936 },
             { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 1500 },

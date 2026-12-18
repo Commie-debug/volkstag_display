@@ -230,7 +230,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'IRGC', strength: 12000 },
-            { name: 'AEGIS', strength: 132000 },
             { name: 'GEU', strength: 3000 },
         ]
     },
@@ -589,6 +588,7 @@ on-arrival:{!
         neutral: [
             { name: 'AB', strength: 150000 },
             { name: 'ADD', strength: 15936 },
+            { name: 'AEGIS', strength: 132000 },
             { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 16500 },
             { name: 'GEU', strength: 2500 }

@@ -588,9 +588,9 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AB', strength: 150000 },
-            { name: 'ADD', strength: 936 },
+            { name: 'ADD', strength: 15936 },
             { name: 'IRGC', strength: 2000 },
-            { name: 'MDL', strength: 1500 },
+            { name: 'MDL', strength: 16500 },
             { name: 'GEU', strength: 2500 }
         ]
     }

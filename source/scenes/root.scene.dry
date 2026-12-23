@@ -242,7 +242,7 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 50000 },
             { name: 'Armed forces', strength: 20000 },
-            { name: 'DDF', strength: 320000 },
+            { name: 'DDF', strength: 120000 },
             { name: 'FD', strength: 25000 },
             { name: 'LB', strength: 3000 },
         ],
@@ -468,6 +468,7 @@ on-arrival:{!
             { name: 'RGC', strength: 4000 },
             { name: 'ANW', strength: 2000 },
             { name: 'KC', strength: 14000 },
+            { name: 'DDF', strength: 200000 },
             { name: 'Armed forces', strength: 5500 }
         ],
         loyalist: [
@@ -562,7 +563,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'GB', strength: 117000 },
-            { name: 'MDL', strength: 1500 },
+            { name: 'MDL', strength: 31500 },
             { name: 'ADD', strength: 1098 },
             { name: 'GEU', strength: 700 }
         ]

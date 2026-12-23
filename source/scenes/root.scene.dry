@@ -549,7 +549,7 @@ on-arrival:{!
     },
     italia_south: {
         name: 'South Italia',
-        control: 0.0,
+        control: 1,
         rfa: [
             { name: 'RGC', strength: 3333 },
             { name: 'ANW', strength: 12000 },

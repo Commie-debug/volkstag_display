@@ -21,7 +21,7 @@ on-arrival:{!
         { id: 'nvp', acronym: 'NVP', name: 'National Volkspartei', ideology: 'Religious Fanaticism', hex: '#4D3466', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
         { id: 'mp', acronym: 'MP', name: 'Mystery Party', ideology: 'Mysteryisms (Esoteric, classical)', hex: '#C5CFD6', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'kautfur', acronym: 'KautFur', name: 'Kautskyist-Abstentionist Autumnian Party for the Dictatorship of the Furry-class', ideology: 'Furry-interests', hex: '#D49B6A', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
-        { id: 'jp', acronym: 'JP', name: 'Juro\'s Party', ideology: 'Marxism-Juroism', hex: '#346338', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'ajslb', acronym: 'AJSLB', name: 'Autumnal Jewish Syndicalist Labour Bund', ideology: 'Marxism-Juroism', hex: '#346338', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'ppz', acronym: 'PPZ', name: 'Party of Popular Zeal', ideology: 'Populism', hex: '#5E0A80', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'sp', acronym: 'SP', name: 'Science Party', ideology: 'Scientific Socialism', hex: '#008080', seats: 38, position: 'Toleration', delegates: 0, votes: 5 },
         { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-nation Conservatism', hex: '#009EFF', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
@@ -45,7 +45,7 @@ on-arrival:{!
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,500', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
         { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'Unknown', leader: 'Beer chud' },
         { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '460,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
-        { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'JP', leader: 'Juro' },
+        { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'AJSLB', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
@@ -60,10 +60,10 @@ on-arrival:{!
         { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '500,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '75,000', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '100,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
-        { id: 'aegis', name: 'AEGIS', shortname: 'AEGIS', size: '100,000', militancy: 'High', loyalty: 'SP', leader: 'Sirius & Tovistas' },
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
         { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '1000', militancy: 'Low', loyalty: 'BHEFS', leader: 'Havera Har' },
+        { id: 'wm', name: 'Wings of the Magius', shortname: 'WM', size: '12500', militancy: 'High', loyalty: 'Society of the Magius International', leader: 'High Council of the Society of Magius International' },
         { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
     ];
 
@@ -84,6 +84,7 @@ on-arrival:{!
         'FWB': 'rfa',
         'BOV': 'rfa',
         'HPM': 'rfa',
+        'JSDL': 'rfa',
 
         // Loyalists
         'BWT': 'loyalist',
@@ -105,7 +106,7 @@ on-arrival:{!
         'AEGIS': 'neutral',
         'EaPC': 'neutral',
         'IRGC': 'neutral',
-        'JSDL': 'neutral',
+        'WM': 'neutral',
         'FB': 'neutral',
         'GEU': 'neutral'
     };

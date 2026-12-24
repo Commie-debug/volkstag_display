@@ -382,7 +382,7 @@ on-arrival:{!
     },
     swissen: {
         name: 'Swissen',
-        control: 1,
+        control: 0,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 2000 },
@@ -439,7 +439,7 @@ on-arrival:{!
     },
     bayer_north: {
         name: 'North Bayer',
-        control: 1,
+        control: 0,
         rfa: [
             { name: 'LAA', strength: 13000 },
             { name: 'RGC', strength: 7333 },
@@ -460,7 +460,7 @@ on-arrival:{!
     },
     bayer_south: {
         name: 'South Bayer',
-        control: 1,
+        control: 0,
         rfa: [
             { name: 'LAA', strength: 7000 },
             { name: 'RGC', strength: 4000 },
@@ -548,7 +548,7 @@ on-arrival:{!
     },
     italia_south: {
         name: 'South Italia',
-        control: 1,
+        control: 0,
         rfa: [
             { name: 'RGC', strength: 3333 },
             { name: 'ANW', strength: 12000 },
@@ -569,7 +569,7 @@ on-arrival:{!
     },
     viento: {
         name: 'Viento',
-        control: 1,
+        control: 0,
         rfa: [
             { name: 'RGC', strength: 11333 },
             { name: 'ANW', strength: 10000 },

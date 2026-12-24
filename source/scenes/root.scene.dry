@@ -45,7 +45,7 @@ on-arrival:{!
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,500', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
         { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '250,000', militancy: 'Very Low', loyalty: 'Unknown', leader: 'Beer chud' },
         { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '460,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
-        { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: ' Medium-Low', loyalty: 'AJSLB', leader: 'Juro' },
+        { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '7,000', militancy: 'Medium-High', loyalty: 'AJSLB', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '300,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '17,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },

@@ -63,8 +63,7 @@ on-arrival:{!
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
         { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '1000', militancy: 'Low', loyalty: 'BHEFS', leader: 'Havera Har' },
-        { id: 'wm', name: 'Wings of the Magius', shortname: 'WM', size: '12500', militancy: 'High', loyalty: 'Society of the Magius International', leader: 'High Council of the Society of Magius International' },
-        { id: 'add', name: 'Arditi della Difensiva', shortname: 'ADD', size: '216,435', militancy: 'Medium-High', loyalty: 'Neutral', leader: 'Sacha Artaud' }
+        { id: 'adrmc', name: 'Arditi della Repubblica - Magia Carabiniera', shortname: 'AdR-MC', size: '341,435', militancy: 'Medium-High', loyalty: 'Society of the Magius International', leader: 'Sacha Artaud' }
     ];
 
     Q.revolt_sides = {
@@ -85,11 +84,10 @@ on-arrival:{!
         'BOV': 'rfa',
         'HPM': 'rfa',
         'JSDL': 'rfa',
-        'WM': 'rfa',
         'BWT': 'rfa',
         'LB': 'rfa',
         'FD': 'rfa',
-        'ADD': 'rfa',
+        'AdR-MC': 'rfa',
         'GB': 'rfa',
         'MDL': 'rfa',
 
@@ -563,7 +561,7 @@ on-arrival:{!
         neutral: [
             { name: 'GB', strength: 117000 },
             { name: 'MDL', strength: 31500 },
-            { name: 'ADD', strength: 1098 },
+            { name: 'AdR-MC', strength: 1098 },
             { name: 'GEU', strength: 700 }
         ]
     },
@@ -584,7 +582,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'AB', strength: 150000 },
-            { name: 'ADD', strength: 15936 },
+            { name: 'AdR-MC', strength: 15936 },
             { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 16500 },
             { name: 'GEU', strength: 2500 }

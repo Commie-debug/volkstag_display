@@ -5,7 +5,7 @@ on-display: {!
     var groupSides = Q.revolt_sides || {};
 
     var SIDE_COLORS = {
-        rfa: '#BC4B60',
+        rfa: '#dc2f4e',
         loyalist: '#1e5fd7',
         third_republic: '#b57edc',
         united_front_italy: '#009246',
@@ -66,7 +66,7 @@ on-display: {!
     // 0 = RFA, 1 = Loyalists, 2 = 3rd Republic, 3 = United Front of Italy
     function getControlInfo(val) {
         var n = Number(val);
-        if (n === 0) return { label: 'Prov. Gov', color: SIDE_COLORS.rfa };
+        if (n === 0) return { label: '2 Prov. Gov', color: SIDE_COLORS.rfa };
         if (n === 2) return { label: '3rd Republic', color: SIDE_COLORS.third_republic };
         if (n === 3) return { label: 'United Front of Italy', color: SIDE_COLORS.united_front_italy };
         return { label: 'ASG', color: SIDE_COLORS.loyalist };

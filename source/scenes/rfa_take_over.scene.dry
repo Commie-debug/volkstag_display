@@ -66,7 +66,7 @@ on-display: {!
     // 0 = RFA, 1 = Loyalists, 2 = 3rd Republic, 3 = United Front of Italy
     function getControlInfo(val) {
         var n = Number(val);
-        if (n === 0) return { label: '2 Prov. Gov', color: SIDE_COLORS.rfa };
+        if (n === 0) return { label: '2nd Prov. Gov', color: SIDE_COLORS.rfa };
         if (n === 2) return { label: '3rd Republic', color: SIDE_COLORS.third_republic };
         if (n === 3) return { label: 'United Front of Italy', color: SIDE_COLORS.united_front_italy };
         return { label: 'ASG', color: SIDE_COLORS.loyalist };
@@ -128,10 +128,8 @@ on-display: {!
                 '</div>' +
                 '<div style="height: 12px; border: 1px solid #000; background: ' + ctrl.color + ';"></div>';
 
-        html += makeTable('Provisional Government of Autumnia & Allies', sides.rfa, SIDE_COLORS.rfa, rfa.strength);
-        html += makeTable('Autumnian Sanation Government & Allies', sides.loyalist, SIDE_COLORS.loyalist, loy.strength);
+        html += makeTable('2nd Provisional Government of Autumnia & Allies', sides.rfa, SIDE_COLORS.rfa, rfa.strength);
         html += makeTable('3rd Republic of Autumnia', sides.third_republic, SIDE_COLORS.third_republic, tr.strength);
-        html += makeTable('United Front of Italy', sides.united_front_italy, SIDE_COLORS.united_front_italy, ufi.strength);
         html += makeTable('Neutralists', sides.neutral, SIDE_COLORS.neutral, null);
 
         panel.innerHTML = window.displayText ? window.displayText(html) : html;

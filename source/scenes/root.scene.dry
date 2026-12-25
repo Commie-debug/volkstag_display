@@ -214,7 +214,6 @@ on-arrival:{!
             { name: 'ANW', strength: 45000 },
             { name: 'IRFB', strength: 12000 },
             { name: 'LCLL', strength: 3500 },
-            { name: 'SFOS', strength: 20000 },
             { name: 'KC', strength: 20000 },
             { name: 'Armed forces', strength: 22000 }
         ],
@@ -245,7 +244,6 @@ on-arrival:{!
             { name: 'LAA', strength: 250000 },
             { name: 'RGC', strength: 100000 },
             { name: 'IRFB', strength: 16000 },
-            { name: 'SFOS', strength: 80000 },
         ],
         neutral: [
             { name: 'IRGC', strength: 4000 },
@@ -405,6 +403,7 @@ on-arrival:{!
             { name: 'RGC', strength: 8333 },
             { name: 'ANW', strength: 40000 },
             { name: 'IRFB', strength: 4500 },
+            { name: 'SFOS', strength: 70000 },
             { name: 'Armed forces', strength: 54500 }
         ],
         loyalist: [
@@ -422,6 +421,7 @@ on-arrival:{!
             { name: 'RGC', strength: 3000 },
             { name: 'ANW', strength: 15000 },
             { name: 'IRFB', strength: 1500 },
+            { name: 'SFOS', strength: 30000 },
             { name: 'Armed forces', strength: 13000 }
         ],
         loyalist: [

@@ -481,7 +481,7 @@ on-arrival:{!
     },
     hungry_west: {
         name: 'West Hungry',
-        control: 2,
+        control: 0,
         third_republic: [
             { name: 'HbstK', strength: 48250 },
         ],
@@ -504,7 +504,7 @@ on-arrival:{!
     },
     hungry_east: {
         name: 'East Hungry',
-        control: 2,
+        control: 0,
         rfa: [
             { name: 'LAA', strength: 5000 },
             { name: 'RGC', strength: 6000 },

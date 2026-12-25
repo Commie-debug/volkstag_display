@@ -39,7 +39,7 @@ on-arrival:{!
         { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '25,000', militancy: 'Medium', loyalty: 'RCP & SMNP', leader: 'Unknown' },
         { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '85,000', militancy: 'Really High', loyalty: 'LARP', leader: 'Commissar Populus Gayatus' },
         { id: 'anw', name: 'Peoples Revolutionary Militias', shortname: 'ANW', size: '300,000', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
-        { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '50,000', militancy: 'High', loyalty: 'De facto ANEF', leader: 'Berislav Rostovic' },
+        { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '50,000', militancy: 'High', loyalty: 'Unknown', leader: 'Berislav Rostovic' },
         { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'PAP', leader: 'Communist45' },
         { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '250,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '30,500', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
@@ -81,7 +81,6 @@ on-arrival:{!
         'ASMPPO': 'rfa',
         'DDF': 'rfa',
         'FWB': 'rfa',
-        'BOV': 'rfa',
         'HPM': 'rfa',
         'JSDL': 'rfa',
         'BWT': 'rfa',
@@ -99,6 +98,7 @@ on-arrival:{!
 
         // Neutralists
         'AA': 'neutral',
+        'BOV': 'neutral',
         'AB': 'neutral',
         'EaPC': 'neutral',
         'IRGC': 'neutral',

@@ -129,7 +129,6 @@ on-display: {!
                 '<div style="height: 12px; border: 1px solid #000; background: ' + ctrl.color + ';"></div>';
 
         html += makeTable('2nd Provisional Government of Autumnia & Allies', sides.rfa, SIDE_COLORS.rfa, rfa.strength);
-        html += makeTable('Joukist Remnants', sides.third_republic, SIDE_COLORS.third_republic, tr.strength);
         html += makeTable('Neutralists', sides.neutral, SIDE_COLORS.neutral, null);
 
         panel.innerHTML = window.displayText ? window.displayText(html) : html;

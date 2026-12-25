@@ -89,15 +89,15 @@ on-arrival:{!
         'AdR-MC': 'rfa',
         'GB': 'rfa',
         'MDL': 'rfa',
+        'HbstK': 'rfa',
 
         // 3rd Republic
-        'HbstK': 'third_republic',
-        'LEJJA': 'third_republic',
 
         // United Front of Italy
 
         // Neutralists
         'AA': 'neutral',
+        'LEJJA': 'neutral',
         'BOV': 'neutral',
         'AB': 'neutral',
         'EaPC': 'neutral',

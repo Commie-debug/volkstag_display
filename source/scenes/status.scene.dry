@@ -82,7 +82,7 @@ on-arrival: {!
 
 {!<div style="display: grid; grid-template-columns: 27% 40% 27%; justify-content: center; column-gap: 6px; row-gap: 8px; align-items: start; width: 100%; margin: 0.5em auto 0 auto;">
   <div style="grid-column: 1; grid-row: 1; text-align: center;">
-    <img src="img/static.gif" style="width: 100%; height: 105px; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #912027; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <img src="img/portrait/yoken.png" style="width: 100%; height: 105px; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #912027; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Volkspräsident</div>
     <div style="font-size: 0.75em; line-height: 1.2;">Vacant</div>
   </div>
@@ -94,7 +94,7 @@ on-arrival: {!
     </button>
   </div>
   <div style="grid-column: 3; grid-row: 1; text-align: center;">
-    <img src="img/static.gif" style="width: 100%; height: 105px; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #D8B72B; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <img src="img/portrait/ney.png" style="width: 100%; height: 105px; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #D8B72B; padding: 4px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <div style="font-size: 0.8em; font-weight: bold; margin-top: 4px; line-height: 1.2;">Volkskanzler</div>
     <div style="font-size: 0.75em; line-height: 1.2;">Vacant</div>
   </div>
@@ -104,7 +104,7 @@ on-arrival: {!
     <div style="font-size: 0.68em; line-height: 1.2;">Vacant</div>
   </div>
   <div style="grid-column: 3; grid-row: 2; text-align: center;">
-    <img src="img/static.gif" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #D8B72B; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
+    <img src="img/portrait/sirius.png" style="width: 75%; height: 75px; object-fit: cover; display: block; margin: 0 auto; box-sizing: border-box; border: 3px solid #D8B72B; padding: 3px; background-color: var(--content-bg-color); box-shadow: inset 2px 2px 6px rgba(0,0,0,0.3);">
     <div style="font-size: 0.72em; font-weight: bold; margin-top: 3px; line-height: 1.2;">VizeVolkskanzler</div>
     <div style="font-size: 0.68em; line-height: 1.2;">Vacant</div>
   </div>

@@ -56,7 +56,7 @@ on-arrival:{!
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '95,500', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
         { id: 'zvc', name: 'Zealous Volunteer Corps', shortname: 'ZVC', size: '87,000', militancy: 'High', loyalty: 'PPZ', leader: 'Amur Cactus' },
         { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '130,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
-        { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '155,000', militancy: 'Low', loyalty: 'PARTY', leader: 'Olaf Laschet' },
+        { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '175,000', militancy: 'Medium', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '820,000', militancy: 'Medium', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '91,500', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
         { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '180,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
@@ -447,7 +447,7 @@ on-arrival:{!
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 4000 },
-            { name: 'BWT', strength: 80000 },
+            { name: 'BWT', strength: 90000 },
             { name: 'FD', strength: 15000 },
             { name: 'Armed forces', strength: 5000 }
         ],
@@ -469,7 +469,7 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 6000 },
             { name: 'BOV', strength: 5000 },
-            { name: 'BWT', strength: 75000 },
+            { name: 'BWT', strength: 85000 },
             { name: 'FD', strength: 25000 },
             { name: 'Armed forces', strength: 6000 }
         ],

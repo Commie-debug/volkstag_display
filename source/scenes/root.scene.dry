@@ -11,7 +11,7 @@ on-arrival:{!
     window._parliament_data = [
         { id: 'ppp', acronym: 'PPP', name: 'Presidential Powers Party', ideology: 'Democratic Presidentialism', hex: '#FF8000', seats: 15, position: 'Toleration', delegates: 0, votes: 2 },
         { id: 'aaaf', acronym: 'AAAF', name: 'Autumnian Administration Assistance Forum', ideology: 'ClassSocDem, Artists, Moderators', hex: '#225361', seats: 99, position: 'Toleration', delegates: 0, votes: 13 },
-        { id: 'pap', acronym: 'PAP', name: 'People\'s Action Party', ideology: 'Anti-AI, Modding', hex: '#2C57A8', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
+        { id: 'acap', acronym: 'ACAP', name: 'Autumnian Communist Action Party', ideology: 'Communism, Anti-AI, Pro-Modding', hex: '#fc4444', seats: 46, position: 'Toleration', delegates: 0, votes: 6 },
         { id: 'uir', acronym: 'UIR', name: 'Union for Islamic Revolution', ideology: 'Islamic Socialism', hex: '#0A3B23', seats: 38, position: 'Toleration', delegates: 0, votes: 5 },
         { id: 'larp', acronym: 'LARP', name: 'Labor and Action Revolutionary Party', ideology: 'Marxism, Socialism, Anarchism', hex: '#BF2824', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'acpm', acronym: 'ACPM', name: 'Autumnian Communist Party (Marxist)', ideology: 'Revolutionary Maoism', hex: '#D82E0F', seats: 30, position: 'Toleration', delegates: 0, votes: 4 },
@@ -40,7 +40,7 @@ on-arrival:{!
         { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '363,000', militancy: 'Really High', loyalty: 'AAAF/LARP', leader: 'Commissar Populus Gayatus' },
         { id: 'anw', name: 'Peoples Revolutionary Militias', shortname: 'ANW', size: '327,500', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
         { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '23,000', militancy: 'High', loyalty: 'Unknown', leader: 'Berislav Rostovic' },
-        { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'PAP', leader: 'Communist45' },
+        { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'ACAP', leader: 'Communist45' },
         { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '257,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '11,000', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
         { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '151,000', militancy: 'Very Low', loyalty: 'Unknown', leader: 'Beer chud' },

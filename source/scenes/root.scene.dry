@@ -96,6 +96,7 @@ on-arrival:{!
 
         // Neutralists
         'AA': 'neutral',
+        'SDF': 'neutral',
         'LEJJA': 'neutral',
         'BOV': 'neutral',
         'AB': 'neutral',
@@ -433,6 +434,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'JSDL', strength: 16000 },
+            { name: 'SDF', strength: 80000 },
             { name: 'MDL', strength: 5000 },
             { name: 'GEU', strength: 1500 }
         ]

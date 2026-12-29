@@ -26,10 +26,9 @@ on-arrival:{!
         { id: 'sp', acronym: 'SP', name: 'Science Party', ideology: 'Scientific Socialism', hex: '#008080', seats: 38, position: 'Toleration', delegates: 0, votes: 5 },
         { id: 'bsp', acronym: 'BSP', name: 'Blue Spring Party', ideology: 'One-nation Conservatism', hex: '#009EFF', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'party', acronym: 'PARTY', name: 'Party for autumnian rights of Totalitarian democracy', ideology: 'Söderism', hex: '#4CD2EE', seats: 8, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'pfgab', acronym: 'PFGAB', name: 'Party for good and against bad', ideology: 'Pro Good Against Bad', hex: '#00FF00', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'aspd', acronym: 'ASPD', name: 'Autumnian Socialists Party for Democracy', ideology: 'Big-tent Leftism', hex: '#751717', seats: 53, position: 'Toleration', delegates: 0, votes: 7 },
         { id: 'acop', acronym: 'ACoP', name: 'Agrarian and Co-operative Party', ideology: 'Council Communism', hex: '#015307', seats: 0, position: 'Toleration', delegates: 0, votes: 0 },
-        { id: 'bhefs', acronym: 'BHEFS', name: 'Basic Human Empathy For Socialism', ideology: 'Pacifism, Big-tent Leftism', hex: '#fc53a8 ', seats: 0, position: 'Toleration', delegates: 0, votes: 0 },
+        { id: 'bhefs', acronym: 'BHEFS', name: 'Basic Human Empathy For Socialism', ideology: 'Pacifism, Big-tent Leftism', hex: '#fc53a8 ', seats: 23, position: 'Toleration', delegates: 0, votes: 3 },
         { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'The Widest Tent', hex: '#808080', seats: 79, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 
@@ -50,7 +49,6 @@ on-arrival:{!
         { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '16,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
         { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '362,333', militancy: 'Medium-High', loyalty: 'AAAF', leader: 'Commissar Populus Gayatus' },
-        { id: 'geu', name: 'Good Enforcement Units', shortname: 'GEU', size: '13,000', militancy: 'Medium', loyalty: 'PFGAB', leader: 'Kappakar' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '107,500', militancy: 'High', loyalty: 'VNEF', leader: 'Pickle Orwell' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '13,000', militancy: 'Medium-High', loyalty: 'ASPD & former LCP', leader: 'Collective Leadership' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '95,500', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
@@ -62,7 +60,7 @@ on-arrival:{!
         { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '180,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7,000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
-        { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '6,750', militancy: 'Medium-Low', loyalty: 'BHEFS', leader: 'Havera Har' },
+        { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '19,750', militancy: 'Medium-High', loyalty: 'BHEFS', leader: 'Havera Har' },
         { id: 'adrmc', name: 'Arditi della Repubblica - Magia Carabiniera', shortname: 'AdR-MC', size: '17,034', militancy: 'Medium-High', loyalty: 'Society of the Magius International', leader: 'Sacha Artaud' }
     ];
 

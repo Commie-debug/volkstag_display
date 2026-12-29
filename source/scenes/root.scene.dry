@@ -61,7 +61,7 @@ on-arrival:{!
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7,000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
         { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '19,750', militancy: 'Medium-High', loyalty: 'BHEFS', leader: 'Havera Har' },
-        { id: 'sdf', name: 'Spirit Defence Force', shortname: 'SDF', size: '80,000', militancy: 'Medium-Low', loyalty: 'AWGP', leader: 'Vasic' },
+        { id: 'sdf', name: 'Spirit Defence Force', shortname: 'SDF', size: '80,000', militancy: 'Medium', loyalty: 'AWGP', leader: 'Vasic' },
         { id: 'adrmc', name: 'Arditi della Repubblica - Magia Carabiniera', shortname: 'AdR-MC', size: '17,034', militancy: 'Medium-High', loyalty: 'Society of the Magius International', leader: 'Sacha Artaud' }
     ];
 

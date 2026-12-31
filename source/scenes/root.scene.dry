@@ -31,7 +31,7 @@ on-arrival:{!
         { id: 'party', acronym: 'PARTY', name: 'Party for Autumnian Rights of Totalitarian Democracy', ideology: 'Söderism', hex: '#27D6F5', seats: 9, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'pfcl', acronym: 'PFCL', name: 'Party for Child Labor', ideology: 'Dengist Child Labourism', hex: '#9c4242', seats: 9, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'smnp', acronym: 'SMNP', name: 'San Marino National Party', ideology: 'Sammarinese Nationalism, Big-tent politics, Federalism', hex: '#08fff3', seats: 9, position: 'Toleration', delegates: 0, votes: 1 },
-        { id: 'w', acronym: 'W', name: 'The Way! (with Squareptune)', ideology: 'Marxist-Liberalism, Liberal Zionism', hex: '#62B9F2', seats: 9, position: 'Toleration', delegates: 0, votes: 1 },
+        { id: 'tw', acronym: 'TW', name: 'The Way! (with Squareptune)', ideology: 'Marxist-Liberalism, Liberal Zionism', hex: '#62B9F2', seats: 9, position: 'Toleration', delegates: 0, votes: 1 },
         { id: 'ind', acronym: 'Ind', name: 'Independents', ideology: 'The Widest Tent', hex: '#808080', seats: 78, position: 'Toleration', delegates: 0, votes: 0 }
     ];
 

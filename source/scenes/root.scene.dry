@@ -62,7 +62,7 @@ on-arrival:{!
         { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '180,000', militancy: 'High', loyalty: 'AAAF', leader: 'Iosef' },
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7,000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and LCP', leader: 'Somone817' },
-        { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '19,750', militancy: 'Medium-High', loyalty: 'BHEFS', leader: 'Havera Har' },
+        { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '24,750', militancy: 'Medium-High', loyalty: 'BHEFS', leader: 'Havera Har' },
         { id: 'sdf', name: 'Spirit Defence Force', shortname: 'SDF', size: '80,000', militancy: 'Low', loyalty: 'AWGP', leader: 'Vasic' },
         { id: 'lbpl', name: 'Lenin Boys of Poland and Lithuaniae', shortname: 'LBPL', size: '14,000', militancy: 'Low', loyalty: 'SDKPiL', leader: 'Wynne, Friedrich Ebert Jr' },
         { id: 'adrmc', name: 'Arditi della Repubblica - Magia Carabiniera', shortname: 'AdR-MC', size: '17,034', militancy: 'Medium-High', loyalty: 'Society of the Magius International', leader: 'Sacha Artaud' }
@@ -245,6 +245,7 @@ on-arrival:{!
         ],
         rfa: [
             { name: 'LAA', strength: 250000 },
+            { name: 'EaPC', strength: 2500 },
             { name: 'RGC', strength: 100000 },
             { name: 'IRFB', strength: 16000 },
         ],
@@ -268,6 +269,7 @@ on-arrival:{!
 
         ],
         neutral: [
+            { name: 'EaPC', strength: 2500 },
         ]
     },
     southdaneland: {

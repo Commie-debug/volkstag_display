@@ -435,6 +435,7 @@ on-display: {!
         window.updateCoalitionUI = function() {
             if (!window._parliament_data) return;
 
+            var statusEl = document.getElementById('coalition_gov_status');
             var govList = document.getElementById('coalition_gov_list');
             var tolList = document.getElementById('coalition_tol_list');
             var oppList = document.getElementById('coalition_opp_list');
@@ -473,6 +474,30 @@ on-display: {!
             var govPct = totalSeats > 0 ? ((govCount / totalSeats) * 100).toFixed(1) : '0.0';
             var tolPct = totalSeats > 0 ? ((tolCount / totalSeats) * 100).toFixed(1) : '0.0';
             var oppPct = totalSeats > 0 ? ((oppCount / totalSeats) * 100).toFixed(1) : '0.0';
+
+            if (statusEl) {
+                var combinedCount = govCount + tolCount;
+                var combinedPct = totalSeats > 0 ? ((combinedCount / totalSeats) * 100).toFixed(1) : '0.0';
+                var statusLabel = 'Minority';
+                var statusNote = 'No majority even with toleration';
+                var statusColor = '#8B0000';
+
+                if (totalSeats > 0 && govCount * 2 > totalSeats) {
+                    statusLabel = 'Majority';
+                    statusNote = 'No toleration needed';
+                    statusColor = '#006400';
+                } else if (totalSeats > 0 && combinedCount * 2 > totalSeats) {
+                    statusLabel = 'Stable';
+                    statusNote = 'Requires toleration for a majority';
+                    statusColor = '#cc7000';
+                }
+
+                statusEl.innerHTML =
+                    '<h3 style="margin: 0 0 0.2em 0;">Government Support: ' + combinedPct + '% (' + combinedCount + '/' + totalSeats + ')</h3>' +
+                    '<div style="font-size: 0.95em; font-weight: bold; color: ' + statusColor + ';">' +
+                    statusLabel + ' — ' + statusNote +
+                    '</div>';
+            }
 
             if (govList) {
                 govList.innerHTML = '<b>Coalition (' + govCount + ' - ' + govPct + '%)</b><hr>' + (window.displayText ? window.displayText(govHtml) : govHtml);
@@ -528,6 +553,7 @@ on-display: {!
 = Coalition Builder
 
 {!<div id="coalition_builder_container" style="background: rgba(0,0,0,0.05); padding: 1em; border: 1px solid #888; border-radius: 8px;">
+    <div id="coalition_gov_status" style="text-align: center; margin-bottom: 0.6em;"></div>
     <div style="text-align: center; margin-bottom: 0.6em; font-size: 0.9em;">
         <button type="button" onclick="window.resetCoalitionBuilder();" style="cursor: pointer; padding: 2px 8px; border: 1px solid #888; border-radius: 3px; background: #eee; font-size: 0.9em;">Reset</button>
     </div>

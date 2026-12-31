@@ -64,7 +64,7 @@ on-arrival:{!
         { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and LCP', leader: 'Somone817' },
         { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '19,750', militancy: 'Medium-High', loyalty: 'BHEFS', leader: 'Havera Har' },
         { id: 'sdf', name: 'Spirit Defence Force', shortname: 'SDF', size: '80,000', militancy: 'Low', loyalty: 'AWGP', leader: 'Vasic' },
-        { id: 'lbpl', name: 'Lenin Boys of Poland and Lithuaniae', shortname: 'LBPL', size: '10,000', militancy: 'Low', loyalty: 'SDKPiL', leader: 'Wynne, Friedrich Ebert Jr' },
+        { id: 'lbpl', name: 'Lenin Boys of Poland and Lithuaniae', shortname: 'LBPL', size: '14,000', militancy: 'Low', loyalty: 'SDKPiL', leader: 'Wynne, Friedrich Ebert Jr' },
         { id: 'adrmc', name: 'Arditi della Repubblica - Magia Carabiniera', shortname: 'AdR-MC', size: '17,034', militancy: 'Medium-High', loyalty: 'Society of the Magius International', leader: 'Sacha Artaud' }
     ];
 
@@ -429,7 +429,7 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'JSDL', strength: 16000 },
-            { name: 'LBPL', strength: 10000 },
+            { name: 'LBPL', strength: 14000 },
             { name: 'SDF', strength: 80000 },
             { name: 'MDL', strength: 5000 },
             { name: 'GEU', strength: 1500 }

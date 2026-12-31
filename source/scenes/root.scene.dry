@@ -40,30 +40,28 @@ on-arrival:{!
         { id: 'fb', name: 'Frontbeweging', shortname: 'FB', size: '100,000', militancy: 'Medium', loyalty: 'Flanders and its people', leader: 'Habaja' },
         { id: 'lejja', name: 'League for the Enforcement of Justice and Judicial Authority', shortname: 'LEJJA', size: '20', militancy: 'High', loyalty: 'Autumnian Judiciary and State', leader: 'Collective Command' },
         { id: 'mdl', name: 'Minority Defence League', shortname: 'MDL', size: '118,500', militancy: 'Medium', loyalty: 'RCP & SMNP', leader: 'Unknown' },
-        { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '363,000', militancy: 'Really High', loyalty: 'AAAF/LARP', leader: 'Commissar Populus Gayatus' },
-        { id: 'anw', name: 'Peoples Revolutionary Militias', shortname: 'ANW', size: '327,500', militancy: 'Low', loyalty: 'LARP', leader: 'Decentralized' },
+        { id: 'laa', name: 'Liberation Army of Autumnia', shortname: 'LAA', size: '363,000', militancy: 'Really High', loyalty: 'AAAF', leader: 'Commissar Populus Gayatus' },
+        { id: 'anw', name: 'Peoples Revolutionary Militias', shortname: 'ANW', size: '327,500', militancy: 'Low', loyalty: 'AAAF', leader: 'Decentralized' },
         { id: 'bov', name: 'Balkanska Osvobodilna Vojska', shortname: 'BOV', size: '23,000', militancy: 'High', loyalty: 'Unknown', leader: 'Berislav Rostovic' },
         { id: 'ab', name: 'Action Brigades', shortname: 'AB', size: '150,000', militancy: 'Medium', loyalty: 'ACAP', leader: 'Communist45' },
         { id: 'fwb', name: 'Flemlandishe Weerbaarheids Beweging', shortname: 'FWB', size: '257,000', militancy: 'High', loyalty: 'AAAF', leader: 'GamerSem' },
         { id: 'hpm', name: "Harrisist People's Militia", shortname: 'HPM', size: '11,000', militancy: 'Low', loyalty: 'PPP (Harrisists)', leader: 'Luxor Lumenius' },
         { id: 'aa', name: 'Alcoholic Army', shortname: 'AA', size: '151,000', militancy: 'Very Low', loyalty: 'Unknown', leader: 'Beer chud' },
-        { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '230,000', militancy: 'Medium-High', loyalty: 'ANEF', leader: 'Collective leadership' },
+        { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '230,000', militancy: 'Medium-High', loyalty: 'AAAF', leader: 'Collective leadership' },
         { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '16,000', militancy: 'Medium-High', loyalty: 'AJSLB', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '153,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
-        { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '16,000', militancy: 'Low', loyalty: 'ANEF', leader: 'Luxor Lumenius' },
-        { id: 'irgc', name: 'Islamic Revolutionary Guard Corps (Autumn Detachment)', shortname: 'IRGC', size: '55,000', militancy: 'Very High', loyalty: 'UIR', leader: 'Major General Ahmad Vahidi' },
+        { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '16,000', militancy: 'Low', loyalty: 'PPP', leader: 'Luxor Lumenius' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '362,333', militancy: 'Medium-High', loyalty: 'AAAF', leader: 'Commissar Populus Gayatus' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '107,500', militancy: 'High', loyalty: 'VNEF', leader: 'Pickle Orwell' },
-        { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '13,000', militancy: 'Medium-High', loyalty: 'ASPD & former LCP', leader: 'Collective Leadership' },
+        { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '13,000', militancy: 'Medium-High', loyalty: 'ASPD and LCP', leader: 'Collective Leadership' },
         { id: 'kc', name: 'Knights of Christ', shortname: 'KC', size: '95,500', militancy: 'High', loyalty: 'NVP', leader: 'Eco' },
-        { id: 'zvc', name: 'Zealous Volunteer Corps', shortname: 'ZVC', size: '87,000', militancy: 'High', loyalty: 'PPZ', leader: 'Amur Cactus' },
         { id: 'gb', name: 'Garibaldi Brigades', shortname: 'GB', size: '130,000', militancy: 'Very High', loyalty: 'RCP', leader: 'A.Yoaken' },
         { id: 'bwt', name: 'Bavarian Wiesn Troops', shortname: 'BWT', size: '195,000', militancy: 'Medium', loyalty: 'PARTY', leader: 'Olaf Laschet' },
         { id: 'ddf', name: 'Democratic Defense Forces', shortname: 'DDF', size: '820,000', militancy: 'Medium-High', loyalty: 'AAAF', leader: 'Karl von Kirkheim' },
         { id: 'irfb', name: 'International Red Fighters Band', shortname: 'IRFB', size: '91,500', militancy: 'Low-Medium', loyalty: 'ASPD', leader: 'brickvapie & marleymarley' },
-        { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '180,000', militancy: 'High', loyalty: 'LARP', leader: 'Iosef' },
+        { id: 'sfos', name: 'Soffensich', shortname: 'SFOS', size: '180,000', militancy: 'High', loyalty: 'AAAF', leader: 'Iosef' },
         { id: 'aep', name: 'Armed Enviromental Protectors', shortname: 'AEP', size: '7,000', militancy: 'Medium', loyalty: 'ASPD and former EPA', leader: 'UnusualShiny' },
-        { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and former LCP', leader: 'Somone817' },
+        { id: 'uclswllac', name: 'United Communist Liberal Socialist Workers Liberty League Advanced Corps ', shortname: 'UCLSWLLAC', size: '35,000', militancy: 'Very High', loyalty: 'ASPD and LCP', leader: 'Somone817' },
         { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '19,750', militancy: 'Medium-High', loyalty: 'BHEFS', leader: 'Havera Har' },
         { id: 'sdf', name: 'Spirit Defence Force', shortname: 'SDF', size: '80,000', militancy: 'Low', loyalty: 'AWGP', leader: 'Vasic' },
         { id: 'lbpl', name: 'Lenin Boys of Poland and Lithuaniae', shortname: 'LBPL', size: '10,000', militancy: 'Low', loyalty: 'SDKPiL', leader: 'Wynne, Friedrich Ebert Jr' },
@@ -107,7 +105,6 @@ on-arrival:{!
         'BOV': 'neutral',
         'AB': 'neutral',
         'EaPC': 'neutral',
-        'IRGC': 'neutral',
         'FB': 'neutral',
         'GEU': 'neutral'
     };
@@ -230,7 +227,6 @@ on-arrival:{!
             { name: 'LB', strength: 7000 },
         ],
         neutral: [
-            { name: 'IRGC', strength: 12000 },
             { name: 'EaPC', strength: 3000 },
             { name: 'GEU', strength: 3000 },
         ]
@@ -253,7 +249,6 @@ on-arrival:{!
             { name: 'IRFB', strength: 16000 },
         ],
         neutral: [
-            { name: 'IRGC', strength: 4000 },
         ]
     },
     nordpreuben_east: {
@@ -273,7 +268,6 @@ on-arrival:{!
 
         ],
         neutral: [
-            { name: 'IRGC', strength: 4000 },
         ]
     },
     southdaneland: {
@@ -292,7 +286,6 @@ on-arrival:{!
             { name: 'FD', strength: 3000 },
         ],
         neutral: [
-            { name: 'IRGC', strength: 2000 },
         ]
     },
     flemland_north: {
@@ -316,7 +309,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'FB', strength: 85000 },
-            { name: 'IRGC', strength: 6000 },
         ]
     },
     flemland_south: {
@@ -340,7 +332,6 @@ on-arrival:{!
         neutral: [
             { name: 'FB', strength: 15000 },
             { name: 'MDL', strength: 2500 },
-            { name: 'IRGC', strength: 4000 },
         ]
     },
     francia: {
@@ -360,7 +351,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 250 },
         ],
         neutral: [
-            { name: 'IRGC', strength: 5000 },
             { name: 'MDL', strength: 2500 },
             { name: 'EaPC', strength: 2000 },
             { name: 'GEU', strength: 2000 }
@@ -381,7 +371,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'EaPC', strength: 1000 },
-            { name: 'IRGC', strength: 12000 },
         ]
     },
     swissen: {
@@ -510,7 +499,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 6000 },
         ],
         neutral: [
-            { name: 'IRGC', strength: 1500 }
         ]
     },
     hungry_east: {
@@ -532,7 +520,6 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'HbstK', strength: 59250 },
-            { name: 'IRGC', strength: 2500 }
         ]
     },
     italia_north: {
@@ -596,7 +583,6 @@ on-arrival:{!
         neutral: [
             { name: 'AB', strength: 150000 },
             { name: 'AdR-MC', strength: 15936 },
-            { name: 'IRGC', strength: 2000 },
             { name: 'MDL', strength: 16500 },
             { name: 'GEU', strength: 2500 }
         ]

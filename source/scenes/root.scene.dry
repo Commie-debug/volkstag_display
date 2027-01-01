@@ -200,7 +200,7 @@ on-arrival:{!
     }
 
     Q.elections_ongoing = 0;
-    Q.enable_voting = 0;
+    Q.enable_voting = 1;
     Q.elections_banner_text = "UNDER MAINTENANCE, KEEP CALM!";
 
 

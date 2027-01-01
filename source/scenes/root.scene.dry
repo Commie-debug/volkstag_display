@@ -50,7 +50,6 @@ on-arrival:{!
         { id: 'asmppo', name: "Autumnian State Militia for Protection of Public Order", shortname: 'ASMPPO', size: '230,000', militancy: 'Medium-High', loyalty: 'AAAF', leader: 'Collective leadership' },
         { id: 'jsdl', name: 'Jewish Socialist Defense League', shortname: 'JSDL', size: '16,000', militancy: 'Medium-High', loyalty: 'AJSLB', leader: 'Juro' },
         { id: 'fd', name: 'Falling Doves', shortname: 'FD', size: '153,000', militancy: 'High', loyalty: 'BSP', leader: 'Hedius Barel' },
-        { id: 'lb', name: 'Luxors Boys', shortname: 'LB', size: '16,000', militancy: 'Low', loyalty: 'PPP', leader: 'Luxor Lumenius' },
         { id: 'rgc', name: 'Red Guard Corps', shortname: 'RGC', size: '362,333', militancy: 'Medium-High', loyalty: 'AAAF', leader: 'Commissar Populus Gayatus' },
         { id: 'hbstk', name: 'Herbstkinder', shortname: 'HbstK', size: '107,500', militancy: 'High', loyalty: 'VNEF', leader: 'Pickle Orwell' },
         { id: 'lcll', name: 'Liberal Communist Liberty League', shortname: 'LCLL', size: '13,000', militancy: 'Medium-High', loyalty: 'ASPD and LCP', leader: 'Collective Leadership' },
@@ -86,7 +85,6 @@ on-arrival:{!
         'HPM': 'rfa',
         'JSDL': 'rfa',
         'BWT': 'rfa',
-        'LB': 'rfa',
         'FD': 'rfa',
         'AdR-MC': 'rfa',
         'GB': 'rfa',
@@ -224,7 +222,6 @@ on-arrival:{!
             { name: 'LEJJA', strength: 20 },
             { name: 'ASMPPO', strength: 1000 },
             { name: 'FD', strength: 15000 },
-            { name: 'LB', strength: 7000 },
         ],
         neutral: [
             { name: 'EaPC', strength: 3000 },
@@ -241,7 +238,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 20000 },
             { name: 'DDF', strength: 120000 },
             { name: 'FD', strength: 25000 },
-            { name: 'LB', strength: 3000 },
         ],
         rfa: [
             { name: 'LAA', strength: 250000 },
@@ -307,7 +303,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 4000 },
             { name: 'FD', strength: 15000 },
             { name: 'FWB', strength: 197000 },
-            { name: 'LB', strength: 4000 }
         ],
         neutral: [
             { name: 'FB', strength: 85000 },
@@ -329,7 +324,6 @@ on-arrival:{!
             { name: 'Armed forces', strength: 7000 },
             { name: 'FD', strength: 10000 },
             { name: 'FWB', strength: 60000 },
-            { name: 'LB', strength: 2000 }
         ],
         neutral: [
             { name: 'FB', strength: 15000 },

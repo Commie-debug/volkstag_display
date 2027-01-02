@@ -64,6 +64,8 @@ on-arrival:{!
         { id: 'eapc', name: 'Empathy and Pacifism Corps', shortname: 'EaPC', size: '29,750', militancy: 'High-Low', loyalty: 'BHEFS', leader: 'Havera Har' },
         { id: 'sdf', name: 'Spirit Defence Force', shortname: 'SDF', size: '85,000', militancy: 'Low', loyalty: 'AWGP', leader: 'Vasic' },
         { id: 'lbpl', name: 'Lenin Boys of Poland and Lithuania', shortname: 'LBPL', size: '16,000', militancy: 'Low', loyalty: 'SDKPiL', leader: 'Wynne, Friedrich Ebert Jr' },
+        { id: 'wdf', name: 'Workers Defence Front', shortname: 'WDF', size: '2,000', militancy: 'High', loyalty: 'ASP', leader: 'Гриллэдсаусэ' },
+        { id: 'fwf', name: 'Farmers and Workers Front ', shortname: 'FWF', size: '5,000', militancy: 'Low', loyalty: 'ACoP', leader: 'Gottfried R. Treviranus' },
         { id: 'adrmc', name: 'Arditi della Repubblica - Magia Carabiniera', shortname: 'AdR-MC', size: '17,034', militancy: 'Medium-High', loyalty: 'Society of the Magius International', leader: 'Sacha Artaud' }
     ];
 
@@ -90,6 +92,8 @@ on-arrival:{!
         'GB': 'rfa',
         'MDL': 'rfa',
         'HbstK': 'rfa',
+        'fwf': 'rfa',
+        'wdf': 'rfa',
 
         // 3rd Republic
 
@@ -225,7 +229,9 @@ on-arrival:{!
         ],
         neutral: [
             { name: 'EaPC', strength: 3000 },
+            { name: 'FWF', strength: 5000 },
             { name: 'GEU', strength: 3000 },
+            { name: 'WDF', strength: 2000 },
         ]
     },
     nordpreuben_west: {

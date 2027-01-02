@@ -69,7 +69,6 @@ on-arrival:{!
 
     Q.revolt_sides = {
         // RFA
-        'LAA': 'rfa',
         'RGC': 'rfa',
         'KC': 'rfa',
         'IRFB': 'rfa',
@@ -80,7 +79,6 @@ on-arrival:{!
         'AEP': 'rfa',
         'UCLSWLLAC': 'rfa',
         'ASMPPO': 'rfa',
-        'DDF': 'rfa',
         'FWB': 'rfa',
         'HPM': 'rfa',
         'JSDL': 'rfa',
@@ -212,64 +210,54 @@ on-arrival:{!
         name: 'Das Kapital',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 20000 },
             { name: 'RGC', strength: 11336 },
             { name: 'ANW', strength: 45000 },
             { name: 'IRFB', strength: 12000 },
             { name: 'LCLL', strength: 3500 },
             { name: 'KC', strength: 20000 },
-            { name: 'Armed forces', strength: 22000 }
+            { name: 'Armed forces', strength: 42000 }
         ],
         loyalist: [
             { name: 'LEJJA', strength: 20 },
             { name: 'ASMPPO', strength: 1000 },
-            { name: 'FD', strength: 15000 },
+            { name: 'FD', strength: 15000 }
         ],
         neutral: [
             { name: 'EaPC', strength: 3000 },
             { name: 'FWF', strength: 5000 },
             { name: 'GEU', strength: 3000 },
-            { name: 'WDF', strength: 2000 },
+            { name: 'WDF', strength: 2000 }
         ]
     },
     nordpreuben_west: {
         name: 'West Nordpreußen',
         control: 0.0,
         rfa: [
-        ],
-        loyalist: [
-            { name: 'ASMPPO', strength: 50000 },
-            { name: 'Armed forces', strength: 20000 },
-            { name: 'DDF', strength: 120000 },
-            { name: 'FD', strength: 25000 },
-        ],
-        rfa: [
-            { name: 'LAA', strength: 250000 },
             { name: 'EaPC', strength: 2500 },
             { name: 'RGC', strength: 100000 },
             { name: 'IRFB', strength: 16000 },
+            { name: 'Armed forces', strength: 370000 }
         ],
-        neutral: [
-        ]
+        loyalist: [
+            { name: 'ASMPPO', strength: 50000 },
+            { name: 'FD', strength: 25000 }
+        ],
+        neutral: []
     },
     nordpreuben_east: {
         name: 'East Nordpreußen',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 25000 },
             { name: 'RGC', strength: 90000 },
             { name: 'ANW', strength: 30000 },
             { name: 'IRFB', strength: 16000 },
             { name: 'SFOS', strength: 80000 },
             { name: 'HPM', strength: 3000 },
-            { name: 'Armed forces', strength: 11000 }
+            { name: 'Armed forces', strength: 236000 }
         ],
-        loyalist: [
-            { name: 'DDF', strength: 200000 },
-
-        ],
+        loyalist: [],
         neutral: [
-            { name: 'EaPC', strength: 2500 },
+            { name: 'EaPC', strength: 2500 }
         ]
     },
     southdaneland: {
@@ -284,54 +272,48 @@ on-arrival:{!
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 9000 },
-            { name: 'Armed forces', strength: 7000 },
-            { name: 'FD', strength: 3000 },
+            { name: 'FD', strength: 3000 }
         ],
-        neutral: [
-        ]
+        neutral: []
     },
     flemland_north: {
         name: 'North Flemland',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 500 },
             { name: 'RGC', strength: 2333 },
             { name: 'IRFB', strength: 200 },
             { name: 'ANW', strength: 3000 },
             { name: 'LCLL', strength: 300 },
             { name: 'HPM', strength: 3500 },
-            { name: 'Armed forces', strength: 1000 }
+            { name: 'Armed forces', strength: 1500 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 50000 },
-            { name: 'Armed forces', strength: 4000 },
             { name: 'FD', strength: 15000 },
-            { name: 'FWB', strength: 197000 },
+            { name: 'FWB', strength: 197000 }
         ],
         neutral: [
-            { name: 'FB', strength: 85000 },
+            { name: 'FB', strength: 85000 }
         ]
     },
     flemland_south: {
         name: 'South Flemland',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 4500 },
             { name: 'RGC', strength: 9000 },
             { name: 'IRFB', strength: 1800 },
             { name: 'ANW', strength: 12000 },
             { name: 'LCLL', strength: 1700 },
-            { name: 'Armed forces', strength: 10000 }
+            { name: 'Armed forces', strength: 14500 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 60000 },
-            { name: 'Armed forces', strength: 7000 },
             { name: 'FD', strength: 10000 },
-            { name: 'FWB', strength: 60000 },
+            { name: 'FWB', strength: 60000 }
         ],
         neutral: [
             { name: 'FB', strength: 15000 },
-            { name: 'MDL', strength: 2500 },
+            { name: 'MDL', strength: 2500 }
         ]
     },
     francia: {
@@ -347,8 +329,7 @@ on-arrival:{!
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 5000 },
-            { name: 'FD', strength: 10000 },
-            { name: 'Armed forces', strength: 250 },
+            { name: 'FD', strength: 10000 }
         ],
         neutral: [
             { name: 'MDL', strength: 2500 },
@@ -367,10 +348,9 @@ on-arrival:{!
             { name: 'LCLL', strength: 2000 },
             { name: 'Armed forces', strength: 11000 }
         ],
-        loyalist: [
-        ],
+        loyalist: [],
         neutral: [
-            { name: 'EaPC', strength: 1000 },
+            { name: 'EaPC', strength: 1000 }
         ]
     },
     swissen: {
@@ -386,26 +366,24 @@ on-arrival:{!
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
             { name: 'FD', strength: 35000 },
-            { name: 'MDL', strength: 20000 },
-            { name: 'Armed forces', strength: 11000 }
+            { name: 'MDL', strength: 20000 }
         ],
         neutral: [
-            { name: 'EaPC', strength: 500 },
+            { name: 'EaPC', strength: 500 }
         ]
     },
     polk_west: {
         name: 'West Polk',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 21000 },
             { name: 'RGC', strength: 8333 },
             { name: 'ANW', strength: 40000 },
             { name: 'IRFB', strength: 4500 },
             { name: 'SFOS', strength: 70000 },
-            { name: 'Armed forces', strength: 54500 }
+            { name: 'Armed forces', strength: 75500 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 6000 },
+            { name: 'ASMPPO', strength: 6000 }
         ],
         neutral: [
             { name: 'EaPC', strength: 2500 },
@@ -416,17 +394,14 @@ on-arrival:{!
         name: 'East Polk',
         control: 0.0,
         rfa: [
-            { name: 'LAA', strength: 10000 },
             { name: 'RGC', strength: 3000 },
             { name: 'ANW', strength: 15000 },
             { name: 'IRFB', strength: 1500 },
             { name: 'SFOS', strength: 30000 },
-            { name: 'Armed forces', strength: 13000 }
+            { name: 'Armed forces', strength: 173000 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 1000 },
-            { name: 'DDF', strength: 150000 },
-            { name: 'Armed forces', strength: 5000 }
+            { name: 'ASMPPO', strength: 1000 }
         ],
         neutral: [
             { name: 'JSDL', strength: 16000 },
@@ -441,87 +416,76 @@ on-arrival:{!
         name: 'North Bayer',
         control: 0,
         rfa: [
-            { name: 'LAA', strength: 13000 },
             { name: 'RGC', strength: 7333 },
             { name: 'ANW', strength: 3000 },
             { name: 'KC', strength: 6000 },
             { name: 'UCLSWLLAC', strength: 35000 },
-            { name: 'Armed forces', strength: 5500 }
+            { name: 'Armed forces', strength: 18500 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 4000 },
             { name: 'BWT', strength: 110000 },
-            { name: 'FD', strength: 15000 },
-            { name: 'Armed forces', strength: 5000 }
+            { name: 'FD', strength: 15000 }
         ],
         neutral: [
-            { name: 'AA', strength: 125000 },
+            { name: 'AA', strength: 125000 }
         ]
     },
     bayer_south: {
         name: 'South Bayer',
         control: 0,
         rfa: [
-            { name: 'LAA', strength: 7000 },
             { name: 'RGC', strength: 4000 },
             { name: 'ANW', strength: 2000 },
             { name: 'KC', strength: 14000 },
-            { name: 'DDF', strength: 200000 },
-            { name: 'Armed forces', strength: 5500 }
+            { name: 'Armed forces', strength: 212500 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 6000 },
             { name: 'BOV', strength: 5000 },
             { name: 'BWT', strength: 105000 },
-            { name: 'FD', strength: 25000 },
-            { name: 'Armed forces', strength: 6000 }
+            { name: 'FD', strength: 25000 }
         ],
         neutral: [
             { name: 'MDL', strength: 20000 },
-            { name: 'AA', strength: 26000 },
+            { name: 'AA', strength: 26000 }
         ]
     },
     hungry_west: {
         name: 'West Hungry',
         control: 0,
         third_republic: [
-            { name: 'HbstK', strength: 48250 },
+            { name: 'HbstK', strength: 48250 }
         ],
         rfa: [
-            { name: 'LAA', strength: 7000 },
             { name: 'RGC', strength: 3333 },
             { name: 'ANW', strength: 6000 },
             { name: 'KC', strength: 5000 },
             { name: 'IRFB', strength: 2500 },
             { name: 'AEP', strength: 7000 },
-            { name: 'Armed forces', strength: 3000 }
+            { name: 'Armed forces', strength: 10000 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 7000 },
-            { name: 'Armed forces', strength: 6000 },
+            { name: 'ASMPPO', strength: 7000 }
         ],
-        neutral: [
-        ]
+        neutral: []
     },
     hungry_east: {
         name: 'East Hungry',
         control: 0,
         rfa: [
-            { name: 'LAA', strength: 5000 },
             { name: 'RGC', strength: 6000 },
             { name: 'ANW', strength: 7000 },
             { name: 'KC', strength: 1500 },
             { name: 'IRFB', strength: 1500 },
-            { name: 'Armed forces', strength: 3000 }
+            { name: 'Armed forces', strength: 158000 }
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 3000 },
-            { name: 'Armed forces', strength: 5000 },
-            { name: 'MDL', strength: 5000 },
-            { name: 'DDF', strength: 150000 },
+            { name: 'MDL', strength: 5000 }
         ],
         neutral: [
-            { name: 'HbstK', strength: 59250 },
+            { name: 'HbstK', strength: 59250 }
         ]
     },
     italia_north: {
@@ -536,8 +500,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 23250 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 6000 },
-            { name: 'Armed forces', strength: 30000 }
+            { name: 'ASMPPO', strength: 6000 }
         ],
         neutral: [
             { name: 'MDL', strength: 15500 },
@@ -557,8 +520,7 @@ on-arrival:{!
             { name: 'Armed forces', strength: 9000 }
         ],
         loyalist: [
-            { name: 'ASMPPO', strength: 2000 },
-            { name: 'Armed forces', strength: 11250 }
+            { name: 'ASMPPO', strength: 2000 }
         ],
         neutral: [
             { name: 'GB', strength: 117000 },
@@ -579,8 +541,7 @@ on-arrival:{!
         ],
         loyalist: [
             { name: 'ASMPPO', strength: 10000 },
-            { name: 'Armed forces', strength: 41250 },
-            { name: 'BOV', strength: 18000 },
+            { name: 'BOV', strength: 18000 }
         ],
         neutral: [
             { name: 'AB', strength: 150000 },

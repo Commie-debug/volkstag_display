@@ -16,7 +16,7 @@ const tooltipList = [
     },
     {
     searchString: "align-gov",
-    explanationText: "None"
+    explanationText: "Left Front Coalition"
     },
     {
     searchString: "align-tol",
